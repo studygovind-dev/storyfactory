@@ -1,0 +1,160 @@
+{
+ "series": "Seth Ji Ka Kabootar Paheli",
+ "episode": 2,
+ "title": "Seth Ji Ka Kabootar Paheli",
+ "style": "3D animated movie still in the style of a Pixar film, cute expressive characters with big eyes, exaggerated funny facial expressions, vibrant colors, soft cinematic lighting, vertical 9:16",
+ "characters": {
+  "narrator": {
+   "look": "A friendly, expressive female storyteller with a warm smile, visible only when speaking. Fair skin, long dark hair.",
+   "voice": "hindi_narrator_female"
+  },
+  "seth_ji": {
+   "look": "Middle-aged man, slightly round face, crisp white kurta-pajama, small spectacles, fair skin, neatly combed greyish-black hair. Often has a stern, surprised, or amused expression.",
+   "voice": "hindi_cartoon_male"
+  },
+  "raju": {
+   "look": "Young man, slim, simple light blue shirt and dark pants, fair skin, short black hair. Always has a calm, slightly amused, and confident expression.",
+   "voice": "hindi_cartoon_male"
+  }
+ },
+ "short": true,
+ "mood": "funny",
+ "hook_text": "Impossible Sawal!",
+ "scenes": [
+  {
+   "image": "A close-up of Seth Ji's face, red with anger, small spectacles slightly askew, frowning heavily. Dust motes float in the air, emphasizing tension.",
+   "speaker": "narrator",
+   "line": "Seth Ji ka gussa bahut chad gaya!",
+   "fx": "dust",
+   "say": "सेठ जी का गुस्सा बहुत चढ़ गया!"
+  },
+  {
+   "image": "Seth Ji, a middle-aged man in a crisp white kurta, stands sternly, hand on his hip, looking down at Raju. Raju stands calmly, looking up at Seth Ji.",
+   "speaker": "seth_ji",
+   "line": "Raju, idhar aao mere paas!",
+   "fx": "none",
+   "say": "राजू, इधर आओ मेरे पास!"
+  },
+  {
+   "image": "Raju walks towards Seth Ji, his face calm but slightly concerned. Seth Ji's back is to the viewer, showing his stiff posture.",
+   "speaker": "narrator",
+   "line": "Seth Ji aaj bahut gusse mein the.",
+   "fx": "none",
+   "say": "सेठ जी आज बहुत गुस्से में थे।"
+  },
+  {
+   "image": "Seth Ji, with a challenging smirk, points a finger dramatically towards the vast, slightly dusty roof of a large factory building. Raju looks at the roof thoughtfully.",
+   "speaker": "seth_ji",
+   "line": "Batao, factory ki chhat par kitne kabootar hain?",
+   "fx": "none",
+   "say": "बताओ, फ़ैक्टरी की छत पर कितने कबूतर हैं?"
+  },
+  {
+   "image": "Raju, with a slight, confident smile, looks directly at Seth Ji. His posture is relaxed, no sign of worry.",
+   "speaker": "raju",
+   "line": "Theek paanch sau paanch, Seth Ji!",
+   "fx": "none",
+   "say": "ठीक पाँच सौ पाँच, सेठ जी!"
+  },
+  {
+   "image": "Seth Ji's face is a mix of surprise and disbelief. His spectacles are slightly askew, eyebrows raised high.",
+   "speaker": "seth_ji",
+   "line": "Kya? Paanch sau paanch? Itne pakke?",
+   "fx": "none",
+   "say": "क्या? पाँच सौ पाँच? इतने पक्के?"
+  },
+  {
+   "image": "Raju nods confidently, his smile unwavering, looking calm and collected.",
+   "speaker": "raju",
+   "line": "Haan ji, bilkul sahi ginti hai.",
+   "fx": "none",
+   "say": "हाँ जी, बिल्कुल सही गिनती है।"
+  },
+  {
+   "image": "Seth Ji narrows his eyes, a new challenge forming on his face. He taps his chin thoughtfully.",
+   "speaker": "seth_ji",
+   "line": "Accha, agar zyada kabootar hue toh?",
+   "fx": "none",
+   "say": "अच्छा, अगर ज़्यादा कबूतर हुए तो?"
+  },
+  {
+   "image": "Raju gestures broadly with his hands, a playful glint in his eyes, as if explaining something obvious.",
+   "speaker": "raju",
+   "line": "Toh samjhiega, rishtedaar aaye hain milne.",
+   "fx": "none",
+   "say": "तो समझिएगा, रिश्तेदार आए हैं मिलने।"
+  },
+  {
+   "image": "Seth Ji's expression shifts from challenge to deep thought, his forehead furrowed. He looks away, pondering Raju's words.",
+   "speaker": "narrator",
+   "line": "Seth Ji ne thoda aur socha.",
+   "fx": "none",
+   "say": "सेठ जी ने थोड़ा और सोचा।"
+  },
+  {
+   "image": "Seth Ji turns back to Raju, a glint of amusement now in his eyes, but still pressing the point.",
+   "speaker": "seth_ji",
+   "line": "Aur agar kam kabootar hue toh?",
+   "fx": "none",
+   "say": "और अगर कम कबूतर हुए तो?"
+  },
+  {
+   "image": "Raju again gives a confident, easy smile, shrugging slightly as he delivers the second part of his witty answer.",
+   "speaker": "raju",
+   "line": "Toh unke rishtedaar gaye hain ghoomne.",
+   "fx": "none",
+   "say": "तो उनके रिश्तेदार गए हैं घूमने।"
+  },
+  {
+   "image": "Seth Ji throws his head back, laughing heartily, a big genuine smile on his face, forgetting his earlier anger.",
+   "speaker": "narrator",
+   "line": "Yeh sunkar Seth Ji hans diye.",
+   "fx": "none",
+   "say": "यह सुनकर सेठ जी हँस दिए।"
+  },
+  {
+   "image": "Seth Ji claps Raju on the shoulder, his face full of admiration and warmth, no longer angry.",
+   "speaker": "seth_ji",
+   "line": "Waah re Raju, tum sach mein bahut tez ho!",
+   "fx": "none",
+   "say": "वाह रे राजू, तुम सच में बहुत तेज़ हो!"
+  },
+  {
+   "image": "Raju stands humbly, a quiet, knowing smile playing on his lips, accepting the compliment gracefully.",
+   "speaker": "narrator",
+   "line": "Raju hamesha ki tarah shaant khada tha.",
+   "fx": "none",
+   "say": "राजू हमेशा की तरह शांत खड़ा था।"
+  },
+  {
+   "image": "A split screen showing a caricature of Seth Ji (looking surprised/amused) on one side and Raju (looking calm/witty) on the other. A big question mark floats between them.",
+   "speaker": "narrator",
+   "line": "Kaun zyada chatur tha, Seth Ji ya Raju?",
+   "fx": "none",
+   "say": "कौन ज़्यादा चतुर था, सेठ जी या राजू?"
+  }
+ ],
+ "caption": "Factory Owner Asked Impossible Question! 🐦",
+ "slug": "2026-11-29_part2",
+ "story_no": 98,
+ "yt_title": "Factory Owner Asked Impossible Question! 🐦",
+ "description": "A rich factory owner tried to stump his employee with an impossible task.\nBut the employee's clever answer left everyone in splits!\nWho was truly smarter, the owner or the employee?",
+ "comment_question": "Kaun zyada chatur tha, Seth Ji ya Raju?",
+ "hashtags": [
+  "#hindijokes",
+  "#funnyreels",
+  "#comedy",
+  "#akbarbirbal",
+  "#story",
+  "#funnyjokes",
+  "#witty",
+  "#chutkule",
+  "#मज़ेदारकहानी",
+  "#hindikahani",
+  "#hindistory",
+  "#kahani",
+  "#storytime",
+  "#reelsindia",
+  "#viralreels"
+ ]
+}

@@ -1,0 +1,176 @@
+{
+ "series": "Chhatri Aur Chitthi Ka Raaz",
+ "episode": 1,
+ "title": "Chhatri Aur Chitthi Ka Raaz",
+ "style": "cinematic film still, shot on ARRI Alexa with a 40mm anamorphic lens, dramatic motivated lighting with a soft rim light, rich warm-and-teal colour grade, fine film grain, shallow depth of field, moody atmosphere, beautiful young Indian people with clear natural light wheatish skin, expressive emotional faces and sharp detailed eyes, vertical 9:16",
+ "characters": {
+  "narrator": {
+   "look": "Young, warm, relatable Indian woman. Long, soft, wavy dark-brown hair, natural makeup, small bindi, wearing an elegant pastel blue kurta.",
+   "voice": "hindi_narrator_female"
+  },
+  "Rina": {
+   "look": "Young, warm, relatable Indian woman. Long, soft, wavy dark-brown hair, natural makeup, small bindi, wearing an elegant pastel blue kurta.",
+   "voice": "hindi_female_young"
+  },
+  "Rohan": {
+   "look": "Young Indian man, gentle smile, light wheatish skin. Simple, well-dressed in a light grey shirt and dark trousers. Always carries a white cane.",
+   "voice": "hindi_male_young"
+  }
+ },
+ "short": true,
+ "mood": "emotional",
+ "hook_text": "USKI CHITTHI MEIN RAZ THA",
+ "scenes": [
+  {
+   "image": "Close-up of a neatly folded handwritten note on a wooden railway station bench, droplets of rain on it. The paper looks slightly rough and has unusual, faint raised dots.",
+   "speaker": "narrator",
+   "line": "Har baar, woh ek chhatri le jaata tha.",
+   "fx": "rain",
+   "sub": "Every time, he took an umbrella.",
+   "say": "हर बार, वह एक छतरी ले जाता था।"
+  },
+  {
+   "image": "Rina (narrator_female), young, warm, in a pastel blue kurta, gently placing a bright yellow umbrella on a wet wooden bench at a bustling Indian railway station. She looks hopeful.",
+   "speaker": "narrator",
+   "line": "Main roz ek chhatri station par rakhti thi.",
+   "fx": "rain",
+   "sub": "I used to leave an umbrella at the station every day.",
+   "say": "मैं रोज़ एक छतरी स्टेशन पर रखती थी।"
+  },
+  {
+   "image": "The same station bench the next day. The yellow umbrella is gone, and a small, folded note is left in its place. Rain is still falling lightly.",
+   "speaker": "narrator",
+   "line": "Agle din, chhatri gayab, ek chitthi milti thi.",
+   "fx": "rain",
+   "sub": "Next day, the umbrella gone, a note would be found.",
+   "say": "अगले दिन, छतरी गायब, एक चिट्ठी मिलती थी।"
+  },
+  {
+   "image": "Close-up of Rina (narrator_female) holding the note, a gentle smile on her face as she reads it. Her eyes are kind.",
+   "speaker": "narrator",
+   "line": "Woh bas 'Dhanyawaad' likhta, aur muskuraata tha.",
+   "fx": "none",
+   "sub": "He would just write 'Thank you' and smile.",
+   "say": "वह बस 'धन्यवाद' लिखता, और मुस्कुराता था।"
+  },
+  {
+   "image": "A montage shot: different umbrellas (red, blue, green) being left on the bench, then replaced by notes. Rina's hand collecting a stack of notes over weeks. Rain is a constant backdrop.",
+   "speaker": "narrator",
+   "line": "Ek mahine tak ye silsila chalta raha.",
+   "fx": "rain",
+   "sub": "This continued for a month.",
+   "say": "एक महीने तक यह सिलसिला चलता रहा।"
+  },
+  {
+   "image": "Rina (narrator_female) at home, sitting near a window, holding a small stack of these thank-you notes, a thoughtful, curious expression on her face. Her brow is slightly furrowed.",
+   "speaker": "narrator",
+   "line": "Har chitthi mere dil ko choo jaati thi.",
+   "fx": "none",
+   "sub": "Every note touched my heart.",
+   "say": "हर चिट्ठी मेरे दिल को छू जाती थी।"
+  },
+  {
+   "image": "Extreme close-up of Rina's finger tracing over the surface of one of the notes. Her finger pauses over tiny, raised dots on the paper. Her expression is puzzled.",
+   "speaker": "narrator",
+   "line": "Par ek din, maine chitthi par kuch mehsoos kiya.",
+   "fx": "none",
+   "sub": "But one day, I felt something on the note.",
+   "say": "पर एक दिन, मैंने चिट्ठी पर कुछ महसूस किया।"
+  },
+  {
+   "image": "Rina's face (narrator_female) in a close-up, looking confused and intrigued. She holds the note closer to her eyes, trying to decipher the strange texture.",
+   "speaker": "narrator",
+   "line": "Kuch ubhre hue bindu, samjh nahi aaya.",
+   "fx": "none",
+   "sub": "Some raised dots, I didn't understand.",
+   "say": "कुछ उभरे हुए बिंदु, समझ नहीं आया।"
+  },
+  {
+   "image": "Rina (narrator_female) hiding partially behind a large pillar at the station, peeking cautiously towards the empty bench where she leaves the umbrella. She holds the yellow umbrella in her hand.",
+   "speaker": "narrator",
+   "line": "Maine use dekhne ka faisla kiya.",
+   "fx": "rain",
+   "sub": "I decided to see him.",
+   "say": "मैंने उसे देखने का फैसला किया।"
+  },
+  {
+   "image": "Rohan (male_young), a young man with a gentle smile, approaches the bench, confidently using a white cane. He feels for the yellow umbrella she left. Rain falls gently.",
+   "speaker": "narrator",
+   "line": "Woh aaya, haath mein safed chadi thi.",
+   "fx": "rain",
+   "sub": "He came, a white cane in his hand.",
+   "say": "वह आया, हाथ में सफ़ेद छड़ी थी।"
+  },
+  {
+   "image": "Close-up of Rina's face (narrator_female), tears welling in her eyes, a look of profound shock, understanding, and empathy dawning on her. Her lips tremble slightly.",
+   "speaker": "narrator",
+   "line": "Meri aankhon mein aansu aa gaye.",
+   "fx": "rain",
+   "sub": "Tears came to my eyes.",
+   "say": "मेरी आँखों में आँसू आ गए।"
+  },
+  {
+   "image": "Rohan (male_young) sits on the bench, carefully using a small Braille slate and stylus to write a note. The yellow umbrella is beside him. His movements are precise.",
+   "speaker": "narrator",
+   "line": "Chitthi Braille mein thi, sab samajh aa gaya.",
+   "fx": "rain",
+   "sub": "The note was in Braille, everything became clear.",
+   "say": "चिट्ठी ब्रेल में थी, सब समझ आ गया।"
+  },
+  {
+   "image": "Rina (narrator_female), with a soft, understanding smile, slowly walks towards Rohan, holding the yellow umbrella out towards him. Her eyes are filled with warmth.",
+   "speaker": "narrator",
+   "line": "Main dheere se uske paas gayi.",
+   "fx": "rain",
+   "sub": "I slowly walked towards him.",
+   "say": "मैं धीरे से उसके पास गयी।"
+  },
+  {
+   "image": "Close-up of Rina's (female_young) hand gently offering the yellow umbrella to Rohan (male_young). He looks up, a genuine smile on his face, extending his hand to take it.",
+   "speaker": "Rina",
+   "line": "Yeh chhatri aapke liye hai.",
+   "fx": "rain",
+   "sub": "This umbrella is for you.",
+   "say": "यह छतरी आपके लिए है।"
+  },
+  {
+   "image": "Rina (narrator_female) and Rohan (male_young) walking side by side under the single yellow umbrella, rain still falling. Rohan's hand lightly touches Rina's, a moment of connection. Both are smiling gently.",
+   "speaker": "narrator",
+   "line": "Pehli baar hum dono ek chhatri ke neeche the.",
+   "fx": "rain",
+   "sub": "For the first time, we were both under one umbrella.",
+   "say": "पहली बार हम दोनों एक छतरी के नीचे थे।"
+  },
+  {
+   "image": "Close-up of Rina's face (narrator_female), looking directly at the camera with a gentle, thoughtful expression, the rain lightly misting her hair.",
+   "speaker": "narrator",
+   "line": "Aap batao, uska chup rehna sahi tha?",
+   "fx": "rain",
+   "sub": "You tell me, was his silence right?",
+   "say": "आप बताओ, उसका चुप रहना सही था?"
+  }
+ ],
+ "caption": "Usne Chhatri Li, Par Uska Raaz Kuch Aur Tha 🌧️",
+ "slug": "2026-11-29_part1",
+ "story_no": 97,
+ "yt_title": "Usne Chhatri Li, Par Uska Raaz Kuch Aur Tha 🌧️",
+ "description": "Rina leaves an umbrella on a station bench every rainy day. A mysterious man keeps taking it and leaving notes.\nHer curiosity leads her to a heartwarming discovery and a truth she never imagined.\nKya uska chup rehna sahi tha, ya mujhko pehle samajhna chahiye tha?",
+ "comment_question": "Kya uska chup rehna sahi tha, ya mujhko pehle samajhna chahiye tha?",
+ "hashtags": [
+  "#lovestory",
+  "#premkahani",
+  "#emotionalstory",
+  "#hindistory",
+  "#twistending",
+  "#india",
+  "#sachapyaar",
+  "#प्रेमकहानी",
+  "#hindikahani",
+  "#kahani",
+  "#storytime",
+  "#reelsindia",
+  "#viralreels",
+  "#facebookreels",
+  "#हिंदीकहानी"
+ ]
+}

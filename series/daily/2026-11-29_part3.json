@@ -1,0 +1,172 @@
+{
+ "series": "Jungle Ki Anokhi Beti",
+ "episode": 3,
+ "title": "Jungle Ki Anokhi Beti",
+ "style": "cinematic film still, shot on ARRI Alexa with a 40mm anamorphic lens, dramatic motivated lighting with a soft rim light, rich warm-and-teal colour grade, fine film grain, shallow depth of field, moody atmosphere, beautiful young Indian people with clear natural light wheatish skin, expressive emotional faces and sharp detailed eyes, vertical 9:16",
+ "characters": {
+  "narrator": {
+   "look": "Anya, a young woman in her mid-20s, with long, soft wavy dark-brown hair, often tied back. She has clear, fair skin and wears a practical olive-green forest ranger uniform, sometimes with a small silver locket visible.",
+   "voice": "hindi_female_young"
+  },
+  "alpha_wolf": {
+   "look": "Luna, a magnificent grey wolf, powerful and lean, with intelligent, amber eyes. She is a wild animal, no collar.",
+   "voice": "hindi_cartoon_female"
+  }
+ },
+ "short": true,
+ "mood": "animal",
+ "hook_text": "She Hears Wolves?",
+ "scenes": [
+  {
+   "image": "Close-up of Anya's face, serious and intense, looking towards a dense, dark forest with concern in her eyes. Rain streaks visibly in the background.",
+   "speaker": "narrator",
+   "line": "Maine us raat jungli bhediyon ki pukaar suni.",
+   "fx": "rain",
+   "sub": "That night, I heard the call of the wild wolves.",
+   "say": "मैंने उस रात जंगली भेड़ियों की पुकार सुनी।"
+  },
+  {
+   "image": "Anya, dressed in her olive-green ranger uniform, walking confidently through a sun-dappled forest path, binoculars in hand, scanning her surroundings with a warm, observant expression.",
+   "speaker": "narrator",
+   "line": "Main Anya, is Devban jungle ki ranger hoon.",
+   "fx": "none",
+   "sub": "I am Anya, the ranger of this Devban jungle.",
+   "say": "मैं अन्या, इस देवबन जंगल की रेंजर हूँ।"
+  },
+  {
+   "image": "Anya gently extending her hand towards a curious deer in the forest, the deer's nose touching her fingers, both looking calm and trusting.",
+   "speaker": "narrator",
+   "line": "Janwar mujhse darte nahi, balki bharosa karte hain.",
+   "fx": "none",
+   "sub": "Animals don't fear me; rather, they trust me.",
+   "say": "जानवर मुझसे डरते नहीं, बल्कि भरोसा करते हैं।"
+  },
+  {
+   "image": "Dark, heavy, ominous storm clouds gathering over the dense forest canopy. A few large raindrops hit the camera lens.",
+   "speaker": "narrator",
+   "line": "Phir ek din bhayanak baarish shuru hui.",
+   "fx": "rain",
+   "sub": "Then one day, a terrible rain began.",
+   "say": "फिर एक दिन भयानक बारिश शुरू हुई।"
+  },
+  {
+   "image": "A muddy, desolate forest path, now completely blocked by a fresh landslide, with uprooted trees and rocks. The ground looks torn.",
+   "speaker": "narrator",
+   "line": "Baarish se zameen phati, aur raaste band ho gaye.",
+   "fx": "rain",
+   "sub": "The rain tore the land, and paths were blocked.",
+   "say": "बारिश से ज़मीन फटी, और रास्ते बंद हो गए।"
+  },
+  {
+   "image": "A small pack of wolves (three to four, including Luna) trapped at the bottom of a deep, narrow ravine, looking scared and helpless, huddled together.",
+   "speaker": "narrator",
+   "line": "Ek bhediyon ka jhund ek ghaati mein phans gaya.",
+   "fx": "rain",
+   "sub": "A wolf pack got trapped in a ravine.",
+   "say": "एक भेड़ियों का झुंड एक घाटी में फंस गया।"
+  },
+  {
+   "image": "Close-up of Anya in her small ranger hut, suddenly clutching her chest, her eyes wide with deep distress, as if feeling a sharp pain, looking out the window into the stormy forest.",
+   "speaker": "narrator",
+   "line": "Maine unki bechaini apne dil mein mehsoos ki.",
+   "fx": "rain",
+   "sub": "I felt their distress in my heart.",
+   "say": "मैंने उनकी बेचैनी अपने दिल में महसूस की।"
+  },
+  {
+   "image": "Anya rushing through the muddy, rain-soaked forest, her face determined, flashlight beam cutting through the gloom. Her uniform is slightly wet.",
+   "speaker": "narrator",
+   "line": "Bina soche main unki taraf bhaagi.",
+   "fx": "rain",
+   "sub": "Without thinking, I ran towards them.",
+   "say": "बिना सोचे मैं उनकी तरफ भागी।"
+  },
+  {
+   "image": "Anya looking down into the ravine, her face filled with deep concern and empathy, as she sees the trapped, frightened wolves below.",
+   "speaker": "narrator",
+   "line": "Wahan woh, ghabraye, madad ka intezaar kar rahe the.",
+   "fx": "rain",
+   "sub": "There they were, scared, waiting for help.",
+   "say": "वहाँ वो, घबराए, मदद का इंतज़ार कर रहे थे।"
+  },
+  {
+   "image": "Anya, from a safe distance, calmly gesturing with her hand towards a less steep, muddy section of the ravine wall, showing the wolves a possible path to climb out. Luna watches her intently.",
+   "speaker": "narrator",
+   "line": "Main unhe nikalne ka raasta dikhati rahi.",
+   "fx": "rain",
+   "sub": "I kept showing them a way out.",
+   "say": "मैं उन्हें निकलने का रास्ता दिखाती रही।"
+  },
+  {
+   "image": "Luna, the alpha wolf, carefully leading her pack members, slowly but surely climbing up the muddy, less steep side of the ravine, following Anya's silent guidance.",
+   "speaker": "narrator",
+   "line": "Bhediyon ne meri baat samajh li.",
+   "fx": "rain",
+   "sub": "The wolves understood my message.",
+   "say": "भेड़ियों ने मेरी बात समझ ली।"
+  },
+  {
+   "image": "The wolf pack, now safely out of the ravine, standing on solid ground. Luna turns back to look at Anya, giving a silent, grateful nod before leading her pack away.",
+   "speaker": "narrator",
+   "line": "Sab surakshit jungle mein wapas laut gaye.",
+   "fx": "none",
+   "sub": "Everyone returned safely to the jungle.",
+   "say": "सब सुरक्षित जंगल में वापस लौट गए।"
+  },
+  {
+   "image": "A blurred newspaper headline with a clear photo of Anya smiling: 'Ranger Hears Animals, Saves Wolves!' Two blurred figures in the background point at the newspaper.",
+   "speaker": "narrator",
+   "line": "Khair, logon ne kaha main janwaron ki zubaan jaanti hoon.",
+   "fx": "none",
+   "sub": "Well, people said I understood animal language.",
+   "say": "खैर, लोगों ने कहा मैं जानवरों की ज़ुबान जानती हूँ।"
+  },
+  {
+   "image": "Close-up of Anya's hand gently holding a small, silver locket shaped like a wolf's paw print. Her face is thoughtful, almost pensive, as she looks down at it.",
+   "speaker": "narrator",
+   "line": "Par asal mein woh sirf gehra ehsaas tha.",
+   "fx": "none",
+   "sub": "But in reality, it was just deep empathy.",
+   "say": "पर असल में वो सिर्फ गहरा एहसास था।"
+  },
+  {
+   "image": "Anya standing on a small platform, addressing a crowd of villagers and officials, passionately gesturing towards the forest. They listen intently, their faces full of belief and respect.",
+   "speaker": "narrator",
+   "line": "Ab meri baat ka wazan badh gaya hai.",
+   "fx": "none",
+   "sub": "Now my words carry more weight.",
+   "say": "अब मेरी बात का वज़न बढ़ गया है।"
+  },
+  {
+   "image": "Close-up of Anya's face, looking directly into the camera. Her expression is a mix of concern and determination, showing her internal struggle.",
+   "speaker": "narrator",
+   "line": "Kya sach bataun, ya is vishwas se jungle bachaoon?",
+   "fx": "none",
+   "sub": "Should I tell the truth, or save the jungle with this belief?",
+   "say": "क्या सच बताऊँ, या इस विश्वास से जंगल बचाऊँ?"
+  }
+ ],
+ "caption": "Ranger Heard Wolves' Silent Call... Is It A Secret?",
+ "slug": "2026-11-29_part3",
+ "story_no": 99,
+ "yt_title": "Ranger Heard Wolves' Silent Call... Is It A Secret?",
+ "description": "Everyone believes this young forest ranger has a magical ability to understand animals. But what's the real truth behind her special gift? She saved a trapped wolf pack, gaining fame, but now faces a tough choice. Should she reveal her secret, or let the world believe it to protect the jungle? Tell us your thoughts in the comments!",
+ "comment_question": "Kya sach bataana sahi hai, ya chup rehna?",
+ "hashtags": [
+  "#moralstory",
+  "#animalstory",
+  "#pyaarkikahani",
+  "#story",
+  "#emotionalstory",
+  "#storytime",
+  "#animalbond",
+  "#wildlife",
+  "#sachhidosti",
+  "#नैतिककहानी",
+  "#hindikahani",
+  "#hindistory",
+  "#kahani",
+  "#reelsindia",
+  "#viralreels"
+ ]
+}
