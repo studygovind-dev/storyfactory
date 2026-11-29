@@ -1,0 +1,194 @@
+{
+ "series": "Gyaan Ka Dhokha: Dunning-Kruger Effect",
+ "episode": 5,
+ "title": "Gyaan Ka Dhokha: Dunning-Kruger Effect",
+ "style": "cinematic 3D render of a glowing human brain with neon blue and violet neural pathways, dark background, soft volumetric light, ultra detailed, vertical 9:16",
+ "img_suffix": "No people, no faces, no text, no watermark, no logos.",
+ "pic_group": 9,
+ "library": [
+  "brain"
+ ],
+ "handle": "MONEY MIND & HEALTH",
+ "characters": {
+  "sir": {
+   "look": "calm male psychology teacher (voice only)",
+   "voice": "hindi_narrator_male"
+  }
+ },
+ "short": true,
+ "mood": "emotional",
+ "hook_text": "Knowledge Deception",
+ "scenes": [
+  {
+   "image": "a glowing brain with neon blue neural pathways, slow light pulses",
+   "speaker": "sir",
+   "line": "Kya aapne kabhi socha hai ki kam jaankari wale itne aatmavishvasi kyun hote hain?",
+   "say": "क्या आपने कभी सोचा है कि कम जानकारी वाले इतने आत्मविश्वासी क्यों होते हैं?",
+   "tag": "PSYCHOLOGY FACT",
+   "fx": "none"
+  },
+  {
+   "image": "a glowing brain with neon blue neural pathways, slow light pulses",
+   "speaker": "sir",
+   "line": "Yeh ek manovaigyanik ghatanachakra hai, jise Dunning-Kruger Effect kehte hain.",
+   "say": "यह एक मनोवैज्ञानिक घटनाचक्र है, जिसे डनिंग-क्रूगर इफेक्ट कहते हैं।",
+   "tag": "PSYCHOLOGY FACT",
+   "fx": "none"
+  },
+  {
+   "image": "a glowing brain with neon blue neural pathways, slow light pulses",
+   "speaker": "sir",
+   "line": "Jahaan kam gyaan wale log apni kshamata ko zyada aaklete hain.",
+   "say": "जहाँ कम ज्ञान वाले लोग अपनी क्षमता को ज़्यादा आंकते हैं।",
+   "tag": "PSYCHOLOGY FACT",
+   "fx": "none"
+  },
+  {
+   "image": "a glowing brain with neon blue neural pathways, slow light pulses",
+   "speaker": "sir",
+   "line": "Naye-naye cooks aksar apni dish ko sabse behtar batate hain.",
+   "say": "नए-नए कुक्स अक्सर अपनी डिश को सबसे बेहतर बताते हैं।",
+   "tag": "PSYCHOLOGY FACT",
+   "fx": "none"
+  },
+  {
+   "image": "a glowing brain with neon blue neural pathways, slow light pulses",
+   "speaker": "sir",
+   "line": "Unhein lagta hai ki unhone sab kuch seekh liya hai.",
+   "say": "उन्हें लगता है कि उन्होंने सब कुछ सीख लिया है।",
+   "tag": "PSYCHOLOGY FACT",
+   "fx": "none"
+  },
+  {
+   "image": "a glowing brain with neon blue neural pathways, slow light pulses",
+   "speaker": "sir",
+   "line": "Jabki anubhvi chefs aksar apni sudhaar ki baat karte hain.",
+   "say": "जबकि अनुभवी शेफ्स अक्सर अपनी सुधार की बात करते हैं।",
+   "tag": "PSYCHOLOGY FACT",
+   "fx": "none"
+  },
+  {
+   "image": "a glowing brain with neon blue neural pathways, slow light pulses",
+   "speaker": "sir",
+   "line": "Research mein paya gaya hai ki yeh bahut aam hai.",
+   "say": "रिसर्च में पाया गया है कि यह बहुत आम है।",
+   "tag": "PSYCHOLOGY FACT",
+   "fx": "none"
+  },
+  {
+   "image": "a glowing brain with neon blue neural pathways, slow light pulses",
+   "speaker": "sir",
+   "line": "Kam jaankari wale log apni galtiyan nahin dekh pate.",
+   "say": "कम जानकारी वाले लोग अपनी गलतियाँ नहीं देख पाते।",
+   "tag": "PSYCHOLOGY FACT",
+   "fx": "none"
+  },
+  {
+   "image": "a glowing brain with neon blue neural pathways, slow light pulses",
+   "speaker": "sir",
+   "line": "Unhein apni kshamata ki sahi pehchaan nahin hoti.",
+   "say": "उन्हें अपनी क्षमता की सही पहचान नहीं होती।",
+   "tag": "PSYCHOLOGY FACT",
+   "fx": "none"
+  },
+  {
+   "image": "a brain with warm orange and violet light, close-up of neurons",
+   "speaker": "sir",
+   "line": "Lekin visheshagya aksar apni seemaon par sandeh karte hain.",
+   "say": "लेकिन विशेषज्ञ अक्सर अपनी सीमाओं पर संदेह करते हैं।",
+   "tag": "PSYCHOLOGY FACT",
+   "fx": "none"
+  },
+  {
+   "image": "a brain with warm orange and violet light, close-up of neurons",
+   "speaker": "sir",
+   "line": "Yeh aapke vyaktigat aur peshevar jeevan ko prabhavit karta hai.",
+   "say": "यह आपके व्यक्तिगत और पेशेवर जीवन को प्रभावित करता है।",
+   "tag": "PSYCHOLOGY FACT",
+   "fx": "none"
+  },
+  {
+   "image": "a brain with warm orange and violet light, close-up of neurons",
+   "speaker": "sir",
+   "line": "Aap galat salah de sakte hain ya galat nirnay le sakte hain.",
+   "say": "आप गलत सलाह दे सकते हैं या गलत निर्णय ले सकते हैं।",
+   "tag": "PSYCHOLOGY FACT",
+   "fx": "none"
+  },
+  {
+   "image": "a brain with warm orange and violet light, close-up of neurons",
+   "speaker": "sir",
+   "line": "Isse sahi gyaan prapt karna mushkil ho jaata hai.",
+   "say": "इससे सही ज्ञान प्राप्त करना मुश्किल हो जाता है।",
+   "tag": "PSYCHOLOGY FACT",
+   "fx": "none"
+  },
+  {
+   "image": "a brain with warm orange and violet light, close-up of neurons",
+   "speaker": "sir",
+   "line": "Rishton mein bhi yeh galatfehmiyon ko badha sakta hai.",
+   "say": "रिश्तों में भी यह गलतफहमियों को बढ़ा सकता है।",
+   "tag": "PSYCHOLOGY FACT",
+   "fx": "none"
+  },
+  {
+   "image": "a brain with warm orange and violet light, close-up of neurons",
+   "speaker": "sir",
+   "line": "Pehla tareeka: apni jaankari aur kshamata par sawal uthayen.",
+   "say": "पहला तरीका: अपनी जानकारी और क्षमता पर सवाल उठाएँ।",
+   "tag": "PSYCHOLOGY FACT",
+   "fx": "none"
+  },
+  {
+   "image": "a brain with warm orange and violet light, close-up of neurons",
+   "speaker": "sir",
+   "line": "Hamesha nayi cheezein seekhne ke liye taiyar rahen.",
+   "say": "हमेशा नई चीज़ें सीखने के लिए तैयार रहें।",
+   "tag": "PSYCHOLOGY FACT",
+   "fx": "none"
+  },
+  {
+   "image": "a brain with warm orange and violet light, close-up of neurons",
+   "speaker": "sir",
+   "line": "Doosra tareeka: vinamra rahen aur visheshagyon ki sunein.",
+   "say": "दूसरा तरीका: विनम्र रहें और विशेषज्ञों की सुनें।",
+   "tag": "PSYCHOLOGY FACT",
+   "fx": "none"
+  },
+  {
+   "image": "a brain with warm orange and violet light, close-up of neurons",
+   "speaker": "sir",
+   "line": "Kya aapne kabhi khud mein ya doosron mein yeh dekha hai?",
+   "say": "क्या आपने कभी खुद में या दूसरों में यह देखा है?",
+   "tag": "PSYCHOLOGY FACT",
+   "fx": "none"
+  }
+ ],
+ "caption": "Kam Jaankari, Zyada Confidence? Dunning-Kruger Effect Explained!",
+ "slug": "2026-11-29_h5",
+ "story_no": 32,
+ "yt_title": "Kam Jaankari, Zyada Confidence? Dunning-Kruger Effect Explained!",
+ "description": "Kam gyaan wale log aksar khud ko zyada kshamtawan samajhte hain. Dunning-Kruger effect ko samjhen aur iske prabhav se bachen.",
+ "comment_question": "Kya aapne kabhi khud mein ya doosron mein Dunning-Kruger effect dekha hai? Share karein!",
+ "hashtags": [
+  "#DunningKrugerEffect",
+  "#PsychologyFacts",
+  "#MoneyMindHealth",
+  "#SelfAwareness",
+  "#CognitiveBias",
+  "#psychology",
+  "#mindset",
+  "#humanbehavior",
+  "#brainfacts",
+  "#selfimprovement",
+  "#mindblown",
+  "#reelsindia",
+  "#viralreels",
+  "#facebookreels",
+  "#हिंदी"
+ ],
+ "caption_text": "Kam Jaankari, Zyada Confidence? Dunning-Kruger Effect Explained!\n\nKam gyaan wale log aksar khud ko zyada kshamtawan samajhte hain. Dunning-Kruger effect ko samjhen aur iske prabhav se bachen.\n\nKya aapne kabhi khud mein ya doosron mein Dunning-Kruger effect dekha hai? Share karein!\n\nEducational only. Not a substitute for professional mental-health care.\n\nFollow Money Mind & Health for a new tip every day!\n\n#DunningKrugerEffect #PsychologyFacts #MoneyMindHealth #SelfAwareness #CognitiveBias #psychology #mindset #humanbehavior #brainfacts #selfimprovement #mindblown #reelsindia #viralreels #facebookreels #हिंदी",
+ "pillar": "Mind",
+ "format": "lecture",
+ "telegram_caption": "🧠 Money Mind Health · Mind · video 5\nGyaan Ka Dhokha: Dunning-Kruger Effect"
+}

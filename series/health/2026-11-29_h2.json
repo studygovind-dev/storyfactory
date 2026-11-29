@@ -1,0 +1,194 @@
+{
+ "series": "Ankdon Ka Jaal: Aapke Faislon Par Pehla Asar!",
+ "episode": 2,
+ "title": "Ankdon Ka Jaal: Aapke Faislon Par Pehla Asar!",
+ "style": "cinematic 3D render of a glowing human brain with neon blue and violet neural pathways, dark background, soft volumetric light, ultra detailed, vertical 9:16",
+ "img_suffix": "No people, no faces, no text, no watermark, no logos.",
+ "pic_group": 9,
+ "library": [
+  "brain"
+ ],
+ "handle": "MONEY MIND & HEALTH",
+ "characters": {
+  "sir": {
+   "look": "calm male psychology teacher (voice only)",
+   "voice": "hindi_narrator_male"
+  }
+ },
+ "short": true,
+ "mood": "emotional",
+ "hook_text": "First Number Power",
+ "scenes": [
+  {
+   "image": "a glowing brain with neon blue neural pathways, slow light pulses",
+   "speaker": "sir",
+   "line": "Kya aapne kabhi socha hai ki pehli baat hamara dimag kyun pakad leta hai?",
+   "say": "क्या आपने कभी सोचा है कि पहली बात हमारा दिमाग क्यों पकड़ लेता है?",
+   "tag": "PSYCHOLOGY FACT",
+   "fx": "none"
+  },
+  {
+   "image": "a glowing brain with neon blue neural pathways, slow light pulses",
+   "speaker": "sir",
+   "line": "Ise Anchoring Bias kehte hain, jahan shuruaati jaankari humein prabhavit karti hai.",
+   "say": "इसे एंकरिंग बायस कहते हैं, जहाँ शुरुआती जानकारी हमें प्रभावित करती है।",
+   "tag": "PSYCHOLOGY FACT",
+   "fx": "none"
+  },
+  {
+   "image": "a glowing brain with neon blue neural pathways, slow light pulses",
+   "speaker": "sir",
+   "line": "Maan lijiye aap bazaar mein ek saaman khareed rahe hain.",
+   "say": "मान लीजिये आप बाजार में एक सामान खरीद रहे हैं।",
+   "tag": "PSYCHOLOGY FACT",
+   "fx": "none"
+  },
+  {
+   "image": "a glowing brain with neon blue neural pathways, slow light pulses",
+   "speaker": "sir",
+   "line": "Dukandaar ne aapko pehli keemat ₹500 batai.",
+   "say": "दुकानदार ने आपको पहली कीमत ₹500 बताई।",
+   "tag": "PSYCHOLOGY FACT",
+   "fx": "none"
+  },
+  {
+   "image": "a glowing brain with neon blue neural pathways, slow light pulses",
+   "speaker": "sir",
+   "line": "Bhale hi aap ₹300 dena chahte hon, ₹500 hi aapke dimag mein rahega.",
+   "say": "भले ही आप ₹300 देना चाहते हों, ₹500 ही आपके दिमाग में रहेगा।",
+   "tag": "PSYCHOLOGY FACT",
+   "fx": "none"
+  },
+  {
+   "image": "a glowing brain with neon blue neural pathways, slow light pulses",
+   "speaker": "sir",
+   "line": "Adhyayano se pata chala hai ki pehli sankhya bahut prabhavshaali hoti hai.",
+   "say": "अध्ययनों से पता चला है कि पहली संख्या बहुत प्रभावशाली होती है।",
+   "tag": "PSYCHOLOGY FACT",
+   "fx": "none"
+  },
+  {
+   "image": "a glowing brain with neon blue neural pathways, slow light pulses",
+   "speaker": "sir",
+   "line": "Yeh hamare baad ke nirnayo ko aksar prabhavit karti hai.",
+   "say": "यह हमारे बाद के निर्णयों को अक्सर प्रभावित करती है।",
+   "tag": "PSYCHOLOGY FACT",
+   "fx": "none"
+  },
+  {
+   "image": "a glowing brain with neon blue neural pathways, slow light pulses",
+   "speaker": "sir",
+   "line": "Hum us shuruaati \"anchor\" ke ird-gird sochte rehte hain.",
+   "say": "हम उस शुरुआती \"एंकर\" के इर्द-गिर्द सोचते रहते हैं।",
+   "tag": "PSYCHOLOGY FACT",
+   "fx": "none"
+  },
+  {
+   "image": "a glowing brain with neon blue neural pathways, slow light pulses",
+   "speaker": "sir",
+   "line": "Yeh aapke khareedne, bechne ya nivesh karne ke faislo ko badal sakta hai.",
+   "say": "यह आपके खरीदने, बेचने या निवेश करने के फैसलों को बदल सकता है।",
+   "tag": "PSYCHOLOGY FACT",
+   "fx": "none"
+  },
+  {
+   "image": "a brain with warm orange and violet light, close-up of neurons",
+   "speaker": "sir",
+   "line": "Kai log bina soche-samjhe pehle number se prabhavit ho jaate hain.",
+   "say": "कई लोग बिना सोचे-समझे पहले नंबर से प्रभावित हो जाते हैं।",
+   "tag": "PSYCHOLOGY FACT",
+   "fx": "none"
+  },
+  {
+   "image": "a glowing brain with neon blue neural pathways, slow light pulses",
+   "speaker": "sir",
+   "line": "Yeh aapki vittiya samajh aur rishto mein bhi asar dalta hai.",
+   "say": "यह आपकी वित्तीय समझ और रिश्तों में भी असर डालता है।",
+   "tag": "PSYCHOLOGY FACT",
+   "fx": "none"
+  },
+  {
+   "image": "a glowing brain with neon blue neural pathways, slow light pulses",
+   "speaker": "sir",
+   "line": "Khud ko bachane ke liye, hamesha apni research karein.",
+   "say": "खुद को बचाने के लिए, हमेशा अपनी रिसर्च करें।",
+   "tag": "PSYCHOLOGY FACT",
+   "fx": "none"
+  },
+  {
+   "image": "a glowing brain with neon blue neural pathways, slow light pulses",
+   "speaker": "sir",
+   "line": "Pehli keemat ya jaankari par aankh band karke bharosa na karein.",
+   "say": "पहली कीमत या जानकारी पर आँख बंद करके भरोसा न करें।",
+   "tag": "PSYCHOLOGY FACT",
+   "fx": "none"
+  },
+  {
+   "image": "a glowing brain with neon blue neural pathways, slow light pulses",
+   "speaker": "sir",
+   "line": "Aap dusro ke saamne ek uchch ya nimn 'anchor' rakh sakte hain.",
+   "say": "आप दूसरों के सामने एक उच्च या निम्न 'एंकर' रख सकते हैं।",
+   "tag": "PSYCHOLOGY FACT",
+   "fx": "none"
+  },
+  {
+   "image": "a glowing brain with neon blue neural pathways, slow light pulses",
+   "speaker": "sir",
+   "line": "Isse aap baatcheet mein fayda utha sakte hain.",
+   "say": "इससे आप बातचीत में फायदा उठा सकते हैं।",
+   "tag": "PSYCHOLOGY FACT",
+   "fx": "none"
+  },
+  {
+   "image": "a glowing brain with neon blue neural pathways, slow light pulses",
+   "speaker": "sir",
+   "line": "Dimag ke is khel ko samajhna aapko smart banata hai.",
+   "say": "दिमाग के इस खेल को समझना आपको स्मार्ट बनाता है।",
+   "tag": "PSYCHOLOGY FACT",
+   "fx": "none"
+  },
+  {
+   "image": "a glowing brain with neon blue neural pathways, slow light pulses",
+   "speaker": "sir",
+   "line": "Apni soch ko swtantra aur tarksangat banaayein.",
+   "say": "अपनी सोच को स्वतंत्र और तर्कसंगत बनाएँ।",
+   "tag": "PSYCHOLOGY FACT",
+   "fx": "none"
+  },
+  {
+   "image": "a glowing brain with neon blue neural pathways, slow light pulses",
+   "speaker": "sir",
+   "line": "Kya aap bhi pehli jaankari se prabhavit hote hain?",
+   "say": "क्या आप भी पहली जानकारी से प्रभावित होते हैं?",
+   "tag": "PSYCHOLOGY FACT",
+   "fx": "none"
+  }
+ ],
+ "caption": "Why Does The First Number Always Stick? Mind Game!",
+ "slug": "2026-11-29_h2",
+ "story_no": 29,
+ "yt_title": "Why Does The First Number Always Stick? Mind Game!",
+ "description": "Understand how the first number you hear impacts your decisions. Learn to master your mind and avoid this common bias.",
+ "comment_question": "Kya aap bhi pehle number ke jaal mein phaste hain?",
+ "hashtags": [
+  "#AnchoringBias",
+  "#PsychologyFacts",
+  "#MoneyMindHealth",
+  "#DecisionMaking",
+  "#CognitiveBias",
+  "#psychology",
+  "#mindset",
+  "#humanbehavior",
+  "#brainfacts",
+  "#selfimprovement",
+  "#mindblown",
+  "#reelsindia",
+  "#viralreels",
+  "#facebookreels",
+  "#हिंदी"
+ ],
+ "caption_text": "Why Does The First Number Always Stick? Mind Game!\n\nUnderstand how the first number you hear impacts your decisions. Learn to master your mind and avoid this common bias.\n\nKya aap bhi pehle number ke jaal mein phaste hain?\n\nEducational only. Not a substitute for professional mental-health care.\n\nFollow Money Mind & Health for a new tip every day!\n\n#AnchoringBias #PsychologyFacts #MoneyMindHealth #DecisionMaking #CognitiveBias #psychology #mindset #humanbehavior #brainfacts #selfimprovement #mindblown #reelsindia #viralreels #facebookreels #हिंदी",
+ "pillar": "Mind",
+ "format": "lecture",
+ "telegram_caption": "🧠 Money Mind Health · Mind · video 2\nAnkdon Ka Jaal: Aapke Faislon Par Pehla Asar!"
+}

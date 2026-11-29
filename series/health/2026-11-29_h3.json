@@ -1,0 +1,196 @@
+{
+ "series": "SIP Ka Chamatkar: Paisa Banane Ka Jugaad!",
+ "episode": 3,
+ "title": "SIP Ka Chamatkar: Paisa Banane Ka Jugaad!",
+ "style": "3D animated movie still in the style of a Pixar film, one cute glossy non-human cartoon mascot character with big expressive eyes, arms and legs and a small headband, centered, simple clean colourful background, sharp focus, hyper-detailed, soft cinematic lighting, vertical 9:16",
+ "img_suffix": "The character is NOT a person: no human face, no girl, no boy, no extra people. No text, no watermark, no logos.",
+ "pic_group": 3,
+ "library": [],
+ "handle": "MONEY MIND & HEALTH",
+ "characters": {
+  "sip_bhai": {
+   "look": "A shiny silver rupee coin with tiny arms, legs, big friendly eyes, and a 'Money Mind Health' headband.",
+   "voice": "hindi_cartoon_male"
+  },
+  "bachat_bhai": {
+   "look": "A chubby red piggy bank with tiny arms, legs, big serious eyes, and a 'Money Mind Health' headband.",
+   "voice": "hindi_male_deep"
+  }
+ },
+ "short": true,
+ "mood": "emotional",
+ "hook_text": "SIP: Paisa Banta Hai!",
+ "scenes": [
+  {
+   "image": "[[shiny silver rupee coin]] with tiny arms, legs, big friendly eyes, and a 'Money Mind Health' headband, smiling, confident, gesturing.",
+   "speaker": "sip_bhai",
+   "line": "Arre bhidu, main hoon SIP! Tera chhota bhai!",
+   "say": "अरे भिड़ू, मैं हूँ एसआईपी! तेरा छोटा भाई!",
+   "tag": "SIP BHAI",
+   "fx": "none"
+  },
+  {
+   "image": "[[shiny silver rupee coin]] with tiny arms, legs, big friendly eyes, and a 'Money Mind Health' headband, smiling, confident, gesturing.",
+   "speaker": "sip_bhai",
+   "line": "Har mahine thoda-thoda jama karvaata hoon, bole toh habit banaata hoon.",
+   "say": "हर महीने थोड़ा-थोड़ा जमा करवाता हूँ, बोले तो हैबिट बनाता हूँ।",
+   "tag": "SIP BHAI",
+   "fx": "none"
+  },
+  {
+   "image": "[[shiny silver rupee coin]] with tiny arms, legs, big friendly eyes, and a 'Money Mind Health' headband, smiling, confident, gesturing.",
+   "speaker": "sip_bhai",
+   "line": "Tension nahi lene ka, bas chalte rehne ka.",
+   "say": "टेंशन नहीं लेने का, बस चलते रहने का।",
+   "tag": "SIP BHAI",
+   "fx": "none"
+  },
+  {
+   "image": "[[shiny silver rupee coin]] with tiny arms, legs, big friendly eyes, and a 'Money Mind Health' headband, looking helpful, explaining with hand gestures.",
+   "speaker": "sip_bhai",
+   "line": "Investment hai bhai, market pe depend karta hai.",
+   "say": "इन्वेस्टमेंट है भाई, मार्केट पे डिपेंड करता है।",
+   "tag": "SIP BHAI",
+   "fx": "none"
+  },
+  {
+   "image": "[[shiny silver rupee coin]] with tiny arms, legs, big friendly eyes, and a 'Money Mind Health' headband, looking helpful, explaining with hand gestures.",
+   "speaker": "sip_bhai",
+   "line": "Waapis kitna milega, iska koi guarantee nahi.",
+   "say": "वापिस कितना मिलेगा, इसका कोई गारंटी नहीं।",
+   "tag": "SIP BHAI",
+   "fx": "none"
+  },
+  {
+   "image": "[[shiny silver rupee coin]] with tiny arms, legs, big friendly eyes, and a 'Money Mind Health' headband, looking helpful, explaining with hand gestures.",
+   "speaker": "sip_bhai",
+   "line": "Lekin aadat achhi hai, lambe time mein kaam aati hai.",
+   "say": "लेकिन आदत अच्छी है, लंबे टाइम में काम आती है।",
+   "tag": "SIP BHAI",
+   "fx": "none"
+  },
+  {
+   "image": "[[chubby red piggy bank]] with tiny arms, legs, big serious eyes, and a 'Money Mind Health' headband, looking wise, nodding slowly.",
+   "speaker": "bachat_bhai",
+   "line": "Main hoon Bachat Bhai, tumhara purana yaar.",
+   "say": "मैं हूँ बचत भाई, तुम्हारा पुराना यार।",
+   "tag": "BACHAT BHAI",
+   "fx": "none"
+  },
+  {
+   "image": "[[chubby red piggy bank]] with tiny arms, legs, big serious eyes, and a 'Money Mind Health' headband, looking wise, nodding slowly.",
+   "speaker": "bachat_bhai",
+   "line": "Thoda-thoda bachaaoge toh bada paisa banega.",
+   "say": "थोड़ा-थोड़ा बचाओगे तो बड़ा पैसा बनेगा।",
+   "tag": "BACHAT BHAI",
+   "fx": "none"
+  },
+  {
+   "image": "[[chubby red piggy bank]] with tiny arms, legs, big serious eyes, and a 'Money Mind Health' headband, looking wise, nodding slowly.",
+   "speaker": "bachat_bhai",
+   "line": "Bas shuruat karne ki himmat chahiye, bhidu!",
+   "say": "बस शुरुआत करने की हिम्मत चाहिए, भिड़ू!",
+   "tag": "BACHAT BHAI",
+   "fx": "none"
+  },
+  {
+   "image": "[[chubby red piggy bank]] with tiny arms, legs, big serious eyes, and a 'Money Mind Health' headband, looking stern but encouraging.",
+   "speaker": "bachat_bhai",
+   "line": "Har mahine bina chhoote, discipline se invest karna.",
+   "say": "हर महीने बिना छूटे, डिसिप्लिन से इन्वेस्ट करना।",
+   "tag": "BACHAT BHAI",
+   "fx": "none"
+  },
+  {
+   "image": "[[chubby red piggy bank]] with tiny arms, legs, big serious eyes, and a 'Money Mind Health' headband, looking stern but encouraging.",
+   "speaker": "bachat_bhai",
+   "line": "Yaad rakh, investments market risk ke adheen hain.",
+   "say": "याद रख, इन्वेस्टमेंट्स मार्केट रिस्क के अधीन हैं।",
+   "tag": "BACHAT BHAI",
+   "fx": "none"
+  },
+  {
+   "image": "[[chubby red piggy bank]] with tiny arms, legs, big serious eyes, and a 'Money Mind Health' headband, looking stern but encouraging.",
+   "speaker": "bachat_bhai",
+   "line": "Aur haan, expert ki salaah zaroor lena, samjha?",
+   "say": "और हाँ, एक्सपर्ट की सलाह ज़रूर लेना, समझा?",
+   "tag": "BACHAT BHAI",
+   "fx": "none"
+  },
+  {
+   "image": "[[shiny silver rupee coin]] with tiny arms, legs, big friendly eyes, and a 'Money Mind Health' headband, jumping slightly, enthusiastic.",
+   "speaker": "sip_bhai",
+   "line": "Dekh, mein koi jaadu nahi karta, bas raah dikhata hoon.",
+   "say": "देख, मैं कोई जादू नहीं करता, बस राह दिखाता हूँ।",
+   "tag": "SIP BHAI",
+   "fx": "none"
+  },
+  {
+   "image": "[[shiny silver rupee coin]] with tiny arms, legs, big friendly eyes, and a 'Money Mind Health' headband, jumping slightly, enthusiastic.",
+   "speaker": "sip_bhai",
+   "line": "Chhota amount bhi, samay ke saath, achha ban sakta hai.",
+   "say": "छोटा अमाउंट भी, समय के साथ, अच्छा बन सकता है।",
+   "tag": "SIP BHAI",
+   "fx": "none"
+  },
+  {
+   "image": "[[shiny silver rupee coin]] with tiny arms, legs, big friendly eyes, and a 'Money Mind Health' headband, jumping slightly, enthusiastic.",
+   "speaker": "sip_bhai",
+   "line": "Lekin jaldi ameer banne ka sapna mat dekhna kabhi.",
+   "say": "लेकिन जल्दी अमीर बनने का सपना मत देखना कभी।",
+   "tag": "SIP BHAI",
+   "fx": "none"
+  },
+  {
+   "image": "[[chubby red piggy bank]] with tiny arms, legs, big serious eyes, and a 'Money Mind Health' headband, with a thoughtful expression.",
+   "speaker": "bachat_bhai",
+   "line": "Goal set karo, phir shuru karo, yehi asli game hai.",
+   "say": "गोल सेट करो, फिर शुरू करो, यही असली गेम है।",
+   "tag": "BACHAT BHAI",
+   "fx": "none"
+  },
+  {
+   "image": "[[chubby red piggy bank]] with tiny arms, legs, big serious eyes, and a 'Money Mind Health' headband, with a thoughtful expression.",
+   "speaker": "bachat_bhai",
+   "line": "Apne financial adviser se poochhe bina kuch mat karna.",
+   "say": "अपने फाइनेंशियल एडवाइजर से पूछे बिना कुछ मत करना।",
+   "tag": "BACHAT BHAI",
+   "fx": "none"
+  },
+  {
+   "image": "[[chubby red piggy bank]] with tiny arms, legs, big serious eyes, and a 'Money Mind Health' headband, with a thoughtful expression.",
+   "speaker": "bachat_bhai",
+   "line": "Ab batao, tumhara pehla SIP kab shuru hoga, bhidu?",
+   "say": "अब बताओ, तुम्हारा पहला SIP कब शुरू होगा, भिड़ू?",
+   "tag": "BACHAT BHAI",
+   "fx": "none"
+  }
+ ],
+ "caption": "SIP Ka Secret: Har Mahine Thode Paise Se Banaao Badi Raqam!",
+ "slug": "2026-11-29_h3",
+ "story_no": 30,
+ "yt_title": "SIP Ka Secret: Har Mahine Thode Paise Se Banaao Badi Raqam!",
+ "description": "Chote-chote steps se kaise banaaye bada fund? SIP hai paisa banane ka asli jugaad!\nPar yaad rakhna, market risks aur expert ki salaah zaroori hai!",
+ "comment_question": "Tumhara pehla SIP kab shuru hoga, aur tum kis goal ke liye invest karoge?",
+ "hashtags": [
+  "#SIPInvestment",
+  "#MoneyMindHealth",
+  "#SystematicInvestment",
+  "#FinancialHabits",
+  "#InvestSmart",
+  "#moneytips",
+  "#personalfinance",
+  "#paisa",
+  "#financialliteracy",
+  "#savemoney",
+  "#moneymindset",
+  "#budgeting",
+  "#reelsindia",
+  "#viralreels",
+  "#facebookreels"
+ ],
+ "caption_text": "SIP Ka Secret: Har Mahine Thode Paise Se Banaao Badi Raqam!\n\nChote-chote steps se kaise banaaye bada fund? SIP hai paisa banane ka asli jugaad!\nPar yaad rakhna, market risks aur expert ki salaah zaroori hai!\n\nTumhara pehla SIP kab shuru hoga, aur tum kis goal ke liye invest karoge?\n\nEducational only. Not investment advice. Investments are subject to market risks; read all scheme-related documents. Consult a SEBI-registered adviser.\n\nFollow Money Mind & Health for a new tip every day!\n\n#SIPInvestment #MoneyMindHealth #SystematicInvestment #FinancialHabits #InvestSmart #moneytips #personalfinance #paisa #financialliteracy #savemoney #moneymindset #budgeting #reelsindia #viralreels #facebookreels",
+ "pillar": "Money",
+ "format": "character",
+ "telegram_caption": "💰 Money Mind Health · Money · video 3\nSIP Ka Chamatkar: Paisa Banane Ka Jugaad!"
+}

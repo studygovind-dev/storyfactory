@@ -1,0 +1,195 @@
+{
+ "series": "Vajrasana Se Badhegi Pachan Shakti!",
+ "episode": 4,
+ "title": "Vajrasana Se Badhegi Pachan Shakti!",
+ "style": "clean medical 3D illustration of a translucent human body in the yoga pose, the spine and the working muscles softly glowing, dark blue background, whole body visible, scientific, highly detailed, vertical 9:16",
+ "img_suffix": "Show the whole body, not a close-up of a face. Correct anatomy. No text, no watermark, no logos.",
+ "pic_group": 6,
+ "library": [
+  "yoga",
+  "body"
+ ],
+ "handle": "MONEY MIND & HEALTH",
+ "characters": {
+  "sir": {
+   "look": "calm male yoga teacher (voice only)",
+   "voice": "hindi_narrator_male"
+  }
+ },
+ "short": true,
+ "mood": "funny",
+ "hook_text": "Vajrasana Pose",
+ "scenes": [
+  {
+   "image": "translucent body in starting kneeling position, knees on ground.",
+   "speaker": "sir",
+   "line": "Namaste dosto! Kya aapko pata hai?",
+   "say": "नमस्ते दोस्तों! क्या आपको पता है?",
+   "tag": "YOGA TIP",
+   "fx": "none"
+  },
+  {
+   "image": "translucent body doing the pose",
+   "speaker": "sir",
+   "line": "Aaj hum Vajrasana, yani Vajra Mudra seekhenge.",
+   "say": "आज हम वज्रासन, यानि वज्र मुद्रा सीखेंगे।",
+   "tag": "YOGA TIP",
+   "fx": "none"
+  },
+  {
+   "image": "translucent body doing the pose",
+   "speaker": "sir",
+   "line": "Dheere se ghutnon ke bal zameen par baith jayein.",
+   "say": "धीरे से घुटनों के बल ज़मीन पर बैठ जाएँ।",
+   "tag": "YOGA TIP",
+   "fx": "none"
+  },
+  {
+   "image": "translucent body doing the pose",
+   "speaker": "sir",
+   "line": "Apne pairo ko ek saath rakhein, angoothe milayein.",
+   "say": "अपने पैरों को एक साथ रखें, अँगूठे मिलाएँ।",
+   "tag": "YOGA TIP",
+   "fx": "none"
+  },
+  {
+   "image": "translucent body doing the pose",
+   "speaker": "sir",
+   "line": "Ab dheere se apni heels par baith jayen.",
+   "say": "अब धीरे से अपनी हील्स पर बैठ जाएँ।",
+   "tag": "YOGA TIP",
+   "fx": "none"
+  },
+  {
+   "image": "translucent body doing the pose",
+   "speaker": "sir",
+   "line": "Heels ko thoda bahar ki aur rakhein.",
+   "say": "हील्स को थोड़ा बाहर की ओर रखें।",
+   "tag": "YOGA TIP",
+   "fx": "none"
+  },
+  {
+   "image": "translucent body in finished Vajrasana pose, spine, thighs, shins, and ankles glowing.",
+   "speaker": "sir",
+   "line": "Apni peeth ko bilkul seedha rakhein.",
+   "say": "अपनी पीठ को बिल्कुल सीधा रखें।",
+   "tag": "YOGA TIP",
+   "fx": "none"
+  },
+  {
+   "image": "translucent body doing the pose",
+   "speaker": "sir",
+   "line": "Hathegeliyaan jaanghon par, aaraam se rakhein.",
+   "say": "हथेलियाँ जाँघों पर, आराम से रखें।",
+   "tag": "YOGA TIP",
+   "fx": "none"
+  },
+  {
+   "image": "translucent body doing the pose",
+   "speaker": "sir",
+   "line": "Yeh aasan khana khaane ke baad kiya ja sakta hai.",
+   "say": "यह आसन खाना खाने के बाद किया जा सकता है।",
+   "tag": "YOGA TIP",
+   "fx": "none"
+  },
+  {
+   "image": "translucent body doing the pose",
+   "speaker": "sir",
+   "line": "Yeh pachan shakti ko behtar banane mein madad karta hai.",
+   "say": "यह पाचन शक्ति को बेहतर बनाने में मदद करता है।",
+   "tag": "YOGA TIP",
+   "fx": "none"
+  },
+  {
+   "image": "translucent body doing the pose",
+   "speaker": "sir",
+   "line": "Janghon aur ghutnon ko dheema khichaav milta hai.",
+   "say": "जाँघों और घुटनों को धीमा खिंचाव मिलता है।",
+   "tag": "YOGA TIP",
+   "fx": "none"
+  },
+  {
+   "image": "translucent body doing the pose",
+   "speaker": "sir",
+   "line": "Mann ko shaant aur sthir karne mein bhi sahayak hai.",
+   "say": "मन को शांत और स्थिर करने में भी सहायक है।",
+   "tag": "YOGA TIP",
+   "fx": "none"
+  },
+  {
+   "image": "close-up of glowing knees and ankle area in Vajrasana.",
+   "speaker": "sir",
+   "line": "Hamesha apne shareer ki sunein aur dheere karein.",
+   "say": "हमेशा अपने शरीर की सुनें और धीरे करें।",
+   "tag": "YOGA TIP",
+   "fx": "none"
+  },
+  {
+   "image": "translucent body doing the pose",
+   "speaker": "sir",
+   "line": "Agar ghutnon mein dard ho, toh turant ruk jayen.",
+   "say": "अगर घुटनों में दर्द हो, तो तुरंत रुक जाएँ।",
+   "tag": "YOGA TIP",
+   "fx": "none"
+  },
+  {
+   "image": "translucent body doing the pose",
+   "speaker": "sir",
+   "line": "Zor zabardasti bilkul na karein, dheere-dheere abhyaas karein.",
+   "say": "ज़ोर ज़बरदस्ती बिल्कुल न करें, धीरे-धीरे अभ्यास करें।",
+   "tag": "YOGA TIP",
+   "fx": "none"
+  },
+  {
+   "image": "translucent body doing the pose",
+   "speaker": "sir",
+   "line": "Chot ya bimari mein doctor se pooch kar hi karein.",
+   "say": "चोट या बीमारी में डॉक्टर से पूछ कर ही करें।",
+   "tag": "YOGA TIP",
+   "fx": "none"
+  },
+  {
+   "image": "translucent body doing the pose",
+   "speaker": "sir",
+   "line": "Ya kisi yog guru ki salah zaroor lein.",
+   "say": "या किसी योग गुरु की सलाह ज़रूर लें।",
+   "tag": "YOGA TIP",
+   "fx": "none"
+  },
+  {
+   "image": "translucent body doing the pose",
+   "speaker": "sir",
+   "line": "Vajrasana aapko kaisa laga, comment mein bataiye!",
+   "say": "वज्रासन आपको कैसा लगा, कमेंट में बताइए!",
+   "tag": "YOGA TIP",
+   "fx": "none"
+  }
+ ],
+ "caption": "Vajrasana: Enhance Digestion & Calm Your Mind | Yoga Sir",
+ "slug": "2026-11-29_h4",
+ "story_no": 31,
+ "yt_title": "Vajrasana: Enhance Digestion & Calm Your Mind | Yoga Sir",
+ "description": "Learn Vajrasana for better digestion and a calm mind. A simple pose for everyone to try after meals.",
+ "comment_question": "Vajrasana aapko kaisa laga, comment mein bataiye!",
+ "hashtags": [
+  "#Vajrasana",
+  "#DigestionYoga",
+  "#YogaForHealth",
+  "#CalmMind",
+  "#MoneyMindHealth",
+  "#healthtips",
+  "#healthfacts",
+  "#sehat",
+  "#swasthya",
+  "#hindihealth",
+  "#healthyfood",
+  "#yoga",
+  "#reelsindia",
+  "#viralreels",
+  "#facebookreels"
+ ],
+ "caption_text": "Vajrasana: Enhance Digestion & Calm Your Mind | Yoga Sir\n\nLearn Vajrasana for better digestion and a calm mind. A simple pose for everyone to try after meals.\n\nVajrasana aapko kaisa laga, comment mein bataiye!\n\nEducational only. Not medical advice. See a doctor if you have a health problem.\n\nFollow Money Mind & Health for a new tip every day!\n\n#Vajrasana #DigestionYoga #YogaForHealth #CalmMind #MoneyMindHealth #healthtips #healthfacts #sehat #swasthya #hindihealth #healthyfood #yoga #reelsindia #viralreels #facebookreels",
+ "pillar": "Health",
+ "format": "yoga",
+ "telegram_caption": "🥗 Money Mind Health · Health · video 4\nVajrasana Se Badhegi Pachan Shakti!"
+}

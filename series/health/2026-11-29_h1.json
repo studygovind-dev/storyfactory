@@ -1,0 +1,195 @@
+{
+ "series": "Seene Ki Jalan Ka Raaz!",
+ "episode": 1,
+ "title": "Seene Ki Jalan Ka Raaz!",
+ "style": "clean medical 3D illustration, a translucent human body silhouette with the organ softly glowing inside it, dark blue background, volumetric light, scientific, highly detailed, vertical 9:16",
+ "img_suffix": "Stylised and clean: no blood, no gore, no surgery, no close-up of a face, no text, no watermark, no logos.",
+ "pic_group": 6,
+ "library": [
+  "stomach",
+  "body"
+ ],
+ "handle": "MONEY MIND & HEALTH",
+ "characters": {
+  "sir": {
+   "look": "calm male health teacher (voice only)",
+   "voice": "hindi_narrator_male"
+  }
+ },
+ "short": true,
+ "mood": "funny",
+ "hook_text": "Acidity Explained",
+ "scenes": [
+  {
+   "image": "a translucent glowing human body with the body part highlighted",
+   "speaker": "sir",
+   "line": "Kya aap jaante hain ki aapke andar... Acidity kaise shuru hoti hai?",
+   "say": "क्या आप जानते हैं कि आपके अंदर... एसिडिटी कैसे शुरू होती है?",
+   "tag": "INSIDE YOUR BODY",
+   "fx": "none"
+  },
+  {
+   "image": "",
+   "speaker": "sir",
+   "line": "Jab aap khana khate hain, yeh pet mein jaata hai.",
+   "say": "जब आप खाना खाते हैं, यह पेट में जाता है।",
+   "tag": "INSIDE YOUR BODY",
+   "fx": "none"
+  },
+  {
+   "image": "",
+   "speaker": "sir",
+   "line": "Pet mein acid khana pachane mein madad karta hai.",
+   "say": "पेट में एसिड खाना पचाने में मदद करता है।",
+   "tag": "INSIDE YOUR BODY",
+   "fx": "none"
+  },
+  {
+   "image": "",
+   "speaker": "sir",
+   "line": "Kabhi-kabhi yeh acid food pipe mein wapas aa jaata hai.",
+   "say": "कभी-कभी यह एसिड फूड पाइप में वापस आ जाता है।",
+   "tag": "INSIDE YOUR BODY",
+   "fx": "none"
+  },
+  {
+   "image": "",
+   "speaker": "sir",
+   "line": "Aapka pet achhe digestion ke liye bana hai.",
+   "say": "आपका पेट अच्छे डाइजेशन के लिए बना है।",
+   "tag": "INSIDE YOUR BODY",
+   "fx": "none"
+  },
+  {
+   "image": "",
+   "speaker": "sir",
+   "line": "Sahi samay par khana sehat ke liye faydemand hai.",
+   "say": "सही समय पर खाना सेहत के लिए फायदेमंद है।",
+   "tag": "INSIDE YOUR BODY",
+   "fx": "none"
+  },
+  {
+   "image": "a clean close-up of that body part glowing softly (medical illustration)",
+   "speaker": "sir",
+   "line": "Chhote meals din bhar mein lena behtar hai.",
+   "say": "छोटे मील्स दिन भर में लेना बेहतर है।",
+   "tag": "INSIDE YOUR BODY",
+   "fx": "none"
+  },
+  {
+   "image": "",
+   "speaker": "sir",
+   "line": "Paani khoob peena bhi digestion mein sahayak hai.",
+   "say": "पानी खूब पीना भी डाइजेशन में सहायक है।",
+   "tag": "INSIDE YOUR BODY",
+   "fx": "none"
+  },
+  {
+   "image": "",
+   "speaker": "sir",
+   "line": "Oily aur spicy khana acidity badha sakta hai.",
+   "say": "ऑयली और स्पाइसी खाना एसिडिटी बढ़ा सकता है।",
+   "tag": "INSIDE YOUR BODY",
+   "fx": "none"
+  },
+  {
+   "image": "",
+   "speaker": "sir",
+   "line": "Bade aur der raat ke khane nuksaan pahuncha sakte hain.",
+   "say": "बड़े और देर रात के खाने नुकसान पहुंचा सकते हैं।",
+   "tag": "INSIDE YOUR BODY",
+   "fx": "none"
+  },
+  {
+   "image": "",
+   "speaker": "sir",
+   "line": "Khane ke turant baad letna theek nahi hai.",
+   "say": "खाने के तुरंत बाद लेटना ठीक नहीं है।",
+   "tag": "INSIDE YOUR BODY",
+   "fx": "none"
+  },
+  {
+   "image": "",
+   "speaker": "sir",
+   "line": "Isse pet ka acid upar ki taraf aa sakta hai.",
+   "say": "इससे पेट का एसिड ऊपर की तरफ आ सकता है।",
+   "tag": "INSIDE YOUR BODY",
+   "fx": "none"
+  },
+  {
+   "image": "the body part healthy, glowing with soft light",
+   "speaker": "sir",
+   "line": "Chhote aur halkey meals samay par lein.",
+   "say": "छोटे और हल्के मील्स समय पर लें।",
+   "tag": "INSIDE YOUR BODY",
+   "fx": "none"
+  },
+  {
+   "image": "",
+   "speaker": "sir",
+   "line": "Khane ke baad turant na lein, thoda tahalein.",
+   "say": "खाने के बाद तुरंत न लेटें, थोड़ा टहलें।",
+   "tag": "INSIDE YOUR BODY",
+   "fx": "none"
+  },
+  {
+   "image": "",
+   "speaker": "sir",
+   "line": "Kam tel aur masale wala bhojan chunein.",
+   "say": "कम तेल और मसाले वाला भोजन चुनें।",
+   "tag": "INSIDE YOUR BODY",
+   "fx": "none"
+  },
+  {
+   "image": "",
+   "speaker": "sir",
+   "line": "Agar acidity aksar hoti hai, toh doctor se milen.",
+   "say": "अगर एसिडिटी अक्सर होती है, तो डॉक्टर से मिलें।",
+   "tag": "INSIDE YOUR BODY",
+   "fx": "none"
+  },
+  {
+   "image": "",
+   "speaker": "sir",
+   "line": "Apni sehat ko hamesha pehli prathmikta dein.",
+   "say": "अपनी सेहत को हमेशा पहली प्राथमिकता दें।",
+   "tag": "INSIDE YOUR BODY",
+   "fx": "none"
+  },
+  {
+   "image": "",
+   "speaker": "sir",
+   "line": "Kya aapko kabhi acidity ki samasya hui hai?",
+   "say": "क्या आपको कभी एसिडिटी की समस्या हुई है?",
+   "tag": "INSIDE YOUR BODY",
+   "fx": "none"
+  }
+ ],
+ "caption": "Acidity Explained: Inside Your Body | Triggers & Tips | Money Mind Health",
+ "slug": "2026-11-29_h1",
+ "story_no": 28,
+ "yt_title": "Acidity Explained: Inside Your Body | Triggers & Tips | Money Mind Health",
+ "description": "Seene ki jalan (acidity) ke peeche kya hai? Hamare Health Sir batayenge aapko pet ke andar ki kahani, triggers aur bachne ke aasaan tareeke.\nApni sehat ka rakhein khayal, Money Mind Health ke saath!",
+ "comment_question": "Kya aapko kabhi acidity ki samasya hui hai?",
+ "hashtags": [
+  "#AcidityRelief",
+  "#Heartburn",
+  "#HealthTipsHindi",
+  "#MoneyMindHealth",
+  "#HealthyDigestion",
+  "#healthtips",
+  "#healthfacts",
+  "#sehat",
+  "#swasthya",
+  "#hindihealth",
+  "#healthyfood",
+  "#yoga",
+  "#reelsindia",
+  "#viralreels",
+  "#facebookreels"
+ ],
+ "caption_text": "Acidity Explained: Inside Your Body | Triggers & Tips | Money Mind Health\n\nSeene ki jalan (acidity) ke peeche kya hai? Hamare Health Sir batayenge aapko pet ke andar ki kahani, triggers aur bachne ke aasaan tareeke.\nApni sehat ka rakhein khayal, Money Mind Health ke saath!\n\nKya aapko kabhi acidity ki samasya hui hai?\n\nEducational only. Not medical advice. See a doctor if you have a health problem.\n\nFollow Money Mind & Health for a new tip every day!\n\n#AcidityRelief #Heartburn #HealthTipsHindi #MoneyMindHealth #HealthyDigestion #healthtips #healthfacts #sehat #swasthya #hindihealth #healthyfood #yoga #reelsindia #viralreels #facebookreels",
+ "pillar": "Health",
+ "format": "anatomy",
+ "telegram_caption": "🥗 Money Mind Health · Health · video 1\nSeene Ki Jalan Ka Raaz!"
+}
