@@ -687,7 +687,7 @@ def send_telegram(final, ep):
     token, chat = env("TELEGRAM_BOT_TOKEN"), env("TELEGRAM_CHAT_ID")
     final = fit_for_telegram(final)
     if ep.get("short"):
-        cap = ep.get("telegram_caption") or f"📌 Story #{ep['story_no']} · Video {ep['episode']} of 3 today\n{ep['title']}"
+        cap = ep.get("telegram_caption") or f"📌 Story #{ep['story_no']} · Video {ep['episode']} of 2 today\n{ep['title']}"
     elif ep.get("story_no"):
         cap = (f"📌 Story #{ep['story_no']} · Part {ep['episode']} of {ep['parts']}\n"
                f"{ep['series']}: {ep['title']}")
@@ -711,7 +711,7 @@ def post_kit(ep):
     """Copy-ready posting details sent right after each daily video."""
     tags = " ".join(ep.get("hashtags") or ["#shorts", "#drama", "#story"])
     if ep.get("short"):
-        follow = f"👉 Follow {HANDLE} for 3 new stories every day!"
+        follow = f"👉 Follow {HANDLE} for a new story every day!"
         return (
             f"📌 Story #{ep['story_no']}\n\n"
             f"━━ TITLE (YouTube / Facebook) ━━\n{ep['yt_title']}\n\n"

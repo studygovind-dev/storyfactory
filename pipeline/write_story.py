@@ -22,7 +22,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from make_episode import ROOT, env, load_dotenv  # noqa: E402
 
 DAILY = ROOT / "series" / "daily"
-SCENES = 16                 # one line each, about 3 s -> 45-55 second Reels (saves ElevenLabs credits)
+SCENES = 12                 # one line each, about 3 s -> about 40 second Reels (short videos keep more viewers)
 
 CARTOON_STYLE = ("3D animated movie still in the style of a Pixar film, cute expressive characters with big "
                  "eyes, exaggerated funny facial expressions, vibrant colors, soft cinematic lighting, vertical 9:16")
@@ -185,15 +185,15 @@ REAL_TOPICS = [
 ]
 
 PROMPT = """You write viral YouTube Shorts / Instagram Reels stories that people watch to the end and rewatch.
-Write ONE complete story for a 45-55 second vertical video. {kind}
+Write ONE complete story for a 35-45 second vertical video. {kind}
 Topic: {topic}
 These stories were already made. Use a DIFFERENT title, names, setting and twist:
 {history}
 
 Rules:
 - Exactly {n} scenes. Each scene is one picture and one spoken line. A new picture every line.
-- The whole story is 110-130 spoken words. Each line 6-11 words. Simple, gripping {lang}.
-- LINE 1 IS THE HOOK, spoken in the first 2 seconds: a shocking, curious or funny statement that makes
+- The whole story is 80-100 spoken words. Each line 6-11 words. Simple, gripping {lang}.
+- LINE 1 IS THE HOOK, at most 8 words, spoken in the first 2 seconds: a shocking, curious or funny statement that makes
   people stop scrolling (examples: "My dog stole my wedding ring.", "Everyone laughed at the waiter. Big mistake.").
 - Structure: hook -> very quick setup -> one problem -> one turn that raises the stakes -> the big
   twist -> payoff -> one strong closing line. No filler: every line moves the story forward.
@@ -404,7 +404,7 @@ def slots(day):
                           "few very common loanwords (phone, school, TV). Example: 'Bhai, yeh kya ho gaya?'")},
     }
     first, second = (("love", "animal") if d % 2 else ("animal", "love"))
-    return [kinds[first], kinds["joke"], kinds[second]]  # 9 AM story, 1 PM joke, 5 PM story
+    return [kinds[first], kinds[second]]  # two story videos a day (love and animal bonds): 1 PM and 7:30 PM
 
 
 
@@ -413,7 +413,7 @@ def main():
     day = sys.argv[1] if len(sys.argv) > 1 else (
         datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=5, minutes=30))).date().isoformat())
     DAILY.mkdir(parents=True, exist_ok=True)
-    todo = [n for n in (1, 2, 3) if not (DAILY / f"{day}_part{n}.json").exists()]
+    todo = [n for n in (1, 2) if not (DAILY / f"{day}_part{n}.json").exists()]
     if not todo:
         print(f"Stories for {day} already written.")
         return

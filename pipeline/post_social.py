@@ -26,7 +26,7 @@ def caption(ep):
         return ep["caption_text"][:2100]
     tags = " ".join(ep.get("hashtags") or ["#story", "#viral"])
     return (f"{ep['yt_title']}\n\n{ep.get('description', '').strip()}\n\n"
-            f"👉 Follow {HANDLE} for 3 new stories every day!\n\n{tags}")[:2100]
+            f"👉 Follow {HANDLE} for a new story every day!\n\n{tags}")[:2100]
 
 
 def check(r, what):
