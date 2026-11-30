@@ -1,0 +1,176 @@
+{
+ "series": "The Rabbit's Deadly Trick",
+ "episode": 1,
+ "title": "The Rabbit's Deadly Trick",
+ "style": "cinematic film still, shot on ARRI Alexa with a 40mm anamorphic lens, dramatic motivated lighting with a soft rim light, rich warm-and-teal colour grade, fine film grain, shallow depth of field, moody atmosphere, beautiful young Indian people with clear natural light wheatish skin, expressive emotional faces and sharp detailed eyes, vertical 9:16",
+ "characters": {
+  "narrator": {
+   "look": "Riya, young woman, around 22, fair skin, long soft wavy dark-brown hair, small silver stud earrings, simple light blue cotton kurta with white embroidery. Kind, expressive face.",
+   "voice": "hindi_female_young"
+  },
+  "Chintu": {
+   "look": "Fluffy white rabbit, short ears, pink nose, a small red thread tied around its neck.",
+   "voice": "hindi_narrator_male"
+  },
+  "Kaal": {
+   "look": "Large male lion, dark golden mane, piercing amber eyes, a prominent scar above its left eye. Looks powerful and menacing.",
+   "voice": "hindi_narrator_male"
+  }
+ },
+ "short": true,
+ "mood": "animal",
+ "hook_text": "Sher ko dhokha!",
+ "scenes": [
+  {
+   "image": "Close-up of Riya's worried face, looking directly at the camera, a tear escaping her eye. Her expression is one of deep concern and sadness.",
+   "speaker": "narrator",
+   "line": "Ek nanha khargosh sher ko kaise haraega?",
+   "fx": "none",
+   "sub": "How will a tiny rabbit defeat a lion?",
+   "say": "एक नन्हा खरगोश शेर को कैसे हराएगा?"
+  },
+  {
+   "image": "Wide shot of a lush green Indian village with small huts, bathed in a soft, ominous light, hinting at a lurking danger. The jungle looms in the background.",
+   "speaker": "narrator",
+   "line": "Hamare gaon mein Kaal naam ka sher tha.",
+   "fx": "none",
+   "sub": "In our village, there was a lion named Kaal.",
+   "say": "हमारे गाँव में काल नाम का शेर था।"
+  },
+  {
+   "image": "Close-up of Kaal, the powerful lion, looking menacingly into the distance, fangs slightly visible. His eyes are piercing and predatory.",
+   "speaker": "narrator",
+   "line": "Woh har din ek jaanwar ka shikar karta.",
+   "fx": "none",
+   "sub": "He hunted an animal every single day.",
+   "say": "वो हर दिन एक जानवर का शिकार करता।"
+  },
+  {
+   "image": "Villagers (old men and women) huddled together in fear, their faces anxious and desperate, looking towards the jungle's edge.",
+   "speaker": "narrator",
+   "line": "Sab log darte the, koi kuch na kar saka.",
+   "fx": "none",
+   "sub": "Everyone was scared, no one could do anything.",
+   "say": "सब लोग डरते थे, कोई कुछ न कर सका।"
+  },
+  {
+   "image": "Riya kneeling, hugging Chintu tightly, her face distraught with tears streaming down. Chintu looks up at her with sad, knowing eyes.",
+   "speaker": "narrator",
+   "line": "Phir ek din, mere Chintu ki baari aayi.",
+   "fx": "none",
+   "sub": "Then one day, it was my Chintu's turn.",
+   "say": "फिर एक दिन, मेरे चिंटू की बारी आई।"
+  },
+  {
+   "image": "Flashback: Riya as a young girl, laughing joyfully and playing with Chintu in a sun-drenched green field. Both look happy and carefree.",
+   "speaker": "narrator",
+   "line": "Woh mera sabse pyara dost aur sahara tha.",
+   "fx": "none",
+   "sub": "He was my dearest friend and support.",
+   "say": "वो मेरा सबसे प्यारा दोस्त और सहारा था।"
+  },
+  {
+   "image": "Riya standing alone, looking towards the jungle with a helpless expression, her fists clenched in despair. Her face shows deep anguish.",
+   "speaker": "narrator",
+   "line": "Mera dil toot gaya, use kaise bachaati?",
+   "fx": "none",
+   "sub": "My heart broke, how could I save him?",
+   "say": "मेरा दिल टूट गया, उसे कैसे बचाती?"
+  },
+  {
+   "image": "Chintu, with the red thread, looks intently into Riya's eyes, then turns and hops away confidently towards the jungle path. Riya watches, puzzled but with a hint of trust.",
+   "speaker": "narrator",
+   "line": "Par Chintu ne aankhon mein dekha, aur chal diya.",
+   "fx": "none",
+   "sub": "But Chintu looked in my eyes, and left.",
+   "say": "पर चिंटू ने आँखों में देखा, और चल दिया।"
+  },
+  {
+   "image": "Chintu hopping confidently through the dense jungle, his eyes determined, showing no fear. He looks focused on a goal.",
+   "speaker": "narrator",
+   "line": "Mujhe laga woh darr gaya, par uske paas plan tha.",
+   "fx": "none",
+   "sub": "I thought he was scared, but he had a plan.",
+   "say": "मुझे लगा वो डर गया, पर उसके पास प्लान था।"
+  },
+  {
+   "image": "Chintu stands calmly before a furious Kaal, whose growling expression shows impatience. Chintu appears to be 'speaking' (implied by body language).",
+   "speaker": "narrator",
+   "line": "Woh der se Kaal ke paas pahuncha, dhokha diya.",
+   "fx": "none",
+   "sub": "He reached Kaal late, deceived him.",
+   "say": "वो देर से काल के पास पहुँचा, धोखा दिया।"
+  },
+  {
+   "image": "Close-up of Kaal's face, now showing confusion and a mix of anger and curiosity as he listens to Chintu's words.",
+   "speaker": "narrator",
+   "line": "Usne kaha, \"ek aur sher mere doston ko le gaya.\"",
+   "fx": "none",
+   "sub": "He said, \"another lion took my friends.\"",
+   "say": "उसने कहा, \"एक और शेर मेरे दोस्तों को ले गया।\""
+  },
+  {
+   "image": "Kaal, now enraged and with a determined expression, follows Chintu towards a dark, old stone well in the heart of the jungle.",
+   "speaker": "narrator",
+   "line": "Gusse mein Kaal uske peeche kuaan tak gaya.",
+   "fx": "none",
+   "sub": "Angrily, Kaal followed him to a well.",
+   "say": "गुस्से में काल उसके पीछे कुएँ तक गया।"
+  },
+  {
+   "image": "Kaal roaring and aggressively jumping into the well, seeing his own reflection distorted in the water below, believing it's another lion. Chintu watches from the side with a subtle look of triumph.",
+   "speaker": "narrator",
+   "line": "Kuaan mein usne parchhai dekhi, aur kood gaya.",
+   "fx": "none",
+   "sub": "In the well, he saw reflection, and jumped.",
+   "say": "कुएँ में उसने परछाई देखी, और कूद गया।"
+  },
+  {
+   "image": "Villagers (the same group from scene 4) are now celebrating joyfully, their faces filled with relief and happiness. Riya smiles, holding Chintu in her arms.",
+   "speaker": "narrator",
+   "line": "Gaon surakshit tha, Kaal ka raj khatam hua.",
+   "fx": "none",
+   "sub": "Village was safe, Kaal's reign ended.",
+   "say": "गाँव सुरक्षित था, काल का राज खत्म हुआ।"
+  },
+  {
+   "image": "Riya looks down at Chintu, her smile fading into a thoughtful, slightly conflicted expression. Chintu looks innocent, unaware of her internal struggle.",
+   "speaker": "narrator",
+   "line": "Par Chintu ki chal se ek jaan chali gayi.",
+   "fx": "none",
+   "sub": "But because of Chintu's trick, a life was lost.",
+   "say": "पर चिंटू की चाल से एक जान चली गई।"
+  },
+  {
+   "image": "Close-up of Riya's conflicted face, looking directly at the camera, her eyes asking a silent question, inviting the viewer's input.",
+   "speaker": "narrator",
+   "line": "Kya jaan bachane ke liye jaan lena sahi tha?",
+   "fx": "none",
+   "sub": "Was it right to take a life to save lives?",
+   "say": "क्या जान बचाने के लिए जान लेना सही था?"
+  }
+ ],
+ "caption": "My Pet Rabbit Tricked a Deadly Lion! 💔",
+ "slug": "2026-11-30_part1",
+ "story_no": 100,
+ "yt_title": "My Pet Rabbit Tricked a Deadly Lion! 💔",
+ "description": "My tiny pet rabbit, Chintu, was chosen as the lion's next meal. \nWhat he did next shocked everyone and saved our village. \nWas his clever trick morally right?",
+ "comment_question": "Jaan bachane ke liye jaan lena sahi tha? Haan ya Na?",
+ "hashtags": [
+  "#moralstory",
+  "#animalstory",
+  "#pyaarkikahani",
+  "#panchatantra",
+  "#story",
+  "#emotionalstory",
+  "#storytime",
+  "#animalbond",
+  "#rabbitstory",
+  "#sachhidosti",
+  "#नैतिककहानी",
+  "#hindikahani",
+  "#hindistory",
+  "#kahani",
+  "#reelsindia"
+ ]
+}

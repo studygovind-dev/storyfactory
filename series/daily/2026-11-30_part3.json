@@ -1,0 +1,176 @@
+{
+ "series": "Chupke Se, Mere Sapne",
+ "episode": 3,
+ "title": "Chupke Se, Mere Sapne",
+ "style": "cinematic film still, shot on ARRI Alexa with a 40mm anamorphic lens, dramatic motivated lighting with a soft rim light, rich warm-and-teal colour grade, fine film grain, shallow depth of field, moody atmosphere, beautiful young Indian people with clear natural light wheatish skin, expressive emotional faces and sharp detailed eyes, vertical 9:16",
+ "characters": {
+  "narrator": {
+   "look": "Siya, young, late 20s, graceful, light wheatish skin, long soft wavy dark-brown hair, small bindi, simple pastel cotton kurta. Expressive eyes.",
+   "voice": "hindi_narrator_female"
+  },
+  "Kabir": {
+   "look": "Young man, early 30s, handsome, light wheatish skin, neat short dark hair, well-dressed in traditional Indian attire for proposal, later in smart casuals (e.g., linen shirt). Gentle, thoughtful eyes.",
+   "voice": "hindi_male_young"
+  },
+  "Siya's Maa": {
+   "look": "Middle-aged woman, late 40s, warm face, light wheatish skin, hair tied back, simple saree. Looks caring but sometimes worried.",
+   "voice": "hindi_female_young"
+  }
+ },
+ "short": true,
+ "mood": "emotional",
+ "hook_text": "RISHTA THUKRA DIYA THA",
+ "scenes": [
+  {
+   "image": "Close-up on Siya's face, late 20s, thoughtful and slightly regretful, as she gently holds a framed photograph of a handsome young man (Kabir) which she has just returned. Her eyes reflect a difficult decision. Warm, soft lighting.",
+   "speaker": "narrator",
+   "line": "Maine ek rishta thukra diya tha.",
+   "fx": "none",
+   "sub": "I had rejected a marriage proposal.",
+   "say": "मैंने एक रिश्ता ठुकरा दिया था।"
+  },
+  {
+   "image": "Siya's Maa, a warm middle-aged woman, smiling encouragingly as she shows a photo of Kabir on her phone to Siya. Siya looks hesitant, her gaze fixed on the phone, a slight frown on her face.",
+   "speaker": "narrator",
+   "line": "Sabko laga Kabir bahut accha ladka hai.",
+   "fx": "none",
+   "sub": "Everyone thought Kabir was a very good boy.",
+   "say": "सबको लगा कबीर बहुत अच्छा लड़का है।"
+  },
+  {
+   "image": "Close-up of Siya's hands sketching passionately in her worn-out sketchbook, charcoal smudges on her fingers. Her face, seen slightly in the background, shows deep focus and joy. Golden hour light streams in.",
+   "speaker": "narrator",
+   "line": "Par mera sapna toh apni kala mein tha.",
+   "fx": "none",
+   "sub": "But my dream was in my art.",
+   "say": "पर मेरा सपना तो अपनी कला में था।"
+  },
+  {
+   "image": "Siya, standing firm, returns the photo of Kabir to her mother, who looks sad and a little disappointed. Siya's expression is resolute, though a hint of conflict is visible.",
+   "speaker": "narrator",
+   "line": "Mujhe laga shaadi meri kala rok degi.",
+   "fx": "none",
+   "sub": "I thought marriage would stop my art.",
+   "say": "मुझे लगा शादी मेरी कला रोक देगी।"
+  },
+  {
+   "image": "Siya, looking surprised and slightly confused, overhears her mother speaking softly on the phone, mentioning 'intezaar' (wait). Siya's face shows she's pondering this unexpected development.",
+   "speaker": "narrator",
+   "line": "Lekin Kabir ke parivaar ne intezaar kiya.",
+   "fx": "none",
+   "sub": "But Kabir's family waited.",
+   "say": "लेकिन कबीर के परिवार ने इंतज़ार किया।"
+  },
+  {
+   "image": "Siya, tired but determined, works late at night in her small studio space, surrounded by canvases, paints, and brushes. Her hair is slightly disheveled, but her eyes are fixed on her work.",
+   "speaker": "narrator",
+   "line": "Main din-raat bas apne chitra banati rahi.",
+   "fx": "none",
+   "sub": "I just kept drawing my pictures day and night.",
+   "say": "मैं दिन-रात बस अपने चित्र बनाती रही।"
+  },
+  {
+   "image": "Close-up of Siya's smartphone screen showing an exciting email notification about an art exhibition offer. Her hand trembles slightly as her face, bright with hope, comes into view.",
+   "speaker": "narrator",
+   "line": "Phir ek din pradarshani ka mauka mila.",
+   "fx": "none",
+   "sub": "Then one day, an exhibition opportunity came.",
+   "say": "फिर एक दिन प्रदर्शनी का मौक़ा मिला।"
+  },
+  {
+   "image": "Siya, eyes wide with curiosity and a hint of suspicion, talks animatedly on the phone. Her expression shows she's trying to figure out who the mystery patron is. She gestures subtly.",
+   "speaker": "narrator",
+   "line": "Pata chala, koi bada aadmi peeche tha.",
+   "fx": "none",
+   "sub": "Found out, a big person was behind it.",
+   "say": "पता चला, कोई बड़ा आदमी पीछे था।"
+  },
+  {
+   "image": "Siya, elegant in a pastel kurta, stands amidst her vibrant artworks in a bustling art gallery. She looks nervous but beaming with pride. The gallery is bright and inviting.",
+   "speaker": "narrator",
+   "line": "Aaj meri pehli kala pradarshani thi.",
+   "fx": "none",
+   "sub": "Today was my first art exhibition.",
+   "say": "आज मेरी पहली कला प्रदर्शनी थी।"
+  },
+  {
+   "image": "Siya's eyes widen in utter surprise as she sees Kabir walking into the gallery. He is dressed smartly, looking at her art with a subtle, warm smile. Their eyes meet briefly.",
+   "speaker": "narrator",
+   "line": "Achank maine Kabir ko dekha wahan.",
+   "fx": "none",
+   "sub": "Suddenly I saw Kabir there.",
+   "say": "अचानक मैंने कबीर को देखा वहाँ।"
+  },
+  {
+   "image": "Close-up on Siya and Kabir. Kabir looks at Siya with a gentle, sincere expression as he speaks. Siya's face is a mix of shock, realization, and dawning understanding.",
+   "speaker": "Kabir",
+   "line": "Main hi tumhara gupth sahara tha.",
+   "fx": "none",
+   "sub": "I was your hidden supporter.",
+   "say": "मैं ही तुम्हारा गुप्त सहारा था।"
+  },
+  {
+   "image": "Flashback: A subtle shot of Kabir discreetly admiring Siya's drawings (perhaps from a photo she posted online, or he saw her sketchbook once). He has a thoughtful, appreciative look.",
+   "speaker": "Kabir",
+   "line": "Maine tumhare chitra pehle dekhe the.",
+   "fx": "none",
+   "sub": "I had seen your drawings before.",
+   "say": "मैंने तुम्हारे चित्र पहले देखे थे।"
+  },
+  {
+   "image": "Kabir gestures towards Siya's artwork with a proud smile, his gaze warm and encouraging. Siya looks at him, a deep understanding and respect dawning in her eyes.",
+   "speaker": "Kabir",
+   "line": "Aur main sapnon ko badhaana chahta tha.",
+   "fx": "none",
+   "sub": "And I wanted to advance your dreams.",
+   "say": "और मैं सपनों को बढ़ाना चाहता था।"
+  },
+  {
+   "image": "Close-up on Siya's face, now teary-eyed but filled with profound affection and respect. She looks at Kabir, a realization washing over her of his silent, unwavering belief.",
+   "speaker": "narrator",
+   "line": "Mujhe ehsaas hua usne mujhpe bharosa kiya.",
+   "fx": "none",
+   "sub": "I realized he had trusted me.",
+   "say": "मुझे एहसास हुआ उसने मुझपर भरोसा किया।"
+  },
+  {
+   "image": "Close-up shot of Siya's hand gently, yet firmly, placed on Kabir's hand. Both look at each other with happy, hopeful smiles, their faces partly visible, showing their connection.",
+   "speaker": "narrator",
+   "line": "Maine apna haath pyaar se uske haath mein diya.",
+   "fx": "none",
+   "sub": "I lovingly placed my hand in his.",
+   "say": "मैंने अपना हाथ प्यार से उसके हाथ में दिया।"
+  },
+  {
+   "image": "Siya looks directly at the camera, her expression thoughtful and subtly questioning, posing the dilemma to the viewer. The background is slightly blurred gallery setting.",
+   "speaker": "narrator",
+   "line": "Kya uska intezaar sahi tha, ya use batana chahiye tha?",
+   "fx": "none",
+   "sub": "Was his waiting right, or should he have told me?",
+   "say": "क्या उसका इंतज़ार सही था, या उसे बताना चाहिए था?"
+  }
+ ],
+ "caption": "I Said No to His Proposal, Then He Became My Secret Angel 🤫",
+ "slug": "2026-11-30_part3",
+ "story_no": 102,
+ "yt_title": "I Said No to His Proposal, Then He Became My Secret Angel 🤫",
+ "description": "I rejected a good marriage proposal, thinking it would crush my artistic dreams. Little did I know, he had a different plan.\nHis silent support changed everything, but was his approach truly right?\nKya uska intezaar sahi tha, ya use batana chahiye tha?",
+ "comment_question": "Kya uska intezaar sahi tha, ya use batana chahiye tha?",
+ "hashtags": [
+  "#lovestory",
+  "#premkahani",
+  "#emotionalstory",
+  "#indianlovestory",
+  "#storytime",
+  "#artdreams",
+  "#arrangedmarriage",
+  "#sachapyaar",
+  "#प्रेमकहानी",
+  "#hindikahani",
+  "#hindistory",
+  "#kahani",
+  "#reelsindia",
+  "#viralreels",
+  "#facebookreels"
+ ]
+}

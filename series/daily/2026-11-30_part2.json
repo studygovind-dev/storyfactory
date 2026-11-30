@@ -1,0 +1,160 @@
+{
+ "series": "The Boss's Impossible Line",
+ "episode": 2,
+ "title": "The Boss's Impossible Line",
+ "style": "3D animated movie still in the style of a Pixar film, cute expressive characters with big eyes, exaggerated funny facial expressions, vibrant colors, soft cinematic lighting, vertical 9:16",
+ "characters": {
+  "narrator": {
+   "look": "",
+   "voice": "hindi_narrator_male"
+  },
+  "Mr. Sharma": {
+   "look": "mid-50s man, fair skin, light wheatish complexion, bald spot, grey hair at temples, spectacles, serious but fair expression, wearing a neat light blue formal shirt and dark trousers. His face shows bright, soft light.",
+   "voice": "hindi_cartoon_male"
+  },
+  "Rahul": {
+   "look": "young man, late 20s, fair skin, light wheatish complexion, neat dark hair, confident and witty expression, wearing a smart casual grey shirt and dark jeans. His face shows bright, soft light.",
+   "voice": "hindi_cartoon_male"
+  }
+ },
+ "short": true,
+ "mood": "funny",
+ "hook_text": "Impossible Puzzle Solved!",
+ "scenes": [
+  {
+   "image": "Close-up on Mr. Sharma's determined face, holding a marker, looking at a whiteboard. Rahul and other employees look puzzled in the background.",
+   "speaker": "narrator",
+   "line": "Boss ne sabko ek mushkil paheli di.",
+   "fx": "none",
+   "say": "बॉस ने सबको एक मुश्किल पहेली दी।"
+  },
+  {
+   "image": "Mr. Sharma pointing proudly at a whiteboard in a modern office, employees look interested.",
+   "speaker": "narrator",
+   "line": "Mr. Sharma hamesha kuch naya karte the.",
+   "fx": "none",
+   "say": "मिस्टर शर्मा हमेशा कुछ नया करते थे।"
+  },
+  {
+   "image": "Mr. Sharma drawing a long, thick horizontal line on a whiteboard with a marker.",
+   "speaker": "Mr. Sharma",
+   "line": "Main yahan ek lambi line banaunga.",
+   "fx": "none",
+   "say": "मैं यहाँ एक लंबी लाइन बनाऊँगा।"
+  },
+  {
+   "image": "Mr. Sharma stepping back, arms crossed, challenging look at the long line. Rahul looks thoughtful.",
+   "speaker": "Mr. Sharma",
+   "line": "Ab ise chhota karke dikhao.",
+   "fx": "none",
+   "say": "अब इसे छोटा करके दिखाओ।"
+  },
+  {
+   "image": "Close-up on Mr. Sharma's finger wagging, emphasizing 'no touching' to confused employees.",
+   "speaker": "Mr. Sharma",
+   "line": "Lekin bina isko chhue, koi touch nahi karega.",
+   "fx": "none",
+   "say": "लेकिन बिना इसको छुए, कोई टच नहीं करेगा।"
+  },
+  {
+   "image": "Employees scratching their heads, some whispering, looking baffled at the line. Rahul is focused.",
+   "speaker": "narrator",
+   "line": "Sab sochne lage, 'Yeh kaise hoga?'",
+   "fx": "none",
+   "say": "सब सोचने लगे, 'यह कैसे होगा?'"
+  },
+  {
+   "image": "Close-up on Rahul's thoughtful face, finger on his chin, eyes narrowed in concentration.",
+   "speaker": "Rahul",
+   "line": "Ek line ko chhota karna... bina chhue?",
+   "fx": "none",
+   "say": "एक लाइन को छोटा करना... बिना छुए?"
+  },
+  {
+   "image": "A lightbulb appears above Rahul's head, he smiles broadly, an 'aha!' moment. Mr. Sharma watches.",
+   "speaker": "narrator",
+   "line": "Phir Rahul ke dimag mein ek idea aaya.",
+   "fx": "none",
+   "say": "फिर राहुल के दिमाग में एक आईडिया आया।"
+  },
+  {
+   "image": "Rahul confidently stepping forward, taking the marker from Mr. Sharma with a respectful nod. Mr. Sharma raises an eyebrow.",
+   "speaker": "Rahul",
+   "line": "Sir, main kar sakta hoon.",
+   "fx": "none",
+   "say": "सर, मैं कर सकता हूँ।"
+  },
+  {
+   "image": "Rahul holding the marker, looking at Mr. Sharma's line intently, ready to draw.",
+   "speaker": "narrator",
+   "line": "Usne Sharma Sir ki line ke paas...",
+   "fx": "none",
+   "say": "उसने शर्मा सर की लाइन के पास..."
+  },
+  {
+   "image": "Rahul drawing a *much longer* line right next to Mr. Sharma's original line. The original line now looks significantly shorter.",
+   "speaker": "narrator",
+   "line": "...ek aur lambi line kheench di.",
+   "fx": "none",
+   "say": "...एक और लंबी लाइन खींच दी।"
+  },
+  {
+   "image": "Mr. Sharma's eyes wide with surprise, then a slow smile spreads on his face. He looks at Rahul with admiration.",
+   "speaker": "Mr. Sharma",
+   "line": "Arre! Meri line toh chhoti ho gayi!",
+   "fx": "none",
+   "say": "अरे! मेरी लाइन तो छोटी हो गई!"
+  },
+  {
+   "image": "Rahul gesturing proudly at the two lines, looking at Mr. Sharma with a clever smirk.",
+   "speaker": "Rahul",
+   "line": "Ji Sir, ab aapki line chhoti dikh rahi hai.",
+   "fx": "none",
+   "say": "जी सर, अब आपकी लाइन छोटी दिख रही है।"
+  },
+  {
+   "image": "Mr. Sharma patting Rahul on the back, laughing heartily. Other employees clap and smile.",
+   "speaker": "Mr. Sharma",
+   "line": "Wah, Rahul! Yeh toh kamaal kar diya.",
+   "fx": "none",
+   "say": "वाह, राहुल! यह तो कमाल कर दिया।"
+  },
+  {
+   "image": "Rahul beaming, Mr. Sharma smiling, the whole office in a cheerful mood. The two lines on the board are clear.",
+   "speaker": "narrator",
+   "line": "Sab khush ho gaye uski hoshiyari par.",
+   "fx": "none",
+   "say": "सब खुश हो गए उसकी होशियारी पर।"
+  },
+  {
+   "image": "Close-up on the two lines on the whiteboard, with a question mark floating above them. A thought-provoking expression.",
+   "speaker": "narrator",
+   "line": "Toh batayiye, kaun zyada hoshiyar tha?",
+   "fx": "none",
+   "say": "तो बताइये, कौन ज़्यादा होशियार था?"
+  }
+ ],
+ "caption": "Boss's Tough Line Challenge: Employee's Clever Trick! 😂",
+ "slug": "2026-11-30_part2",
+ "story_no": 101,
+ "yt_title": "Boss's Tough Line Challenge: Employee's Clever Trick! 😂",
+ "description": "A clever employee finds an ingenious way to shorten a line without touching it. This brain teaser will make you laugh! Who was the real genius here?",
+ "comment_question": "Kaun zyada hoshiyar tha? Boss ya Rahul?",
+ "hashtags": [
+  "#hindijokes",
+  "#funnyreels",
+  "#comedy",
+  "#akbarbirbal",
+  "#funnystory",
+  "#storytime",
+  "#OfficeHumor",
+  "#chutkule",
+  "#मज़ेदारकहानी",
+  "#hindikahani",
+  "#hindistory",
+  "#kahani",
+  "#reelsindia",
+  "#viralreels",
+  "#facebookreels"
+ ]
+}
