@@ -77,6 +77,19 @@ def post_facebook_reel(video, ep, page, token):
                                    "description": caption(ep), "access_token": token}, timeout=120),
           "Facebook Reel publish")
     print(f"Facebook Reels: {'uploaded as draft (test)' if TEST else 'posted'} reel {s['video_id']}")
+    q = (ep.get("comment_question") or "").strip()
+    if q and not TEST:  # a first comment from the Page starts the conversation (comments help Facebook show a Reel)
+        for attempt in range(4):
+            time.sleep(35)  # the Reel needs a moment to finish processing
+            try:
+                c = requests.post(f"{GRAPH}/{s['video_id']}/comments",
+                                  data={"message": f"{q} 👇 Comment karke batao!", "access_token": token}, timeout=60)
+            except requests.RequestException:
+                continue
+            if c.ok:
+                print("First comment posted.")
+                break
+            print(f"  first comment not posted yet ({c.status_code}): {c.text[:120]}")
 
 
 def public_link(video):

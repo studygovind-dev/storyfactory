@@ -20,8 +20,8 @@ from make_episode import ROOT, env, load_dotenv, send_telegram  # noqa: E402
 from post_social import mmh_token_problem, post_mmh  # noqa: E402
 
 IST = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
-ALL_TIMES = [(8, 0), (10, 30), (13, 0), (15, 30), (18, 0), (20, 30)]
-PER_DAY = max(1, min(6, int(os.environ.get("MMH_PER_DAY", "5") or 5)))
+ALL_TIMES = [(9, 0), (14, 0), (19, 30), (12, 0), (17, 0), (21, 30)]
+PER_DAY = max(1, min(6, int(os.environ.get("MMH_PER_DAY", "3") or 3)))
 SEND_AT = {n + 1: ALL_TIMES[n] for n in range(PER_DAY)}
 START_EARLY = datetime.timedelta(minutes=75)
 HEALTH = ROOT / "series" / "health"

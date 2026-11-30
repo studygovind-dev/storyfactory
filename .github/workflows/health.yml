@@ -43,7 +43,7 @@ jobs:
       MM_FB_PAGE_ID: ${{ secrets.MM_FB_PAGE_ID }}
       MM_FB_PAGE_TOKEN: ${{ secrets.MM_FB_PAGE_TOKEN }}
       GH_TOKEN: ${{ github.token }}
-      MMH_PER_DAY: ${{ vars.MMH_PER_DAY || '5' }}
+      MMH_PER_DAY: ${{ vars.MMH_PER_DAY || '3' }}
       # No ELEVEN_API_KEY here on purpose: these videos use the free voices so ElevenLabs credits go to the stories.
     steps:
       - uses: actions/checkout@v4

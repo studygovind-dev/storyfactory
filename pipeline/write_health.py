@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Money Mind Health: 5 videos a day (MMH_PER_DAY, 1-6), about 55 seconds each, three pillars:
+Money Mind Health: 3 videos a day (MMH_PER_DAY, 1-6), about 40 seconds each, three pillars:
 
   HEALTH  funny "talking food / body part" characters, plus calm yoga how-to videos
   MONEY   funny "talking money idea" characters (SIP, emergency fund, UPI fraud...), SEBI-safe, educational
@@ -16,9 +16,9 @@ from make_episode import ROOT, load_dotenv  # noqa: E402
 from write_story import ask_gemini  # noqa: E402
 
 HEALTH = ROOT / "series" / "health"
-PER_DAY = max(1, min(6, int(os.environ.get("MMH_PER_DAY", "5") or 5)))
+PER_DAY = max(1, min(6, int(os.environ.get("MMH_PER_DAY", "3") or 3)))
 SLOT_PILLARS = ["Health", "Mind", "Money", "Health", "Mind", "Money"]  # video 1..6
-SCENES = 18  # about 55 seconds
+SCENES = 12  # about 40 seconds: short videos keep more viewers to the end
 HANDLE = "MONEY MIND & HEALTH"
 
 STYLE_CHARACTER = ("3D animated movie still in the style of a Pixar film, one cute glossy non-human cartoon "
@@ -200,7 +200,8 @@ SAFE FACTS the characters may use (stay inside them, add nothing risky): {facts}
 {pillar_rules}
 
 Rules:
-- Exactly 18 scenes in 6 GROUPS of 3 lines. The SAME character speaks all 3 lines of a group (one picture per
+- THE FIRST LINE IS THE HOOK, at most 8 words, spoken in the first 2 seconds: a surprising fact or a question aimed straight at the viewer ("Aap ye galti roz karte ho?"). Never start with a greeting or an introduction.
+- Exactly 12 scenes in 4 GROUPS of 3 lines. The SAME character speaks all 3 lines of a group (one picture per
   group). 2-3 characters in total; the first line of the video is a funny, loud hook from the subject.
 - Language: funny street-style (tapori) Hindi: short punchy lines, words like "arre bhai", "bhidu", "bole toh",
   "lafda", "ekdum", "tension nahi lene ka". Mostly Hindi words. Each line 6-12 words.
@@ -239,7 +240,8 @@ TOPIC: {subject}
 SAFE FACTS (stay inside them, add nothing invented): {facts}
 
 Rules:
-- Exactly 18 scenes, one short sentence each (6-12 words), one speaker only: the key "sir".
+- THE FIRST LINE IS THE HOOK, at most 8 words, spoken in the first 2 seconds: a surprising fact or a question aimed straight at the viewer ("Aap ye galti roz karte ho?"). Never start with a greeting or an introduction.
+- Exactly 12 scenes, one short sentence each (6-11 words), one speaker only: the key "sir".
 - Structure: (1) a hook that makes people curious, like "Kya aapne kabhi socha hai ki..."; (2) the name of the
   effect in simple words (English term + what it means in Hindi); (3) a relatable everyday Indian example in
   2-3 lines (friends, family, shopping, work, relationships); (4) what researchers have generally observed (no
@@ -253,7 +255,7 @@ Rules:
 - Calm teacher tone, short sentences, no slang.
 - "tag" on every scene: "PSYCHOLOGY FACT". "speaker": "sir".
 - "image": for scene 1 describe the glowing brain (e.g. "a glowing brain with neon blue neural pathways, slow
-  light pulses"); for scene 10 describe another view of the brain (e.g. "a brain with warm orange and violet
+  light pulses"); for scene 7 describe another view of the brain (e.g. "a brain with warm orange and violet
   light, close-up of neurons"). Other scenes may repeat the text. No people, no text.
 - hook_text: 2-5 English words, the effect's name or a curious question. Titles etc. in English / roman letters.
 These titles were already made. Choose a different title and examples:
@@ -275,16 +277,17 @@ POSE: {subject}
 SAFE FACTS (stay inside them, add nothing risky): {facts}
 
 Rules:
-- Exactly 18 scenes, one short sentence each (6-12 words), one speaker only: the key "sir".
+- THE FIRST LINE IS THE HOOK, at most 8 words, spoken in the first 2 seconds: a surprising fact or a question aimed straight at the viewer ("Aap ye galti roz karte ho?"). Never start with a greeting or an introduction.
+- Exactly 12 scenes, one short sentence each (6-11 words), one speaker only: the key "sir".
 - Structure: (1) a friendly hook; (2) the pose name (Sanskrit name + Hindi meaning); (3) three clear steps, one
-  or two lines each, easy for a beginner; (4) the gentle benefit (no cures, no medical claims, say "can help you
+  line each, easy for a beginner; (4) the gentle benefit (no cures, no medical claims, say "can help you
   feel", "gentle stretch"); (5) a caution: go slowly, stop if there is pain, do not do it with an injury or
   health problem without asking a doctor or a trained teacher; (6) last line: a question to comment on.
 - "say" = the line in Devanagari exactly as spoken, real Hindi words, no English phrases spelled in Devanagari
   (the pose name may stay). "line" = the SAME words in English letters.
 - "tag" on every scene: "YOGA TIP". "speaker": "sir".
-- "image": for scene 1 describe the translucent body in the starting position; for scene 7 the body in the
-  finished pose with the spine and the working muscles glowing; for scene 13 a close-up of the glowing back or
+- "image": for scene 1 describe the translucent body in the starting position; for scene 5 the body in the
+  finished pose with the spine and the working muscles glowing; for scene 9 a close-up of the glowing back or
   muscle area that the pose works. Whole-body anatomy, no face close-ups, no text.
 - hook_text: 2-5 English words (the pose name). Titles etc. in English / roman letters.
 These titles were already made. Choose a different title:
@@ -306,7 +309,8 @@ TOPIC: {subject}
 SAFE FACTS (stay inside them, add nothing risky): {facts}
 
 Rules:
-- Exactly 18 scenes, one short sentence each (6-12 words), one speaker only: the key "sir".
+- THE FIRST LINE IS THE HOOK, at most 8 words, spoken in the first 2 seconds: a surprising fact or a question aimed straight at the viewer ("Aap ye galti roz karte ho?"). Never start with a greeting or an introduction.
+- Exactly 12 scenes, one short sentence each (6-11 words), one speaker only: the key "sir".
 - Structure: (1) a curious hook ("Kya aap jaante hain ki aapke andar ... kya karta hai?"); (2) what this body part
   does, in simple words; (3) what helps it (food, habits); (4) what harms it; (5) two simple tips; (6) one line to
   see a doctor if there is a real problem; (7) last line: a question that makes people comment.
@@ -314,8 +318,8 @@ Rules:
 - "say" = the line in Devanagari exactly as spoken, real Hindi words, no English phrases spelled in Devanagari
   (body-part names and medical words may stay). "line" = the SAME words in English letters.
 - "tag" on every scene: "INSIDE YOUR BODY". "speaker": "sir".
-- "image": scene 1: a translucent glowing human body with the body part highlighted; scene 7: a clean close-up of
-  that body part glowing softly (medical illustration); scene 13: the body part healthy, glowing with soft light.
+- "image": scene 1: a translucent glowing human body with the body part highlighted; scene 5: a clean close-up of
+  that body part glowing softly (medical illustration); scene 9: the body part healthy, glowing with soft light.
   Stylised and clean: no blood, no gore, no surgery, no face close-ups, no text.
 - hook_text: 2-5 English words. Titles etc. in English / roman letters.
 These titles were already made. Choose a different title:
@@ -463,11 +467,11 @@ def make_one(day, n, history):
                     sc["tag"] = story["characters"][first["speaker"]].get("name", "").upper()
         style, suffix, pic_group = STYLE_CHARACTER, SUFFIX_CHARACTER, 3
     elif fmt == "lecture":
-        style, suffix, pic_group = STYLE_BRAIN, SUFFIX_BRAIN, 9
+        style, suffix, pic_group = STYLE_BRAIN, SUFFIX_BRAIN, 6
     elif fmt == "anatomy":
-        style, suffix, pic_group = STYLE_ANATOMY, SUFFIX_ANATOMY, 6
+        style, suffix, pic_group = STYLE_ANATOMY, SUFFIX_ANATOMY, 4
     else:
-        style, suffix, pic_group = STYLE_YOGA, SUFFIX_YOGA, 6
+        style, suffix, pic_group = STYLE_YOGA, SUFFIX_YOGA, 4
     chars = {k: {"look": c.get("look", ""), "voice": c["voice"]} for k, c in story["characters"].items()}
     tags = [t if t.startswith("#") else "#" + t for t in story.get("hashtags", []) if isinstance(t, str)]
     all_tags = []
