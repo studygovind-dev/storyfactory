@@ -1,0 +1,146 @@
+{
+ "series": "Pehli Sankhya Ka Jadoo!",
+ "episode": 2,
+ "title": "Pehli Sankhya Ka Jadoo!",
+ "style": "cinematic 3D render of a glowing human brain with neon blue and violet neural pathways, dark background, soft volumetric light, ultra detailed, vertical 9:16",
+ "img_suffix": "No people, no faces, no text, no watermark, no logos.",
+ "pic_group": 6,
+ "library": [
+  "brain"
+ ],
+ "handle": "MONEY MIND & HEALTH",
+ "characters": {
+  "sir": {
+   "look": "calm male psychology teacher (voice only)",
+   "voice": "hindi_narrator_male"
+  }
+ },
+ "short": true,
+ "mood": "emotional",
+ "hook_text": "First Number's Power",
+ "scenes": [
+  {
+   "image": "a glowing brain with neon blue neural pathways, slow light pulses",
+   "speaker": "sir",
+   "line": "Kya pehli sankhya aapka dimag ghuma deti hai?",
+   "say": "क्या पहली संख्या आपका दिमाग घुमा देती है?",
+   "tag": "PSYCHOLOGY FACT",
+   "fx": "none"
+  },
+  {
+   "image": "a glowing brain with neural activity, slow pulsing lights",
+   "speaker": "sir",
+   "line": "Ise Anchoring Bias kehte hain, yaani pehla prabhav.",
+   "say": "इसे एंकरिंग बायस कहते हैं, यानि पहला प्रभाव।",
+   "tag": "PSYCHOLOGY FACT",
+   "fx": "none"
+  },
+  {
+   "image": "a glowing brain with neural activity, slow pulsing lights",
+   "speaker": "sir",
+   "line": "Bazar mein vikreta oonchi keemat pehle batata hai.",
+   "say": "बाजार में विक्रेता ऊँची कीमत पहले बताता है।",
+   "tag": "PSYCHOLOGY FACT",
+   "fx": "none"
+  },
+  {
+   "image": "a glowing brain with neural activity, slow pulsing lights",
+   "speaker": "sir",
+   "line": "Yah oonchi keemat aapke man mein ek anchor ban jaati hai.",
+   "say": "यह ऊँची कीमत आपके मन में एक एंकर बन जाती है।",
+   "tag": "PSYCHOLOGY FACT",
+   "fx": "none"
+  },
+  {
+   "image": "a glowing brain with neural activity, slow pulsing lights",
+   "speaker": "sir",
+   "line": "Phir aapko usse kam keemat bhi sasti lagti hai.",
+   "say": "फिर आपको उससे कम कीमत भी सस्ती लगती है।",
+   "tag": "PSYCHOLOGY FACT",
+   "fx": "none"
+  },
+  {
+   "image": "a glowing brain with neural activity, slow pulsing lights",
+   "speaker": "sir",
+   "line": "Shodh kartao ne dekha hai ki pehla number bahut prabhavit karta hai.",
+   "say": "शोधकर्ताओं ने देखा है कि पहला नंबर बहुत प्रभावित करता है।",
+   "tag": "PSYCHOLOGY FACT",
+   "fx": "none"
+  },
+  {
+   "image": "a brain with warm orange and violet light, close-up of neurons",
+   "speaker": "sir",
+   "line": "Yah aapke kharidne aur bechne ke faislon ko prabhavit karta hai.",
+   "say": "यह आपके खरीदने और बेचने के फैसलों को प्रभावित करता है।",
+   "tag": "PSYCHOLOGY FACT",
+   "fx": "none"
+  },
+  {
+   "image": "a glowing brain with neural activity, slow pulsing lights",
+   "speaker": "sir",
+   "line": "Hamesha doosri jankariyon par bhi dhyan dein.",
+   "say": "हमेशा दूसरी जानकारियों पर भी ध्यान दें।",
+   "tag": "PSYCHOLOGY FACT",
+   "fx": "none"
+  },
+  {
+   "image": "a glowing brain with neural activity, slow pulsing lights",
+   "speaker": "sir",
+   "line": "Apni research karein aur vikalpon ko dekhein.",
+   "say": "अपनी रिसर्च करें और विकल्पों को देखें।",
+   "tag": "PSYCHOLOGY FACT",
+   "fx": "none"
+  },
+  {
+   "image": "a glowing brain with neural activity, slow pulsing lights",
+   "speaker": "sir",
+   "line": "Pehle prabhav se khud ko bachana samajhdari hai.",
+   "say": "पहले प्रभाव से खुद को बचाना समझदारी है।",
+   "tag": "PSYCHOLOGY FACT",
+   "fx": "none"
+  },
+  {
+   "image": "a glowing brain with neural activity, slow pulsing lights",
+   "speaker": "sir",
+   "line": "Jaagruk rehkar aap behtar nirnay le sakte hain.",
+   "say": "जागरूक रहकर आप बेहतर निर्णय ले सकते हैं।",
+   "tag": "PSYCHOLOGY FACT",
+   "fx": "none"
+  },
+  {
+   "image": "a glowing brain with neural activity, slow pulsing lights",
+   "speaker": "sir",
+   "line": "Kya aapne kabhi Anchoring Bias mahsus kiya hai?",
+   "say": "क्या आपने कभी एंकरिंग बायस महसूस किया है?",
+   "tag": "PSYCHOLOGY FACT",
+   "fx": "none"
+  }
+ ],
+ "caption": "Kya Pehli Sankhya Aapke Faisle Badal Deti Hai?",
+ "slug": "2026-12-01_h2",
+ "story_no": 34,
+ "yt_title": "Kya Pehli Sankhya Aapke Faisle Badal Deti Hai?",
+ "description": "Seekhiye Anchoring Bias ka raaz. Kaise aapke faisle pr prabhav padta hai.",
+ "comment_question": "Kya aapne kabhi anchoring bias ka anubhav kiya hai?",
+ "hashtags": [
+  "#AnchoringBias",
+  "#PsychologyFacts",
+  "#MindGames",
+  "#DecisionMaking",
+  "#CognitiveBias",
+  "#psychology",
+  "#mindset",
+  "#humanbehavior",
+  "#brainfacts",
+  "#selfimprovement",
+  "#mindblown",
+  "#reelsindia",
+  "#viralreels",
+  "#facebookreels",
+  "#हिंदी"
+ ],
+ "caption_text": "Kya Pehli Sankhya Aapke Faisle Badal Deti Hai?\n\nSeekhiye Anchoring Bias ka raaz. Kaise aapke faisle pr prabhav padta hai.\n\nKya aapne kabhi anchoring bias ka anubhav kiya hai?\n\nEducational only. Not a substitute for professional mental-health care.\n\nFollow Money Mind & Health for a new tip every day!\n\n#AnchoringBias #PsychologyFacts #MindGames #DecisionMaking #CognitiveBias #psychology #mindset #humanbehavior #brainfacts #selfimprovement #mindblown #reelsindia #viralreels #facebookreels #हिंदी",
+ "pillar": "Mind",
+ "format": "lecture",
+ "telegram_caption": "🧠 Money Mind Health · Mind · video 2\nPehli Sankhya Ka Jadoo!"
+}

@@ -1,0 +1,148 @@
+{
+ "series": "Credit Card Ka Jhol Jhaal",
+ "episode": 3,
+ "title": "Credit Card Ka Jhol Jhaal",
+ "style": "3D animated movie still in the style of a Pixar film, one cute glossy non-human cartoon mascot character with big expressive eyes, arms and legs and a small headband, centered, simple clean colourful background, sharp focus, hyper-detailed, soft cinematic lighting, vertical 9:16",
+ "img_suffix": "The character is NOT a person: no human face, no girl, no boy, no extra people. No text, no watermark, no logos.",
+ "pic_group": 3,
+ "library": [],
+ "handle": "MONEY MIND & HEALTH",
+ "characters": {
+  "CREDIT_CARD_BHAI": {
+   "look": "A rectangular, shiny blue plastic card with arms, legs, big expressive eyes, a small red bandana, and a chip on its forehead. Looks confident and a bit mischievous.",
+   "voice": "hindi_male_young"
+  },
+  "GULLAK_RANI": {
+   "look": "A cute pink ceramic piggy bank with a slot on its back, little arms and legs, big innocent eyes, and a floral headband. Looks wise and a bit concerned.",
+   "voice": "hindi_cartoon_female"
+  }
+ },
+ "short": true,
+ "mood": "emotional",
+ "hook_text": "Free Money Illusion",
+ "scenes": [
+  {
+   "image": "[[CREDIT_CARD_BHAI]] shiny blue, rectangular, arms, legs, big expressive eyes, small red bandana, chip on forehead, looking confident and a bit mischievous.",
+   "speaker": "CREDIT_CARD_BHAI",
+   "line": "Ye free ka paisa nahi, bhai! Jhol hai!",
+   "say": "ये फ़्री का पैसा नहीं, भाई! झोल है!",
+   "tag": "CREDIT_CARD_BHAI",
+   "fx": "none"
+  },
+  {
+   "image": "[[CREDIT_CARD_BHAI]] shiny blue, rectangular, arms, legs, big expressive eyes, small red bandana, chip on forehead, looking confident and a bit mischievous.",
+   "speaker": "CREDIT_CARD_BHAI",
+   "line": "Main hoon tumhara Credit Card Bhai, bade kaam ki cheez hoon.",
+   "say": "मैं हूँ तुम्हारा क्रेडिट कार्ड भाई, बड़े काम की चीज़ हूँ।",
+   "tag": "CREDIT_CARD_BHAI",
+   "fx": "none"
+  },
+  {
+   "image": "[[CREDIT_CARD_BHAI]] shiny blue, rectangular, arms, legs, big expressive eyes, small red bandana, chip on forehead, looking confident and a bit mischievous.",
+   "speaker": "CREDIT_CARD_BHAI",
+   "line": "Time pe poora bill bhar diya? Koi extra charge nahi!",
+   "say": "टाइम पे पूरा बिल भर दिया? कोई एक्स्ट्रा चार्ज नहीं!",
+   "tag": "CREDIT_CARD_BHAI",
+   "fx": "none"
+  },
+  {
+   "image": "[[GULLAK_RANI]] cute pink ceramic piggy bank, slot on back, little arms and legs, big innocent eyes, floral headband, looking a bit concerned but wise.",
+   "speaker": "GULLAK_RANI",
+   "line": "Main hoon tumhari Gullak Rani, mera suno toh fayda hoga.",
+   "say": "मैं हूँ तुम्हारी गुल्लक रानी, मेरा सुनो तो फायदा होगा।",
+   "tag": "GULLAK_RANI",
+   "fx": "none"
+  },
+  {
+   "image": "[[GULLAK_RANI]] cute pink ceramic piggy bank, slot on back, little arms and legs, big innocent eyes, floral headband, looking a bit concerned but wise.",
+   "speaker": "GULLAK_RANI",
+   "line": "Bill baaki rakha toh ek dum bhaari byaaj lagega.",
+   "say": "बिल बाकी रखा तो एक दम भारी ब्याज लगेगा।",
+   "tag": "GULLAK_RANI",
+   "fx": "none"
+  },
+  {
+   "image": "[[GULLAK_RANI]] cute pink ceramic piggy bank, slot on back, little arms and legs, big innocent eyes, floral headband, looking a bit concerned but wise.",
+   "speaker": "GULLAK_RANI",
+   "line": "Hamesha poora bill time par bharo, tension kaahe ko paalna?",
+   "say": "हमेशा पूरा बिल टाइम पर भरो, टेंशन काहे को पालना?",
+   "tag": "GULLAK_RANI",
+   "fx": "none"
+  },
+  {
+   "image": "[[CREDIT_CARD_BHAI]] shiny blue, rectangular, arms, legs, big expressive eyes, small red bandana, chip on forehead, looking a bit more serious and warning.",
+   "speaker": "CREDIT_CARD_BHAI",
+   "line": "Zaroori kharchon mein main kaam aata hoon, emergency ka saathi hoon.",
+   "say": "ज़रूरी खर्चों में मैं काम आता हूँ, इमरजेंसी का साथी हूँ।",
+   "tag": "CREDIT_CARD_BHAI",
+   "fx": "none"
+  },
+  {
+   "image": "[[CREDIT_CARD_BHAI]] shiny blue, rectangular, arms, legs, big expressive eyes, small red bandana, chip on forehead, looking a bit more serious and warning.",
+   "speaker": "CREDIT_CARD_BHAI",
+   "line": "Par zyada istemal kiya toh jeb khaali ho jaayegi, dhyaan rakhna.",
+   "say": "पर ज़्यादा इस्तेमाल किया तो जेब खाली हो जाएगी, ध्यान रखना।",
+   "tag": "CREDIT_CARD_BHAI",
+   "fx": "none"
+  },
+  {
+   "image": "[[CREDIT_CARD_BHAI]] shiny blue, rectangular, arms, legs, big expressive eyes, small red bandana, chip on forehead, looking a bit more serious and warning.",
+   "speaker": "CREDIT_CARD_BHAI",
+   "line": "Investment bhi aise hi hota hai, market risk hai, bhai!",
+   "say": "इन्वेस्टमेंट भी ऐसे ही होता है, मार्केट रिस्क है, भाई!",
+   "tag": "CREDIT_CARD_BHAI",
+   "fx": "none"
+  },
+  {
+   "image": "[[GULLAK_RANI]] cute pink ceramic piggy bank, slot on back, little arms and legs, big innocent eyes, floral headband, looking thoughtful and inviting comments.",
+   "speaker": "GULLAK_RANI",
+   "line": "Soch samajh ke istemal karo, nahi toh bada lafda ho jaayega.",
+   "say": "सोच समझ के इस्तेमाल करो, नहीं तो बड़ा लाफड़ा हो जाएगा।",
+   "tag": "GULLAK_RANI",
+   "fx": "none"
+  },
+  {
+   "image": "[[GULLAK_RANI]] cute pink ceramic piggy bank, slot on back, little arms and legs, big innocent eyes, floral headband, looking thoughtful and inviting comments.",
+   "speaker": "GULLAK_RANI",
+   "line": "Aur badi financial salah ke liye SEBI-registered adviser se poocho.",
+   "say": "और बड़ी फाइनेंसियल सलाह के लिए सेबी-रजिस्टर्ड एडवाइज़र से पूछो।",
+   "tag": "GULLAK_RANI",
+   "fx": "none"
+  },
+  {
+   "image": "[[GULLAK_RANI]] cute pink ceramic piggy bank, slot on back, little arms and legs, big innocent eyes, floral headband, looking thoughtful and inviting comments.",
+   "speaker": "GULLAK_RANI",
+   "line": "Tum batao, kab-kab Credit Card kaam aaya hai?",
+   "say": "तुम बताओ, कब-कब क्रेडिट कार्ड काम आया है?",
+   "tag": "GULLAK_RANI",
+   "fx": "none"
+  }
+ ],
+ "caption": "Credit Card Se Paise Ka Jhol Jhaal Samajho! (Asli Sach!)",
+ "slug": "2026-12-01_h3",
+ "story_no": 35,
+ "yt_title": "Credit Card Se Paise Ka Jhol Jhaal Samajho! (Asli Sach!)",
+ "description": "Credit Card ke sahi istemal se ban sakte ho smart. Galat chalaaya toh ho sakta hai nuksan.\nSamjho Credit Card ki asli kahani!",
+ "comment_question": "Aap Credit Card ko kaise use karte ho – convenience ke liye ya emergency ke liye? Batao comments mein!",
+ "hashtags": [
+  "#CreditCardTips",
+  "#MoneyMindHealth",
+  "#FinancialLiteracy",
+  "#SmartSpending",
+  "#TaporiFinance",
+  "#moneytips",
+  "#personalfinance",
+  "#paisa",
+  "#savemoney",
+  "#moneymindset",
+  "#budgeting",
+  "#reelsindia",
+  "#viralreels",
+  "#facebookreels",
+  "#हिंदी"
+ ],
+ "caption_text": "Credit Card Se Paise Ka Jhol Jhaal Samajho! (Asli Sach!)\n\nCredit Card ke sahi istemal se ban sakte ho smart. Galat chalaaya toh ho sakta hai nuksan.\nSamjho Credit Card ki asli kahani!\n\nAap Credit Card ko kaise use karte ho – convenience ke liye ya emergency ke liye? Batao comments mein!\n\nEducational only. Not investment advice. Investments are subject to market risks; read all scheme-related documents. Consult a SEBI-registered adviser.\n\nFollow Money Mind & Health for a new tip every day!\n\n#CreditCardTips #MoneyMindHealth #FinancialLiteracy #SmartSpending #TaporiFinance #moneytips #personalfinance #paisa #savemoney #moneymindset #budgeting #reelsindia #viralreels #facebookreels #हिंदी",
+ "pillar": "Money",
+ "format": "character",
+ "telegram_caption": "💰 Money Mind Health · Money · video 3\nCredit Card Ka Jhol Jhaal"
+}

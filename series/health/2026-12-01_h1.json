@@ -1,0 +1,148 @@
+{
+ "series": "Protein Ka Raaz: Body Banane Ka Jugaad!",
+ "episode": 1,
+ "title": "Protein Ka Raaz: Body Banane Ka Jugaad!",
+ "style": "3D animated movie still in the style of a Pixar film, one cute glossy non-human cartoon mascot character with big expressive eyes, arms and legs and a small headband, centered, simple clean colourful background, sharp focus, hyper-detailed, soft cinematic lighting, vertical 9:16",
+ "img_suffix": "The character is NOT a person: no human face, no girl, no boy, no extra people. No text, no watermark, no logos.",
+ "pic_group": 3,
+ "library": [],
+ "handle": "MONEY MIND & HEALTH",
+ "characters": {
+  "DAL_BHAI": {
+   "look": "Ek chamakta hua stainless steel ka dal katora, bade gol chehre aur chanchal aankhon ke saath. Uske sar par ek choti si lal rang ki patti bandhi hai, haath aur pair bhi hain.",
+   "voice": "hindi_cartoon_male"
+  },
+  "PANEER_DIDI": {
+   "look": "Ek gora, naram paneer ka tukda, bade bade gol chehre aur shant aankhon ke saath. Uske sar par ek safed rang ki patti bandhi hai, chote haath aur pair bhi hain.",
+   "voice": "hindi_cartoon_female"
+  }
+ },
+ "short": true,
+ "mood": "funny",
+ "hook_text": "Protein Power Secret",
+ "scenes": [
+  {
+   "image": "[[DAL_BHAI]] screen par uchalta hua, ekdum excited.",
+   "speaker": "DAL_BHAI",
+   "line": "Body banane ki tension hai kya, bhidu?",
+   "say": "बॉडी बनाने की टेंशन है क्या, भिडू?",
+   "tag": "DAL BHAI",
+   "fx": "none"
+  },
+  {
+   "image": "[[DAL_BHAI]] screen par uchalta hua, ekdum excited.",
+   "speaker": "DAL_BHAI",
+   "line": "Main hoon protein ka baap, tera Dal Bhai!",
+   "say": "मैं हूं प्रोटीन का बाप, तेरा दाल भाई!",
+   "tag": "DAL BHAI",
+   "fx": "none"
+  },
+  {
+   "image": "[[DAL_BHAI]] screen par uchalta hua, ekdum excited.",
+   "speaker": "DAL_BHAI",
+   "line": "Meri kami se haddiyan kamzor pad sakti hain, sambhaal!",
+   "say": "मेरी कमी से हड्डियां कमज़ोर पड़ सकती हैं, सम्भाल!",
+   "tag": "DAL BHAI",
+   "fx": "none"
+  },
+  {
+   "image": "[[PANEER_DIDI]] cute smile ke saath screen par khadi hai, haath kamar par.",
+   "speaker": "PANEER_DIDI",
+   "line": "Arre main hoon Paneer Didi, sehat ka raaz!",
+   "say": "अरे मैं हूं पनीर दीदी, सेहत का राज़!",
+   "tag": "PANEER DIDI",
+   "fx": "none"
+  },
+  {
+   "image": "[[PANEER_DIDI]] cute smile ke saath screen par khadi hai, haath kamar par.",
+   "speaker": "PANEER_DIDI",
+   "line": "Mujhmein, ande aur sprouts mein bharpur protein milega.",
+   "say": "मुझमें, अंडे और स्प्राउट्स में भरपूर प्रोटीन मिलेगा।",
+   "tag": "PANEER DIDI",
+   "fx": "none"
+  },
+  {
+   "image": "[[PANEER_DIDI]] cute smile ke saath screen par khadi hai, haath kamar par.",
+   "speaker": "PANEER_DIDI",
+   "line": "Har meal mein thoda sa daal, ekdum mast ho jaega.",
+   "say": "हर मील में थोड़ा सा डाल, एकदम मस्त हो जाएगा।",
+   "tag": "PANEER DIDI",
+   "fx": "none"
+  },
+  {
+   "image": "[[DAL_BHAI]] sochne waali pose mein, ek ungli chin par.",
+   "speaker": "DAL_BHAI",
+   "line": "Dal, curd, paneer, eggs – sab mein protein milta hai.",
+   "say": "दाल, कर्ड, पनीर, एग्स – सब में प्रोटीन मिलता है।",
+   "tag": "DAL BHAI",
+   "fx": "none"
+  },
+  {
+   "image": "[[DAL_BHAI]] sochne waali pose mein, ek ungli chin par.",
+   "speaker": "DAL_BHAI",
+   "line": "Zyada khaega toh pet mein gadbad ho sakti hai, tension.",
+   "say": "ज़्यादा खाएगा तो पेट में गड़बड़ हो सकती है, टेंशन।",
+   "tag": "DAL BHAI",
+   "fx": "none"
+  },
+  {
+   "image": "[[DAL_BHAI]] sochne waali pose mein, ek ungli chin par.",
+   "speaker": "DAL_BHAI",
+   "line": "Kuch lafda lage toh doctor ko dikhane ka, bhidu.",
+   "say": "कुछ लफड़ा लगे तो डॉक्टर को दिखाने का, भिडू।",
+   "tag": "DAL BHAI",
+   "fx": "none"
+  },
+  {
+   "image": "[[PANEER_DIDI]] confident pose mein, smile karti hui.",
+   "speaker": "PANEER_DIDI",
+   "line": "Protein har meal mein hona chahiye, body fit rahegi.",
+   "say": "प्रोटीन हर मील में होना चाहिए, बॉडी फिट रहेगी।",
+   "tag": "PANEER DIDI",
+   "fx": "none"
+  },
+  {
+   "image": "[[PANEER_DIDI]] confident pose mein, smile karti hui.",
+   "speaker": "PANEER_DIDI",
+   "line": "Bodybuilding kare ya na kare, protein must hai, boss.",
+   "say": "बॉडीबिल्डिंग करे या ना करे, प्रोटीन मस्ट है, बॉस।",
+   "tag": "PANEER DIDI",
+   "fx": "none"
+  },
+  {
+   "image": "[[PANEER_DIDI]] confident pose mein, smile karti hui.",
+   "speaker": "PANEER_DIDI",
+   "line": "Tera favourite protein source kaun sa hai, bata?",
+   "say": "तेरा फेवरेट प्रोटीन सोर्स कौन सा है, बता?",
+   "tag": "PANEER DIDI",
+   "fx": "none"
+  }
+ ],
+ "caption": "Protein Power: Body Banane Ka Secret!",
+ "slug": "2026-12-01_h1",
+ "story_no": 33,
+ "yt_title": "Protein Power: Body Banane Ka Secret!",
+ "description": "Jaanoge protein ka asli raaz? Dal Bhai aur Paneer Didi bataenge kaise rakhe body fit aur strong!",
+ "comment_question": "Tera favourite protein source kaun sa hai, bata?",
+ "hashtags": [
+  "#Protein",
+  "#HealthTips",
+  "#MoneyMindHealth",
+  "#HealthyLiving",
+  "#FitnessIndia",
+  "#healthfacts",
+  "#sehat",
+  "#swasthya",
+  "#hindihealth",
+  "#healthyfood",
+  "#yoga",
+  "#reelsindia",
+  "#viralreels",
+  "#facebookreels",
+  "#हिंदी"
+ ],
+ "caption_text": "Protein Power: Body Banane Ka Secret!\n\nJaanoge protein ka asli raaz? Dal Bhai aur Paneer Didi bataenge kaise rakhe body fit aur strong!\n\nTera favourite protein source kaun sa hai, bata?\n\nEducational only. Not medical advice. See a doctor if you have a health problem.\n\nFollow Money Mind & Health for a new tip every day!\n\n#Protein #HealthTips #MoneyMindHealth #HealthyLiving #FitnessIndia #healthfacts #sehat #swasthya #hindihealth #healthyfood #yoga #reelsindia #viralreels #facebookreels #हिंदी",
+ "pillar": "Health",
+ "format": "character",
+ "telegram_caption": "🥗 Money Mind Health · Health · video 1\nProtein Ka Raaz: Body Banane Ka Jugaad!"
+}
