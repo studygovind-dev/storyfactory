@@ -1,0 +1,140 @@
+{
+ "series": "Khwabon Ki Rasoi: The Kitchen of Dreams",
+ "episode": 1,
+ "title": "Khwabon Ki Rasoi: The Kitchen of Dreams",
+ "style": "cinematic film still, shot on ARRI Alexa with a 40mm anamorphic lens, dramatic motivated lighting with a soft rim light, rich warm-and-teal colour grade, fine film grain, shallow depth of field, moody atmosphere, beautiful young Indian people with clear natural light wheatish skin, expressive emotional faces and sharp detailed eyes, vertical 9:16",
+ "characters": {
+  "narrator": {
+   "look": "Young woman, late 20s (Priya). Long, soft wavy dark-brown hair tied in a loose braid. Fair skin, light wheatish, bright clear face. Wearing a comfortable but elegant pastel green cotton kurta with small silver earrings. Gentle, warm smile, eyes reflecting deep emotions.",
+   "voice": "hindi_narrator_female"
+  },
+  "Rohan": {
+   "look": "Young man, late 20s/early 30s. Short, neat black hair, well-groomed. Warm, kind eyes. Light wheatish skin. Wearing a simple grey t-shirt and jeans, sometimes an apron.",
+   "voice": "hindi_male_young"
+  }
+ },
+ "short": true,
+ "mood": "emotional",
+ "hook_text": "Mera Pati, Mera Bawarchi?",
+ "scenes": [
+  {
+   "image": "Priya (narrator) lies weakly in a hospital bed, looking at a framed photo of her and Rohan happily cooking together in a warm, inviting kitchen. Her face is pale but holds a hopeful expression.",
+   "speaker": "narrator",
+   "line": "मेरी बीमारी ने हमारा घर बदल दिया।",
+   "fx": "none",
+   "sub": "My illness changed our home.",
+   "say": "मेरी बीमारी ने हमारा घर बदल दिया।"
+  },
+  {
+   "image": "Close-up of Priya's hand, an IV drip attached, resting on the hospital sheet. Her eyes are closed, looking worn out and tired.",
+   "speaker": "narrator",
+   "line": "एक महीना अस्पताल में बिताया, बहुत मुश्किल था।",
+   "fx": "none",
+   "sub": "I spent a month in the hospital, it was very difficult.",
+   "say": "एक महीना अस्पताल में बिताया, बहुत मुश्किल था।"
+  },
+  {
+   "image": "Rohan standing awkwardly in their kitchen, holding a burnt pan, looking confused and slightly stressed. A little flour dusts his cheek.",
+   "speaker": "narrator",
+   "line": "मेरा पति, रोहन, कभी रसोई में नहीं आया था।",
+   "fx": "none",
+   "sub": "My husband, Rohan, had never entered the kitchen.",
+   "say": "मेरा पति, रोहन, कभी रसोई में नहीं आया था।"
+  },
+  {
+   "image": "Priya looking worried, closing her eyes in the hospital bed, a faint shadow of concern on her face, imagining Rohan struggling.",
+   "speaker": "narrator",
+   "line": "सोचती थी, वह क्या खाएगा, कैसे रहेगा?",
+   "fx": "none",
+   "sub": "I wondered, what would he eat, how would he manage?",
+   "say": "सोचती थी, वह क्या खाएगा, कैसे रहेगा?"
+  },
+  {
+   "image": "Priya, still a bit frail but smiling softly, walking through her front door. Rohan stands warmly inside to greet her, extending a hand.",
+   "speaker": "narrator",
+   "line": "फिर मैं घर लौटी, डर रही थी।",
+   "fx": "none",
+   "sub": "Then I returned home, I was scared.",
+   "say": "फिर मैं घर लौटी, डर रही थी।"
+  },
+  {
+   "image": "Priya stands at the kitchen doorway, wide-eyed in surprise, a delicious aroma visibly wafting from the sparkling clean kitchen.",
+   "speaker": "narrator",
+   "line": "लेकिन रसोई में एक अलग ही कहानी थी।",
+   "fx": "none",
+   "sub": "But in the kitchen, there was a different story.",
+   "say": "लेकिन रसोई में एक अलग ही कहानी थी।"
+  },
+  {
+   "image": "Close-up of a bowl of perfectly cooked, steaming yellow dal, garnished with fresh coriander, on their dining table. The setting is warm and inviting.",
+   "speaker": "narrator",
+   "line": "मेज पर मेरी पसंदीदा दाल रखी थी।",
+   "fx": "none",
+   "sub": "On the table was my favorite dal.",
+   "say": "मेज पर मेरी पसंदीदा दाल रखी थी।"
+  },
+  {
+   "image": "Priya picking up a slightly scorched, worn-out diary from the kitchen counter next to a small, half-empty bag of flour. Her expression is curious and gentle.",
+   "speaker": "narrator",
+   "line": "साथ में एक पुरानी, जली डायरी मिली।",
+   "fx": "none",
+   "sub": "Along with it, I found an old, burnt diary.",
+   "say": "साथ में एक पुरानी, जली डायरी मिली।"
+  },
+  {
+   "image": "Close-up of Priya's hands holding the open diary. We see scribbled notes about burnt rotis and spilled milk, alongside a faded, hand-drawn sketch of a small, cozy cafe interior and a note in Rohan's handwriting saying 'हमारा सपना'. Priya's eyes are teary.",
+   "speaker": "narrator",
+   "line": "उसमें उसकी गलतियाँ, मेरा बचपन, और एक सपना था।",
+   "fx": "none",
+   "sub": "In it were his mistakes, my childhood, and a dream.",
+   "say": "उसमें उसकी गलतियाँ, मेरा बचपन, और एक सपना था।"
+  },
+  {
+   "image": "Priya takes a spoonful of dal, her eyes closing, tears welling up as she tastes it. Rohan watches her from a distance, a soft, hopeful smile on his face, hands clasped.",
+   "speaker": "narrator",
+   "line": "दाल का हर निवाला, हमारे प्यार का स्वाद था।",
+   "fx": "none",
+   "sub": "Every bite of dal was the taste of our love.",
+   "say": "दाल का हर निवाला, हमारे प्यार का स्वाद था।"
+  },
+  {
+   "image": "Priya looks at Rohan, a mix of gratitude, love, and wonder on her face. Rohan approaches her, taking her hand gently, his eyes full of warmth.",
+   "speaker": "narrator",
+   "line": "उसने मेरा भुला हुआ सपना, फिर से जी लिया।",
+   "fx": "none",
+   "sub": "He lived my forgotten dream, once again.",
+   "say": "उसने मेरा भुला हुआ सपना, फिर से जी लिया।"
+  },
+  {
+   "image": "Priya and Rohan holding hands, looking at each other with deep affection and shared understanding. In the background, subtly hinted, is a faint, ethereal drawing of a small, inviting cafe logo, like a memory given form.",
+   "speaker": "narrator",
+   "line": "क्या कुछ सपने हमेशा छिपे रहने चाहिए?",
+   "fx": "none",
+   "sub": "Should some dreams always remain hidden?",
+   "say": "क्या कुछ सपने हमेशा छिपे रहने चाहिए?"
+  }
+ ],
+ "caption": "Husband Never Cooked... Until I Got Hospitalized 🥺",
+ "slug": "2026-12-01_part1",
+ "story_no": 103,
+ "yt_title": "Husband Never Cooked... Until I Got Hospitalized 🥺",
+ "description": "My illness meant a month away from home, and my husband Rohan had never cooked. Returning home, I found a clean kitchen, my favorite dal, and his burnt diary. But the twist in his notes wasn't just about cooking, it was about our forgotten dream.\n\nShould some dreams always remain hidden or brought to life?",
+ "comment_question": "Kya kuch sapne hamesha chhipe rehne chahiye?",
+ "hashtags": [
+  "#lovestory",
+  "#premkahani",
+  "#emotionalstory",
+  "#story",
+  "#storytime",
+  "#indianlovestory",
+  "#sachapyaar",
+  "#प्रेमकहानी",
+  "#hindikahani",
+  "#hindistory",
+  "#kahani",
+  "#reelsindia",
+  "#viralreels",
+  "#facebookreels",
+  "#हिंदीकहानी"
+ ]
+}

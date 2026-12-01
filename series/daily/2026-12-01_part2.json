@@ -1,0 +1,140 @@
+{
+ "series": "The River's Deception",
+ "episode": 2,
+ "title": "The River's Deception",
+ "style": "cinematic film still, shot on ARRI Alexa with a 40mm anamorphic lens, dramatic motivated lighting with a soft rim light, rich warm-and-teal colour grade, fine film grain, shallow depth of field, moody atmosphere, beautiful young Indian people with clear natural light wheatish skin, expressive emotional faces and sharp detailed eyes, vertical 9:16",
+ "characters": {
+  "narrator": {
+   "look": "Meena (20s), fair skin, long soft wavy dark-brown hair, natural makeup, small bindi, elegant pastel green kurta. Her emotions are clear and relatable.",
+   "voice": "hindi_female_young"
+  },
+  "Kallu": {
+   "look": "A large, ancient-looking, grey-green crocodile with expressive, often melancholic eyes. His movements are slow and deliberate.",
+   "voice": "hindi_narrator_male"
+  }
+ },
+ "short": true,
+ "mood": "animal",
+ "hook_text": "Mera Dost, Mera Dushman?",
+ "scenes": [
+  {
+   "image": "CLOSE-UP of Meena's (20s, fair skin, long dark wavy hair, tear-filled eyes) face, looking shocked and deeply hurt, her hand trembling slightly near her chest. A lush green riverbank is blurred softly in the background.",
+   "speaker": "narrator",
+   "line": "Mera sabse pyaara dost, mera dil chahta tha.",
+   "fx": "none",
+   "sub": "My dearest friend, wanted my heart.",
+   "say": "मेरा सबसे प्यारा दोस्त, मेरा दिल चाहता था।"
+  },
+  {
+   "image": "Meena (20s, in an elegant pastel green kurta), smiling gently, sitting under a large, ancient fruit tree by a wide, shimmering river. She holds a ripe, yellow mango in her hand.",
+   "speaker": "narrator",
+   "line": "Main roz nadi kinare Kallu se milti thi.",
+   "fx": "none",
+   "sub": "I met Kallu everyday by the river.",
+   "say": "मैं रोज़ नदी किनारे कल्लू से मिलती थी।"
+  },
+  {
+   "image": "Kallu (large, grey-green crocodile) in the river, his head just above the water, looking calmly towards Meena. Meena, smiling warmly, tosses a mango towards him.",
+   "speaker": "narrator",
+   "line": "Woh mera dost, aur main uski saheli.",
+   "fx": "none",
+   "sub": "He was my friend, and I his companion.",
+   "say": "वो मेरा दोस्त, और मैं उसकी सहेली।"
+  },
+  {
+   "image": "Meena sitting closer to the water's edge, talking softly towards Kallu. Kallu is partly visible, still and peaceful in the water, appearing to listen intently. A serene atmosphere.",
+   "speaker": "narrator",
+   "line": "Hamari dosti gehri ho gayi.",
+   "fx": "none",
+   "sub": "Our friendship grew deep.",
+   "say": "हमारी दोस्ती गहरी हो गयी।"
+  },
+  {
+   "image": "Kallu, looking unusually solemn and conflicted, emerges halfway from the river water near Meena. His eyes are downcast, avoiding Meena's gaze.",
+   "speaker": "narrator",
+   "line": "Ek din Kallu bahut udaas laga.",
+   "fx": "none",
+   "sub": "One day, Kallu seemed very sad.",
+   "say": "एक दिन कल्लू बहुत उदास लगा।"
+  },
+  {
+   "image": "Meena, looking concerned and reaching out her hand slightly towards Kallu. Kallu's head is slightly turned, as if inviting her onto his back, despite his solemn expression. The river looks calm and inviting.",
+   "speaker": "narrator",
+   "line": "Usne mujhe nadi paar jaane ko kaha.",
+   "fx": "none",
+   "sub": "He asked me to cross the river with him.",
+   "say": "उसने मुझे नदी पार जाने को कहा।"
+  },
+  {
+   "image": "Meena sitting on Kallu's back, mid-river. Her initial trust is evident, but Kallu's eyes, visible in a close-up, show fear and profound sadness, betraying his inner conflict.",
+   "speaker": "narrator",
+   "line": "Aadha raasta, usne raaz bataya.",
+   "fx": "none",
+   "sub": "Halfway, he told me his secret.",
+   "say": "आधा रास्ता, उसने राज़ बताया।"
+  },
+  {
+   "image": "CLOSE-UP of Meena's face, utterly shocked, her eyes wide with disbelief and hurt. Kallu's head is partly submerged, looking away, regret clearly visible on his ancient face.",
+   "speaker": "Kallu",
+   "line": "Meri patni tumhara dil chahti hai.",
+   "fx": "none",
+   "sub": "My wife wants your heart.",
+   "say": "मेरी पत्नी तुम्हारा दिल चाहती है।"
+  },
+  {
+   "image": "Meena, quickly regaining her composure, a hint of determination replacing her shock, points decisively back towards the large fruit tree on the riverbank.",
+   "speaker": "narrator",
+   "line": "Maine kaha, Mera dil toh ped par hai.",
+   "fx": "none",
+   "sub": "I said, My heart is on the tree.",
+   "say": "मैंने कहा, मेरा दिल तो पेड़ पर है।"
+  },
+  {
+   "image": "Meena quickly jumps off Kallu's back onto the riverbank, scrambling towards the fruit tree. Kallu looks stunned in the water, realizing he has been outsmarted.",
+   "speaker": "narrator",
+   "line": "Woh mujhe waapas ped tak le gaya.",
+   "fx": "none",
+   "sub": "He took me back to the tree.",
+   "say": "वो मुझे वापस पेड़ तक ले गया।"
+  },
+  {
+   "image": "Meena standing safely under the fruit tree, looking back across the widening river at Kallu. Kallu is alone in the water, looking lost, sad, and full of regret. The distance between them feels vast and final.",
+   "speaker": "narrator",
+   "line": "Main bach gayi, par dosti kho gayi.",
+   "fx": "none",
+   "sub": "I was saved, but the friendship was lost.",
+   "say": "मैं बच गयी, पर दोस्ती खो गयी।"
+  },
+  {
+   "image": "CLOSE-UP of Meena's face, looking directly at the camera with a thoughtful, sad, yet resilient expression. The river, now a blurred backdrop, symbolizes the irreversible distance.",
+   "speaker": "narrator",
+   "line": "Kya Kallu ko maaf karna sahi hota?",
+   "fx": "none",
+   "sub": "Would forgiving Kallu have been right?",
+   "say": "क्या कल्लू को माफ़ करना सही होता?"
+  }
+ ],
+ "caption": "My Crocodile Friend Wanted My Heart... 💔 (Emotional Animal Story)",
+ "slug": "2026-12-01_part2",
+ "story_no": 104,
+ "yt_title": "My Crocodile Friend Wanted My Heart... 💔 (Emotional Animal Story)",
+ "description": "My dearest friend, a wild crocodile, wanted my heart. Our unique bond on the riverbank was everything, until a shocking demand tore it apart. Would you forgive a friend who betrayed you to save themselves?",
+ "comment_question": "Kya Kallu ko maaf karna sahi hota?",
+ "hashtags": [
+  "#moralstory",
+  "#animalstory",
+  "#pyaarkikahani",
+  "#panchatantra",
+  "#story",
+  "#emotionalstory",
+  "#storytime",
+  "#animalbond",
+  "#wildanimals",
+  "#sachhidosti",
+  "#नैतिककहानी",
+  "#hindikahani",
+  "#hindistory",
+  "#kahani",
+  "#reelsindia"
+ ]
+}
