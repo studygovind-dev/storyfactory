@@ -1,0 +1,140 @@
+{
+ "series": "Neela Raja Ka Raj",
+ "episode": 1,
+ "title": "Neela Raja Ka Raj",
+ "style": "cinematic film still, shot on ARRI Alexa with a 40mm anamorphic lens, dramatic motivated lighting with a soft rim light, rich warm-and-teal colour grade, fine film grain, shallow depth of field, moody atmosphere, beautiful young Indian people with clear natural light wheatish skin, expressive emotional faces and sharp detailed eyes, vertical 9:16",
+ "characters": {
+  "narrator": {
+   "look": "Young woman in a green saree with gentle smile",
+   "voice": "hindi_narrator_female"
+  },
+  "jackal": {
+   "look": "A small wild jackal covered in bright blue dye",
+   "voice": "hindi_cartoon_male"
+  }
+ },
+ "short": true,
+ "mood": "animal",
+ "hook_text": "NEELA RAJA KA RAJ",
+ "scenes": [
+  {
+   "image": "[[narrator]] smiling warmly in a village home, holding an old storybook, soft natural light.",
+   "speaker": "narrator",
+   "line": "Ek chalak gidad jungle mein rehta tha.",
+   "fx": "dust",
+   "sub": "A clever jackal lived in the jungle.",
+   "say": "एक चालाक गीदड़ जंगल में रहता था।"
+  },
+  {
+   "image": "[[jackal]], scared and wet, accidentally falling into a large tub of blue indigo dye.",
+   "speaker": "narrator",
+   "line": "Galti se woh neele rang ke bade bartan mein gir gaya.",
+   "fx": "none",
+   "sub": "By mistake, he fell into a large vessel of blue color.",
+   "say": "गलती से वह नीले रंग के बड़े बर्तन में गिर गया।"
+  },
+  {
+   "image": "[[jackal]] looking at his bright blue reflection in a clear water puddle, wide eyes in shock.",
+   "speaker": "narrator",
+   "line": "Subah usne dekha ki uska pura badan neela ho chuka tha.",
+   "fx": "none",
+   "sub": "In the morning, he saw his entire body had turned blue.",
+   "say": "सुबह उसने देखा कि उसका पूरा बदन नीला हो चुका था।"
+  },
+  {
+   "image": "[[jackal]] walking proudly with a straight back, looking at his new look in the morning sun.",
+   "speaker": "narrator",
+   "line": "Usne iska fayda uthane ka socha.",
+   "fx": "none",
+   "sub": "He thought of taking advantage of this.",
+   "say": "उसने इसका फायदा उठाने का सोचा।"
+  },
+  {
+   "image": "Forest animals (lion, elephant, deer) looking up in awe at [[jackal]] standing on a high rock.",
+   "speaker": "narrator",
+   "line": "Jungle ke saare janwar use dekh kar darr gaye.",
+   "fx": "none",
+   "sub": "All the animals of the jungle got scared seeing him.",
+   "say": "जंगल के सारे जानवर उसे देख कर डर गए।"
+  },
+  {
+   "image": "[[jackal]] sitting on a large stone throne made of leaves, looking arrogant and proud.",
+   "speaker": "narrator",
+   "line": "Unhone use apna naya raja ghoshit kar diya.",
+   "fx": "none",
+   "sub": "They declared him their new king.",
+   "say": "उन्होंने उसे अपना नया राजा घोषित कर दिया।"
+  },
+  {
+   "image": "[[jackal]] eating royal food served by monkeys, smiling happily in his new palace.",
+   "speaker": "narrator",
+   "line": "Ab woh bade aaram se raja ban kar reh raha tha.",
+   "fx": "none",
+   "sub": "Now he was living comfortably as a king.",
+   "say": "अब वह बड़े आराम से राजा बन कर रह रहा था।"
+  },
+  {
+   "image": "[[jackal]] looking up at the night sky with a sad, nostalgic expression as the moon rises.",
+   "speaker": "narrator",
+   "line": "Ek raat, use apne doston ki yaad aane lagi.",
+   "fx": "none",
+   "sub": "One night, he started missing his friends.",
+   "say": "एक रात, उसे अपने दोस्तों की याद आने लगी।"
+  },
+  {
+   "image": "A pack of normal jackals howling together in the dark forest under the moonlight.",
+   "speaker": "narrator",
+   "line": "Dur se kuch gidadon ke roone ki aawaz aayi.",
+   "fx": "none",
+   "sub": "From afar, the howling sound of some jackals came.",
+   "say": "दूर से कुछ गीदड़ों के रोने की आवाज़ आई।"
+  },
+  {
+   "image": "[[jackal]] opening his mouth wide, unable to control his natural instinct, howling loudly.",
+   "speaker": "jackal",
+   "line": "Aoooh! Woh bhi apni asli aawaz mein cheekh pada.",
+   "fx": "none",
+   "sub": "Aoooh! He also screamed in his real voice.",
+   "say": "आऊह! वह भी अपनी असली आवाज़ में चीख पड़ा।"
+  },
+  {
+   "image": "Forest animals turning around in shock and anger, staring directly at [[jackal]].",
+   "speaker": "narrator",
+   "line": "Sabhi janwaron ko sachai pata chal gayi.",
+   "fx": "none",
+   "sub": "All the animals came to know the truth.",
+   "say": "सभी जानवरों को सच्चाई पता चल गई।"
+  },
+  {
+   "image": "[[jackal]] running away fast in fear while other angry animals chase him out of the jungle.",
+   "speaker": "narrator",
+   "line": "Aapki jagah hoti toh aap jhooth bol kar raja banti? Haan ya Na?",
+   "fx": "none",
+   "sub": "If it were you, would you lie to become king? Yes or No?",
+   "say": "आपकी जगह होती तो आप झूठ बोल कर राजा बनती? हाँ या ना?"
+  }
+ ],
+ "caption": "The Jackal Who Painted His Fate Blue",
+ "slug": "2026-12-02_part1",
+ "story_no": 105,
+ "yt_title": "The Jackal Who Painted His Fate Blue",
+ "description": "A clever jackal falls into blue dye and becomes king of the forest.\nEverything changes when he hears his own kind howl in the dark.\nWas his downfall his own fault? Tell us in the comments.",
+ "comment_question": "Aapki jagah hoti toh sach bol deti? Haan ya Na?",
+ "hashtags": [
+  "#moralstory",
+  "#animalstory",
+  "#pyaarkikahani",
+  "#panchatantra",
+  "#story",
+  "#emotionalstory",
+  "#storytime",
+  "#jackal",
+  "#forest",
+  "#sachhidosti",
+  "#नैतिककहानी",
+  "#hindikahani",
+  "#hindistory",
+  "#kahani",
+  "#reelsindia"
+ ]
+}

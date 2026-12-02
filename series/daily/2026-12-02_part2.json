@@ -1,0 +1,140 @@
+{
+ "series": "Pachaas Saal Ka Pyar",
+ "episode": 2,
+ "title": "Pachaas Saal Ka Pyar",
+ "style": "cinematic film still, shot on ARRI Alexa with a 40mm anamorphic lens, dramatic motivated lighting with a soft rim light, rich warm-and-teal colour grade, fine film grain, shallow depth of field, moody atmosphere, beautiful young Indian people with clear natural light wheatish skin, expressive emotional faces and sharp detailed eyes, vertical 9:16",
+ "characters": {
+  "narrator": {
+   "look": "A young Indian woman with long soft wavy dark-brown hair, wearing an elegant pastel green kurta and small silver earrings, warm gentle smile, light wheatish skin.",
+   "voice": "hindi_narrator_female"
+  },
+  "dadi": {
+   "look": "An elderly Indian grandmother with neat silver hair tied in a bun, wearing a soft pink silk saree and gold glasses, gentle loving eyes.",
+   "voice": "hindi_female_young"
+  }
+ },
+ "short": true,
+ "mood": "emotional",
+ "hook_text": "HE NEVER SAID I LOVE YOU.",
+ "scenes": [
+  {
+   "image": "Close up of [[narrator]] holding an old wooden box with dust floating in soft warm light inside a brightly decorated Indian living room.",
+   "speaker": "narrator",
+   "line": "Dadi ne socha ki dada ji ko pyaar jatana nahi aata.",
+   "fx": "dust",
+   "sub": "Grandma thought grandpa didn't know how to show love.",
+   "say": "दादी ने सोचा कि दादा जी को प्यार जताना नहीं आता।"
+  },
+  {
+   "image": "[[dadi]] sitting on a floral sofa in a pink silk saree, looking sad and holding a cup of chai, warm indoor light.",
+   "speaker": "narrator",
+   "line": "Pachaas saal beet gaye, par ek bhi मीठा bol nahi bola.",
+   "fx": "none",
+   "sub": "Fifty years passed, but not a single sweet word was spoken.",
+   "say": "पचास साल बीत गए, पर एक भी मीठा बोल नहीं बोला।"
+  },
+  {
+   "image": "A young grandson opening a hidden compartment of the old wooden box, revealing a stack of fifty small folded papers.",
+   "speaker": "narrator",
+   "line": "Aaj pachaasvi saalgirah par, pote ko ek chupa hua box mila.",
+   "fx": "none",
+   "sub": "Today on their fiftieth anniversary, the grandson found a hidden box.",
+   "say": "आज पचासवीं सालगिरह पर, पोते को एक छुपा हुआ बॉक्स मिला।"
+  },
+  {
+   "image": "Close up of the grandson's hands unfolding a small yellowed paper with neat handwritten Hindi words.",
+   "speaker": "narrator",
+   "line": "Box ke andar pachaas kaagaz ke tukde the.",
+   "fx": "none",
+   "sub": "Inside the box were fifty small pieces of paper.",
+   "say": "बॉक्स के अंदर पचास कागज के टुकड़े थे।"
+  },
+  {
+   "image": "[[narrator]] reading one of the paper chits with tears in her eyes, soft warm lighting on her face.",
+   "speaker": "narrator",
+   "line": "Har saal ki ek chitti, jis par kuch likha tha.",
+   "fx": "none",
+   "sub": "One letter for every year, on which something was written.",
+   "say": "हर साल की एक चिट्ठी, जिस पर कुछ लिखा था।"
+  },
+  {
+   "image": "Grandson standing up and reading the first note aloud to the whole family gathered in the room.",
+   "speaker": "narrator",
+   "line": "Pote ne pehli chitti zor se padhi.",
+   "fx": "none",
+   "sub": "The grandson read the first note aloud.",
+   "say": "पोते ने पहली चिट्ठी जोर से पढ़ी।"
+  },
+  {
+   "image": "[[dadi]] looking up with wide, shocked eyes, her hands trembling slightly as she listens.",
+   "speaker": "narrator",
+   "line": "Har saal wahi ek baat likhi thi.",
+   "fx": "none",
+   "sub": "Every single year the exact same thing was written.",
+   "say": "हर साल वही एक बात लिखी थी।"
+  },
+  {
+   "image": "Close up of a paper showing the words 'Main aaj bhi sirf tumhe chunata hoon'.",
+   "speaker": "narrator",
+   "line": "Main aaj bhi sirf tumhe chunata hoon.",
+   "fx": "none",
+   "sub": "I choose only you today as well.",
+   "say": "मैं आज भी सिर्फ तुम्हें चुनता हूँ।"
+  },
+  {
+   "image": "[[dadi]] covering her mouth with her hands, tears streaming down her wrinkled cheeks, deeply emotional.",
+   "speaker": "narrator",
+   "line": "Dadi ki aankhon se aansu beh nikle.",
+   "fx": "none",
+   "sub": "Tears flowed from grandma's eyes.",
+   "say": "दादी की आँखों से आँसू बह निकले।"
+  },
+  {
+   "image": "[[dadi]] looking across the room towards the elderly grandfather who gives a gentle, loving smile.",
+   "speaker": "dadi",
+   "line": "Maine galat socha tha, aapne toh har pal mujhe chuna.",
+   "fx": "none",
+   "sub": "I thought wrong, you chose me every single moment.",
+   "say": "मैंने गलत सोचा था, आपने तो हर पल मुझे चुना।"
+  },
+  {
+   "image": "[[dadi]] wiping her tears and smiling softly as she speaks directly to him in front of everyone.",
+   "speaker": "dadi",
+   "line": "Main bhi sirf aapko hi chunati hoon.",
+   "fx": "none",
+   "sub": "I choose only you too.",
+   "say": "मैं भी सिर्फ आपको ही चुनती हूँ।"
+  },
+  {
+   "image": "[[narrator]] smiling warmly with tears in her eyes as the whole family claps in the softly lit room.",
+   "speaker": "narrator",
+   "line": "Aapki jagah hoti toh aap kya karti? Maaf ya rona?",
+   "fx": "none",
+   "sub": "What would you do if you were in her place? Forgive or cry?",
+   "say": "आपकी जगह होती तो आप क्या करतीं? माफ़ या रोना?"
+  }
+ ],
+ "caption": "He Never Said I Love You For 50 Years... Then She Found This Box",
+ "slug": "2026-12-02_part2",
+ "story_no": 106,
+ "yt_title": "He Never Said I Love You For 50 Years... Then She Found This Box",
+ "description": "A grandmother thought her husband never loved her with words. Fifty years later, a hidden box changes everything. What would you do if your partner kept a secret like this?",
+ "comment_question": "Aapki jagah hoti toh aap kya karti? Maaf ya rona?",
+ "hashtags": [
+  "#lovestory",
+  "#premkahani",
+  "#emotionalstory",
+  "#story",
+  "#storytime",
+  "#indianstory",
+  "#sachapyaar",
+  "#प्रेमकहानी",
+  "#hindikahani",
+  "#hindistory",
+  "#kahani",
+  "#reelsindia",
+  "#viralreels",
+  "#facebookreels",
+  "#हिंदीकहानी"
+ ]
+}
