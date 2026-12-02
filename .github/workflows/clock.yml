@@ -31,7 +31,7 @@ jobs:
           python3 - <<'EOF'
           import datetime, subprocess, time
           IST = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
-          STARTS = [(11, 5), (17, 35)]
+          STARTS = [(17, 35)]
           MAX_WAIT = 5.5 * 3600
           now = datetime.datetime.now(IST)
           nxt = min(d.replace(hour=h, minute=m, second=0, microsecond=0)

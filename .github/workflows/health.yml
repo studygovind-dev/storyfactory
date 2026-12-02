@@ -5,10 +5,10 @@
 name: Health videos
 
 on:
-  schedule:
-    # GitHub often skips or delays scheduled runs, so there is one every hour; each run only makes what is due.
-    - cron: "50 1-14 * * *"   # 07:20 to 20:20 IST, every hour at :20
-    - cron: "30 16 * * *"     # 22:00 IST last catch-up
+  # PAUSED (December 2026): StoryBite TV gets all the focus for 30 days. To resume, put the schedule back:
+  #   schedule:
+  #     - cron: "50 1-14 * * *"
+  #     - cron: "30 16 * * *"
   workflow_dispatch:
     inputs:
       part:

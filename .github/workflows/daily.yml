@@ -1,4 +1,4 @@
-# Daily Story Factory: 2 short story videos a day (13:00 and 19:30 India time).
+# Daily Story Factory: one animal-rescue story a day, sent at 19:30 India time.
 #
 # GitHub starts scheduled runs late (sometimes hours) or skips them, so there
 # are several runs a day. Each run makes whatever part is due and not sent yet
@@ -8,9 +8,7 @@ name: Daily story
 
 on:
   schedule:
-    - cron: "37 5 * * *"   # 11:07 IST  video 1 (sent at 13:00)
-    - cron: "17 7 * * *"   # 12:47 IST  backup
-    - cron: "7 12 * * *"   # 17:37 IST  video 2 (sent at 19:30)
+    - cron: "7 12 * * *"   # 17:37 IST  the story (sent at 19:30)
     - cron: "47 13 * * *"  # 19:17 IST  backup
     - cron: "37 15 * * *"  # 21:07 IST  last catch-up for anything missed
   workflow_dispatch:

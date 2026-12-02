@@ -22,7 +22,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from make_episode import ROOT, env, load_dotenv  # noqa: E402
 
 DAILY = ROOT / "series" / "daily"
-SCENES = 12                 # one line each, about 3 s -> about 40 second Reels (short videos keep more viewers)
+SCENES = 18                 # one line each, about 3.5 s -> about 60-70 second Reels (the early hits were long stories)
 
 CARTOON_STYLE = ("3D animated movie still in the style of a Pixar film, cute expressive characters with big "
                  "eyes, exaggerated funny facial expressions, vibrant colors, soft cinematic lighting, vertical 9:16")
@@ -74,6 +74,20 @@ ANIMAL_TOPICS = [
     "a girl who can hear animals talk: the zoo's sad old lion tells her his secret",
     "a lonely boy discovers the stray dog he feeds can talk, and it warns him of danger",
     "a forest ranger who understands animal language becomes famous after saving a wolf pack",
+]
+
+# Real-world animal rescue and loyalty stories: the genre that got the most views on the Page. Animals do NOT talk.
+RESCUE_NEW = [
+    "a stray dog guards an abandoned baby at a railway station through the night until help arrives",
+    "village children and a fisherman rescue a baby elephant stuck in a deep mud pit",
+    "a loyal dog waits at the bus stop every evening for the owner who never comes back, until a stranger notices",
+    "a cat falls into an old well; the whole village works for three days to bring her up",
+    "a farmer finds an injured owl, nurses it, and it brings him a gift when it is healthy again",
+    "a blind old man and the street dog who guides him across the road every day, until the dog goes missing",
+    "a cow protects her newborn calf from a flood and the village boys carry both to safety",
+    "an old couple's pet parrot saves them from a fire by raising an alarm",
+    "a puppy trapped under a collapsed shed is saved by the street children who once fed him",
+    "a lonely old woman feeds the crows daily; years later a crow returns her lost gold chain",
 ]
 
 LOVE_TOPICS = [
@@ -152,6 +166,7 @@ CLASSIC_ANIMAL = [
     "Aesop, the lion and the mouse: a lion lets a small mouse go. Later the lion is caught in a hunter's net "
     "and the mouse gnaws it free. Kindness to the small comes back.",
 ]
+RESCUE_ALL = ANIMAL_TOPICS[:14] + RESCUE_NEW + [CLASSIC_ANIMAL[5], CLASSIC_ANIMAL[6]]
 CLASSIC_JOKE = [
     "Akbar-Birbal, the khichdi: Akbar promises a reward to a poor man who stands all night in a cold lake. "
     "He survives by looking at a far lamp. Akbar refuses the reward, saying the lamp warmed him. Birbal "
@@ -185,14 +200,14 @@ REAL_TOPICS = [
 ]
 
 PROMPT = """You write viral YouTube Shorts / Instagram Reels stories that people watch to the end and rewatch.
-Write ONE complete story for a 35-45 second vertical video. {kind}
+Write ONE complete story for a 60-70 second vertical video. {kind}
 Topic: {topic}
 These stories were already made. Use a DIFFERENT title, names, setting and twist:
 {history}
 
 Rules:
 - Exactly {n} scenes. Each scene is one picture and one spoken line. A new picture every line.
-- The whole story is 80-100 spoken words. Each line 6-11 words. Simple, gripping {lang}.
+- The whole story is 140-170 spoken words. Each line 6-11 words. Simple, gripping {lang}.
 - LINE 1 IS THE HOOK, at most 8 words, spoken in the first 2 seconds: a shocking, curious or funny statement that makes
   people stop scrolling (examples: "My dog stole my wedding ring.", "Everyone laughed at the waiter. Big mistake.").
 - Structure: hook -> very quick setup -> one problem -> one turn that raises the stakes -> the big
@@ -387,10 +402,12 @@ def slots(day):
                           "ending. Mature, adult tone: grown-up dialogue, never childish." + lead),
                  "topic": (LOVE_PLOTS + CLASSIC_EMOTIONAL)[d % len(LOVE_PLOTS + CLASSIC_EMOTIONAL)], "key": "love", **real, "voices": ADULT_VOICES, "hindi": True,
                  "lang": hinglish},
-        "animal": {"kind": ("It is an emotional ANIMAL + HUMAN BOND story (wild or pet animal and people), "
-                            "told mostly through pictures so anyone can follow it." + lead),
-                   "topic": (CLASSIC_ANIMAL + ANIMAL_TOPICS)[d % len(CLASSIC_ANIMAL + ANIMAL_TOPICS)], "key": "animal", **real, "mood": "animal", "hindi": True,
-                   "talk": True, "lang": hinglish},
+        "animal": {"kind": ("It is a REAL-WORLD emotional ANIMAL RESCUE / LOYALTY story told like a true story that "
+                            "went viral: a pet or wild animal and ordinary people. The animals do NOT talk and are "
+                            "drawn realistically. Open with the dramatic moment, build the danger, then the rescue "
+                            "or reunion that makes people cry. Told by one narrator, first person or third person."),
+                   "topic": RESCUE_ALL[d % len(RESCUE_ALL)], "key": "animal", **real, "mood": "animal", "hindi": True,
+                   "lang": hinglish},
         "joke": {"kind": ("It is a FUNNY cartoon JOKE-story to help people relax and laugh: a quick "
                           "setup and a punchline at the end. Light, silly, relatable, family friendly."),
                  "topic": (CLASSIC_JOKE + FUNNY_TOPICS)[d % len(CLASSIC_JOKE + FUNNY_TOPICS)], "key": "joke", "style": CARTOON_STYLE,
@@ -404,7 +421,7 @@ def slots(day):
                           "few very common loanwords (phone, school, TV). Example: 'Bhai, yeh kya ho gaya?'")},
     }
     first, second = (("love", "animal") if d % 2 else ("animal", "love"))
-    return [kinds[first], kinds[second]]  # two story videos a day (love and animal bonds): 1 PM and 7:30 PM
+    return [kinds["animal"]]  # one animal-rescue story a day, at 7:30 PM
 
 
 
@@ -413,7 +430,7 @@ def main():
     day = sys.argv[1] if len(sys.argv) > 1 else (
         datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=5, minutes=30))).date().isoformat())
     DAILY.mkdir(parents=True, exist_ok=True)
-    todo = [n for n in (1, 2) if not (DAILY / f"{day}_part{n}.json").exists()]
+    todo = [n for n in (1,) if not (DAILY / f"{day}_part{n}.json").exists()]
     if not todo:
         print(f"Stories for {day} already written.")
         return
