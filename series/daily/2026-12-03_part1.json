@@ -1,0 +1,188 @@
+{
+ "series": "The Blind Man's Faithful Guide",
+ "episode": 1,
+ "title": "The Blind Man's Faithful Guide",
+ "style": "cinematic film still, shot on ARRI Alexa with a 40mm anamorphic lens, dramatic motivated lighting with a soft rim light, rich warm-and-teal colour grade, fine film grain, shallow depth of field, moody atmosphere, beautiful young Indian people with clear natural light wheatish skin, expressive emotional faces and sharp detailed eyes, vertical 9:16",
+ "characters": {
+  "narrator": {
+   "look": "A kind woman in her 20s with long soft dark-brown hair, wearing a simple blue kurta, speaking with deep warmth.",
+   "voice": "hindi_narrator_female"
+  },
+  "shankar": {
+   "look": "An old blind man in his 70s with grey hair, gentle wrinkled face, wearing a worn-out white cotton kurta and holding a wooden stick.",
+   "voice": "hindi_male_young"
+  }
+ },
+ "short": true,
+ "mood": "animal",
+ "hook_text": "His guide dog vanished. Then panic started.",
+ "scenes": [
+  {
+   "image": "Close up of [[narrator]] looking worriedly at a crowded dusty street in an Indian city during daylight.",
+   "speaker": "narrator",
+   "line": "Yeh kutta nahi, uski aankh tha.",
+   "fx": "dust",
+   "sub": "This wasn't just a dog, he was his eyes.",
+   "say": "यह कुत्ता नहीं, उसकी आँख था।"
+  },
+  {
+   "image": "[[shankar]] standing nervously at the edge of a busy Indian road, holding his white stick tightly with a worried expression.",
+   "speaker": "narrator",
+   "line": "Roz subah Shankar baba sadak par aate the.",
+   "fx": "none",
+   "sub": "Every morning Shankar baba used to come to the road.",
+   "say": "रोज़ सुबह शंकर बाबा सड़क पर आते थे।"
+  },
+  {
+   "image": "[[shankar]] patting a loyal brown street dog with a red collar named Sheru outside a small tea stall.",
+   "speaker": "narrator",
+   "line": "Sheru unhe bina ruke rasta paar karwata tha.",
+   "fx": "none",
+   "sub": "Sheru used to help him cross the road without stopping.",
+   "say": "शरू उन्हें बिना रुके रास्ता पार करवाता था।"
+  },
+  {
+   "image": "[[shankar]] smiling warmly as Sheru gently holds the tip of his walking stick in his mouth.",
+   "speaker": "narrator",
+   "line": "Dono ka yeh rishata poore mohalle ko pyara tha.",
+   "fx": "none",
+   "sub": "This bond of both was loved by the whole neighborhood.",
+   "say": "दोनों का यह रिश्ता पूरे मोहल्ले को प्यारा था।"
+  },
+  {
+   "image": "[[shankar]] standing alone on the pavement looking confused and calling out into the empty alley.",
+   "speaker": "narrator",
+   "line": "Lekin ek din Sheru apni jagah par nahi mila.",
+   "fx": "none",
+   "sub": "But one day Sheru was not found at his place.",
+   "say": "लेकिन एक दिन शरू अपनी जगह पर नहीं मिला।"
+  },
+  {
+   "image": "[[shankar]] sitting on a wooden bench looking distressed, holding his head with both hands.",
+   "speaker": "narrator",
+   "line": "Baba bahut pareshan ho gaye aur rone lage.",
+   "fx": "none",
+   "sub": "Baba became very worried and started crying.",
+   "say": "बाबा बहुत परेशान हो गए और रोने लगे।"
+  },
+  {
+   "image": "Neighbors gathering around [[shankar]], looking down into a deep narrow open drainage pipe with concern.",
+   "speaker": "narrator",
+   "line": "Tabhi kisi ko naali ke andar se aawaz sunai di.",
+   "fx": "none",
+   "sub": "Then someone heard a sound from inside the drain.",
+   "say": "तभी किसी को नाली के अंदर से आवाज़ सुनाई दी।"
+  },
+  {
+   "image": "Close up of a dark concrete drain opening with a tiny scared kitten trapped inside at the bottom.",
+   "speaker": "narrator",
+   "line": "Ek chhota billa naali mein gir gaya tha.",
+   "fx": "none",
+   "sub": "A small kitten had fallen into the drain.",
+   "say": "एक छोटा बिला नाली में गिर गया था।"
+  },
+  {
+   "image": "Sheru inside the deep drain, gently pushing the tiny kitten upward with his nose to save it.",
+   "speaker": "narrator",
+   "line": "Sheru usko bachane ke liye khud phas gaya tha.",
+   "fx": "none",
+   "sub": "Sheru himself got trapped trying to save it.",
+   "say": "शरू उसको बचाने के लिए खुद फँस गया था।"
+  },
+  {
+   "image": "[[shankar]] hearing the familiar bark of Sheru from the drain and turning his face towards the sound with tears of relief.",
+   "speaker": "narrator",
+   "line": "Baba ne apna wahi purana dost pehchan liya.",
+   "fx": "none",
+   "sub": "Baba recognized his same old friend.",
+   "say": "बाबा ने अपना वही पुराना दोस्त पहचान लिया।"
+  },
+  {
+   "image": "Local shopkeepers using a wooden plank to carefully pull Sheru out of the narrow drain safely.",
+   "speaker": "narrator",
+   "line": "Sabhi logon ne milkar Sheru ko bahar nikala.",
+   "fx": "none",
+   "sub": "All the people together pulled Sheru out.",
+   "say": "सभी लोगों ने मिलकर शरू को बाहर निकाला।"
+  },
+  {
+   "image": "Sheru sitting safely beside the saved tiny kitten on the clean pavement, looking up tired.",
+   "speaker": "narrator",
+   "line": "Sath mein woh chhota billa bhi bach gaya.",
+   "fx": "none",
+   "sub": "Along with him that small kitten was also saved.",
+   "say": "साथ में वह छोटा बिला भी बच गया।"
+  },
+  {
+   "image": "[[shankar]] kneeling down on the road, hugging Sheru tightly with happy tears streaming down his face.",
+   "speaker": "narrator",
+   "line": "Baba ne Sheru ko gale se laga liya.",
+   "fx": "none",
+   "sub": "Baba hugged Sheru close to his chest.",
+   "say": "बाबा ने शरू को गले से लगा लिया।"
+  },
+  {
+   "image": "Sheru licking [[shankar]]'s cheek gently while people around them smile and clap happily.",
+   "speaker": "narrator",
+   "line": "Sheru ne apni jaan ki parwah nahi ki.",
+   "fx": "none",
+   "sub": "Sheru didn't care about his own life.",
+   "say": "शरू ने अपनी जान की परवाह नहीं की।"
+  },
+  {
+   "image": "The neighborhood people fixing a metal grill over the dangerous open drain to make the street safe.",
+   "speaker": "narrator",
+   "line": "Us din ke baad poore gaon ne naali par dhakkan lagwaya.",
+   "fx": "none",
+   "sub": "After that day the whole village got a cover installed on the drain.",
+   "say": "उस दिन के बाद पूरे गाँव ने नाली पर ढक्कन लगवाया।"
+  },
+  {
+   "image": "[[shankar]] and Sheru walking happily together across the newly paved zebra crossing in the golden evening light.",
+   "speaker": "narrator",
+   "line": "Aaj bhi dono har roz khushi se rasta paar karte hain.",
+   "fx": "none",
+   "sub": "Even today both cross the road happily every day.",
+   "say": "आज भी दोनों हर रोज़ खुशी से रास्ता पार करते हैं।"
+  },
+  {
+   "image": "Close up of [[shankar]] smiling warmly with his hand resting gently on Sheru's head.",
+   "speaker": "narrator",
+   "line": "Wafadari ki aisi misaal kahin nahi milegi.",
+   "fx": "none",
+   "sub": "Such an example of loyalty will not be found anywhere.",
+   "say": "वफादारी की ऐसी मिसाल कहीं नहीं मिलेगी।"
+  },
+  {
+   "image": "[[narrator]] looking directly at the camera with a gentle emotional smile asking the final question.",
+   "speaker": "narrator",
+   "line": "Aapki jagah hoti toh aap kya karti? Maaf ya taarif?",
+   "fx": "none",
+   "sub": "If you were in my place what would you do? Forgive or praise?",
+   "say": "आपकी जगह होती तो आप क्या करतीं? माफ या तारीफ?"
+  }
+ ],
+ "caption": "Blind Man's Guide Dog Vanished... Then They Found Out Why 🥺",
+ "slug": "2026-12-03_part1",
+ "story_no": 107,
+ "yt_title": "Blind Man's Guide Dog Vanished... Then They Found Out Why 🥺",
+ "description": "A blind old man loses his loyal street dog who guides him across the road every single day.\nWhen the dog goes missing, a shocking discovery changes everything in the neighborhood.\nWould you forgive the dog or praise his bravery? Let us know below!",
+ "comment_question": "Aapki jagah hoti toh aap kya karti? Maaf ya taarif?",
+ "hashtags": [
+  "#moralstory",
+  "#animalstory",
+  "#pyaarkikahani",
+  "#story",
+  "#emotionalstory",
+  "#storytime",
+  "#dogrescue",
+  "#blindman",
+  "#sachhidosti",
+  "#नैतिककहानी",
+  "#hindikahani",
+  "#hindistory",
+  "#kahani",
+  "#reelsindia",
+  "#viralreels"
+ ]
+}
