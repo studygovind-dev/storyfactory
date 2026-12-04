@@ -1,0 +1,188 @@
+{
+ "series": "Ganga Ka Suraksha",
+ "episode": 1,
+ "title": "Ganga Ka Suraksha",
+ "style": "cinematic film still, shot on ARRI Alexa with a 40mm anamorphic lens, dramatic motivated lighting with a soft rim light, rich warm-and-teal colour grade, fine film grain, shallow depth of field, moody atmosphere, beautiful young Indian people with clear natural light wheatish skin, expressive emotional faces and sharp detailed eyes, vertical 9:16",
+ "characters": {
+  "narrator": {
+   "look": "A kind village man in his 30s with short dark hair, wearing a simple cotton shirt, standing near green fields.",
+   "voice": "hindi_narrator_male"
+  },
+  "ganga": {
+   "look": "A gentle white cow with soft brown eyes and a small newborn brown calf shivering beside her.",
+   "voice": "hindi_cartoon_female"
+  }
+ },
+ "short": true,
+ "mood": "animal",
+ "hook_text": "Cow fought the raging flood!",
+ "scenes": [
+  {
+   "image": "Close up of [[ganga]], a white cow, standing over her shivering newborn brown calf on a muddy bank as dark storm clouds gather.",
+   "speaker": "narrator",
+   "line": "Yeh kahani ek ma ki bebasi aur uske pyaar ki hai.",
+   "fx": "rain",
+   "sub": "This story is about a mother's helplessness and her love.",
+   "say": "यह कहानी एक मां की बेबसी और उसके प्यार की है।"
+  },
+  {
+   "image": "Wide shot of a swollen muddy river overflowing its banks, completely surrounding the small mound where [[ganga]] and her calf are trapped.",
+   "speaker": "narrator",
+   "line": "Zorse barish hone ki wajah se nadi ka pani tezi se badh raha tha.",
+   "fx": "rain",
+   "sub": "Due to heavy rain, the river water was rising rapidly.",
+   "say": "ज़ोर से बारिश होने की वजह से नदी का पानी तेज़ी से बढ़ रहा था।"
+  },
+  {
+   "image": "[[ganga]] stands firmly in knee-deep rushing water, facing the current with wide, protective eyes, shielding the tiny calf behind her body.",
+   "speaker": "narrator",
+   "line": "Ganga ne apne bachhe ko bachane ke liye khud ko pani mein rok liya.",
+   "fx": "rain",
+   "sub": "Ganga stopped herself in the water to save her baby.",
+   "say": "गंगा ने अपने बच्चे को बचाने के लिए खुद को पानी में रोक लिया।"
+  },
+  {
+   "image": "Close-up of the tiny newborn calf shivering and trying to stand on unstable, wet mud while water swirls around its legs.",
+   "speaker": "narrator",
+   "line": "Chhota bachha bahut dar gaya tha aur thand se kaanp raha tha.",
+   "fx": "rain",
+   "sub": "The little baby was very scared and shivering from the cold.",
+   "say": "छोटा बच्चा बहुत डर गया था और ठंड से कांप रहा था।"
+  },
+  {
+   "image": "[[ganga]] lowers her head, gently nudging the calf upward with her nose to keep its face above the rising brown water.",
+   "speaker": "narrator",
+   "line": "Usne apne bachhe ko sar uthaye rakhne ke liye bar bar sahara diya.",
+   "fx": "rain",
+   "sub": "She supported her baby again and again to keep its head up.",
+   "say": "उसने अपने बच्चे को सर उठाये रखने के लिए बार बार सहारा दिया।"
+  },
+  {
+   "image": "Low angle shot of rushing brown water carrying broken branches and debris right past the exhausted cow.",
+   "speaker": "narrator",
+   "line": "Pani ka bahaav itna tez tha ki koi bhi wahan khada nahi reh sakta tha.",
+   "fx": "rain",
+   "sub": "The water current was so fast that no one could stand there.",
+   "say": "पानी का बहाव इतना तेज़ था कि कोई भी वहां खड़ा नहीं रह सकता था।"
+  },
+  {
+   "image": "Far shot of three young village boys standing on the safe riverbank, looking across the dangerous water with worried faces.",
+   "speaker": "narrator",
+   "line": "Gaon ke kuch ladke kinare par khade hokar yeh sab dekh rahe the.",
+   "fx": "rain",
+   "sub": "Some boys from the village were standing on the bank watching all this.",
+   "say": "गांव के कुछ लड़के किनारे पर खड़े होकर यह सब देख रहे थे।"
+  },
+  {
+   "image": "One brave village boy removes his wet shirt and steps resolutely into the freezing, swirling river water.",
+   "speaker": "narrator",
+   "line": "Ek ladke ne kaha ki humein chupchaap nahi baithna chahiye.",
+   "fx": "rain",
+   "sub": "One boy said that we should not sit quietly.",
+   "say": "एक लड़के ने कहा कि हमें चुपचाप नहीं बैठना चाहिए।"
+  },
+  {
+   "image": "The boys form a human chain, holding hands tightly as they wade waist-deep into the dangerous current.",
+   "speaker": "narrator",
+   "line": "Un sabhi ne himmat karke nadi mein utarne ka faisla kiya.",
+   "fx": "rain",
+   "sub": "All of them gathered courage and decided to step into the river.",
+   "say": "उन सभी ने हिम्मत करके नदी में उतरने का फैसला किया।"
+  },
+  {
+   "image": "Close-up of a boy fighting the strong current, water splashing around his chest as he pushes forward toward the island.",
+   "speaker": "narrator",
+   "line": "Pani ki taakat bahut zyada thi, par unka irada aur bhi pakka tha.",
+   "fx": "rain",
+   "sub": "The power of water was very high, but their intention was even stronger.",
+   "say": "पानी की ताकत बहुत ज़्यादा थी, पर उनका इरादा और भी पक्का था।"
+  },
+  {
+   "image": "The boys finally reach [[ganga]]. The cow looks at them with soft, pleading eyes, lowering her defensive posture.",
+   "speaker": "narrator",
+   "line": "Jab ladke paas pahuche toh Ganga ne unhe pehchan liya aur shant ho gayi.",
+   "fx": "rain",
+   "sub": "When the boys reached near, Ganga recognized them and calmed down.",
+   "say": "जब लड़के पास पहुंचे तो गंगा ने उन्हें पहचान लिया और शांत हो गई।"
+  },
+  {
+   "image": "One strong boy carefully lifts the wet newborn calf into his arms, holding it securely against his chest.",
+   "speaker": "narrator",
+   "line": "Ek ladke ne chhote bachhe ko apni god mein utha liya.",
+   "fx": "rain",
+   "sub": "One boy lifted the little baby in his lap.",
+   "say": "एक लड़के ने छोटे बच्चे को अपनी गोद में उठा लिया।"
+  },
+  {
+   "image": "[[ganga]] follows closely behind the boy carrying her calf, walking carefully through the shallowing water.",
+   "speaker": "narrator",
+   "line": "Ganga bina kisi dar ke unke peeche-peeche chalne lagi.",
+   "fx": "rain",
+   "sub": "Ganga started walking right behind them without any fear.",
+   "say": "गंगा बिना किसी डर के उनके पीछे-पीछे चलने लगी।"
+  },
+  {
+   "image": "The boys and the animals finally step onto dry, grassy ground away from the dangerous river.",
+   "speaker": "narrator",
+   "line": "Kuch hi der mein sabhi log surakshit kinare par pahuch gaye the.",
+   "fx": "none",
+   "sub": "In a little while everyone reached the safe bank.",
+   "say": "कुछ ही देर में सभी लोग सुरक्षित किनारे पर पहुंच गए थे।"
+  },
+  {
+   "image": "The calf stands safely beside its mother on dry land, while the boys catch their breath, smiling.",
+   "speaker": "narrator",
+   "line": "Bachha bilkul thik tha aur apni maa ke paas khada tha.",
+   "fx": "none",
+   "sub": "The baby was completely fine and standing near its mother.",
+   "say": "बच्चा बिल्कुल ठीक था और अपनी मां के पास खड़ा था।"
+  },
+  {
+   "image": "[[ganga]] gently licks the face of the boy who carried her calf, expressing silent gratitude.",
+   "speaker": "narrator",
+   "line": "Ganga ne pyar se us ladke ke haath par apna munh ragda.",
+   "fx": "none",
+   "sub": "Ganga lovingly rubbed her face on that boy's hand.",
+   "say": "गंगा ने प्यार से उस लड़के के हाथ पर अपना मुंह रगड़ा।"
+  },
+  {
+   "image": "Wide shot of the village as the rain finally stops and sunlight breaks through the clouds over the green fields.",
+   "speaker": "narrator",
+   "line": "Us din gaon ke har insaan ki aankh mein khushi ke aansu the.",
+   "fx": "none",
+   "sub": "That day there were tears of joy in the eyes of every person in the village.",
+   "say": "उस दिन गांव के हर इंसान की आंख में खुशी के आंसू थे।"
+  },
+  {
+   "image": "Close-up of [[ganga]] looking directly at the camera with gentle, calm eyes under the warm sun.",
+   "speaker": "narrator",
+   "line": "Aapki jagah hoti toh aap apni jaan khatre mein daalte? Haan ya Na?",
+   "fx": "none",
+   "sub": "If you were in their place, would you risk your life? Yes or No?",
+   "say": "आपकी जगह होती तो आप अपनी जान खतरे में डालते? हां या ना?"
+  }
+ ],
+ "caption": "Cow Fought Raging Flood To Save Her Calf... Then Village Boys Did This 🥺",
+ "slug": "2026-12-04_part1",
+ "story_no": 108,
+ "yt_title": "Cow Fought Raging Flood To Save Her Calf... Then Village Boys Did This 🥺",
+ "description": "A mother cow stands guard against a rising river to protect her newborn calf.\nWhen the water level reaches her knees, local boys make a daring rescue.\nWould you risk your life to save an animal during a flood?",
+ "comment_question": "Aapki jaan khatre mein hoti toh aap jaan bachate? Haan ya Na?",
+ "hashtags": [
+  "#moralstory",
+  "#animalstory",
+  "#pyaarkikahani",
+  "#story",
+  "#emotionalstory",
+  "#storytime",
+  "#animalrescue",
+  "#cow",
+  "#sachhidosti",
+  "#नैतिककहानी",
+  "#hindikahani",
+  "#hindistory",
+  "#kahani",
+  "#reelsindia",
+  "#viralreels"
+ ]
+}
