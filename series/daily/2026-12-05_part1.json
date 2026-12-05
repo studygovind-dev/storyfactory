@@ -1,0 +1,192 @@
+{
+ "series": "The Feathered Alarm",
+ "episode": 1,
+ "title": "The Feathered Alarm",
+ "style": "cinematic film still, shot on ARRI Alexa with a 40mm anamorphic lens, dramatic motivated lighting with a soft rim light, rich warm-and-teal colour grade, fine film grain, shallow depth of field, moody atmosphere, beautiful young Indian people with clear natural light wheatish skin, expressive emotional faces and sharp detailed eyes, vertical 9:16",
+ "characters": {
+  "narrator": {
+   "look": "A young woman in her late 20s, graceful face, soft natural makeup, wearing a simple peach cotton kurta, sitting warmly lit indoors.",
+   "voice": "hindi_narrator_female"
+  },
+  "dada": {
+   "look": "An old Indian man in his 70s, wrinkled kind face, kind brown eyes, silver hair, wearing a white cotton kurta.",
+   "voice": "hindi_male_young"
+  },
+  "mitthu": {
+   "look": "A bright green Indian ringneck parrot with a vivid red beak and a small golden bell collar.",
+   "voice": "hindi_cartoon_male"
+  }
+ },
+ "short": true,
+ "mood": "animal",
+ "hook_text": "THIS PARROT SAVED TWO LIVES!",
+ "scenes": [
+  {
+   "image": "Close up of [[mitthu]] screaming frantically with wide eyes inside a dimly lit wooden cage, smoke swirling in the background.",
+   "speaker": "narrator",
+   "line": "Ye chhota tota raat ko cheekh raha tha.",
+   "fx": "dust",
+   "sub": "This little parrot was screaming at night.",
+   "say": "ये छोटा तोता रात को चीख रहा था।"
+  },
+  {
+   "image": "[[dada]] sleeping deeply on an old cot in a dark room, completely unaware of the danger.",
+   "speaker": "narrator",
+   "line": "Dada ji gehri neend mein so rahe the.",
+   "fx": "none",
+   "sub": "Grandfather was sleeping in deep slumber.",
+   "say": "दादा जी गहरी नींद में सो रहे थे।"
+  },
+  {
+   "image": "Thick black smoke billowing from the wooden kitchen door into the dark hallway.",
+   "speaker": "narrator",
+   "line": "Kitchen mein achanak aag lag chuki thi.",
+   "fx": "dust",
+   "sub": "Suddenly a fire had broken out in the kitchen.",
+   "say": "किचन में अचानक आग लग चुकी थी।"
+  },
+  {
+   "image": "[[mitthu]] furiously biting the cage door latch and rattling the metal wires.",
+   "speaker": "narrator",
+   "line": "Mitthu apni jaan bachakar bhaag sakta tha.",
+   "fx": "none",
+   "sub": "Mitthu could have fled to save his own life.",
+   "say": "मिट्ठू अपनी जान बचाकर भाग सकता था।"
+  },
+  {
+   "image": "[[mitthu]] flapping wings wildly after somehow squeezing open the cage door.",
+   "speaker": "narrator",
+   "line": "Lekin usne pinjra khud hi khol liya.",
+   "fx": "none",
+   "sub": "But he opened the cage himself.",
+   "say": "लेकिन उसने पिंजरा खुद ही खोल लिया।"
+  },
+  {
+   "image": "[[mitthu]] flying fast through the smoke-filled corridor towards the bedroom.",
+   "speaker": "narrator",
+   "line": "Vo seedha dada ji ke kamre mein gaya.",
+   "fx": "none",
+   "sub": "He flew straight into grandfather's room.",
+   "say": "वह सीधा दादा जी के कमरे में गया।"
+  },
+  {
+   "image": "[[mitthu]] sitting on [[dada]]'s forehead, aggressively pecking and pulling his silver hair.",
+   "speaker": "dada",
+   "line": "Arre Mitthu, kya hua bhai, kyun noch rahe ho?",
+   "fx": "none",
+   "sub": "Oh Mitthu, what happened brother, why are you pulling?",
+   "say": "अरे मिट्ठू, क्या हुआ भाई, क्यों नोच रहे हो?"
+  },
+  {
+   "image": "[[dada]] waking up confused and coughing, rubbing his eyes in the hazy room.",
+   "speaker": "narrator",
+   "line": "Dada ji uthe toh kamre mein dhuan bhara tha.",
+   "fx": "dust",
+   "sub": "When grandfather woke up, the room was filled with smoke.",
+   "say": "दादा जी उठे तो कमरे में धुआं भरा था।"
+  },
+  {
+   "image": "Red glowing flames visible through the open bedroom doorway, casting terrifying shadows.",
+   "speaker": "narrator",
+   "line": "Bahir kitchen ki aag tak pahunch chuki thi.",
+   "fx": "none",
+   "sub": "Outside, the fire had reached the kitchen door.",
+   "say": "बाहर किचन की आग तक पहुंच चुकी थी।"
+  },
+  {
+   "image": "[[dada]] hastily shaking his elderly wife awake on the bed, panic on his face.",
+   "speaker": "dada",
+   "line": "Jaldi utho, ghar mein aag lag gayi hai.",
+   "fx": "none",
+   "sub": "Wake up quickly, the house has caught fire.",
+   "say": "जल्दी उठो, घर में आग लग गई है।"
+  },
+  {
+   "image": "[[mitthu]] flying in circles right above their heads, screeching loudly to guide them.",
+   "speaker": "narrator",
+   "line": "Mitthu bar bar darwaze ki taraf ishara kar raha tha.",
+   "fx": "none",
+   "sub": "Mitthu was repeatedly pointing towards the door.",
+   "say": "मिट्ठू बार-बार दरवाजे की तरफ इशारा कर रहा था।"
+  },
+  {
+   "image": "[[dada]] coughing heavily while grabbing his wife's hand to run towards the exit.",
+   "speaker": "narrator",
+   "line": "Dono ne apni jaan bachakar bahar bhagna shuru kiya.",
+   "fx": "dust",
+   "sub": "Both started running outside to save their lives.",
+   "say": "दोनों ने अपनी जान बचाकर बाहर भागना शुरू किया।"
+  },
+  {
+   "image": "[[mitthu]] perched securely on [[dada]]'s shoulder as they rush out the front door.",
+   "speaker": "narrator",
+   "line": "Tote ne unka kandha nahi chhoda tha.",
+   "fx": "none",
+   "sub": "The parrot had not left his shoulder.",
+   "say": "तोते ने उनका कंधा नहीं छोड़ा था।"
+  },
+  {
+   "image": "The old couple standing safely on the street, watching flames burst through their rooftop.",
+   "speaker": "narrator",
+   "line": "Kuch hi second baad chhat gir padi.",
+   "fx": "none",
+   "sub": "Just seconds later the roof collapsed.",
+   "say": "कुछ ही सेकंड बाद छत गिर पड़ी।"
+  },
+  {
+   "image": "Close up of [[dada]] crying tears of gratitude while gently stroking [[mitthu]]'s head.",
+   "speaker": "dada",
+   "line": "Tune aaj humari jaan bacha li mere bachhe.",
+   "fx": "none",
+   "sub": "You saved our lives today my child.",
+   "say": "तूने आज हमारी जान बचा li मेरे बच्चे।"
+  },
+  {
+   "image": "[[mitthu]] nuzzling his beak gently against [[dada]]'s wrinkled cheek under the morning sun.",
+   "speaker": "narrator",
+   "line": "Vo sirf ek palthu nahi, sachha rakshak tha.",
+   "fx": "none",
+   "sub": "He was not just a pet, but a true protector.",
+   "say": "वह सिर्फ एक पालतू नहीं, सच्चा रक्षक था।"
+  },
+  {
+   "image": "Wide shot of the burnt ruined house with the tiny green parrot sitting proudly on the porch wall.",
+   "speaker": "narrator",
+   "line": "Pyar insaan ho ya jaanwar, kabhi dhokha nahi deta.",
+   "fx": "none",
+   "sub": "Love, whether human or animal, never betrays.",
+   "say": "प्यार इंसान हो या जानवर, कभी धोखा नहीं देता।"
+  },
+  {
+   "image": "[[dada]] smiling warmly at [[mitthu]] against a soft golden background, looking straight at the camera.",
+   "speaker": "narrator",
+   "line": "Aapki jagah hoti toh aap apne pet ko kya inaam dete?",
+   "fx": "none",
+   "sub": "If you were in their place what reward would you give your pet?",
+   "say": "आपकी जगह होती तो आप अपने पेट को क्या इनाम देते?"
+  }
+ ],
+ "caption": "Pet Parrot Saved Sleeping Grandparents From Midnight Fire 🦜🔥",
+ "slug": "2026-12-05_part1",
+ "story_no": 109,
+ "yt_title": "Pet Parrot Saved Sleeping Grandparents From Midnight Fire 🦜🔥",
+ "description": "An old couple was fast asleep when a midnight fire broke out in their home. Their pet parrot did the unthinkable.\nWatch till the end to see how a tiny bird became a true hero.\nWould your pet risk its life for you?",
+ "comment_question": "Aapka pet aisi aafat mein kya karta? Bachata ya bhaag jata?",
+ "hashtags": [
+  "#moralstory",
+  "#animalstory",
+  "#pyaarkikahani",
+  "#story",
+  "#emotionalstory",
+  "#storytime",
+  "#parrot",
+  "#petrescue",
+  "#sachhidosti",
+  "#नैतिककहानी",
+  "#hindikahani",
+  "#hindistory",
+  "#kahani",
+  "#reelsindia",
+  "#viralreels"
+ ]
+}
