@@ -1,0 +1,192 @@
+{
+ "series": "The Golden Paws",
+ "episode": 1,
+ "title": "The Golden Paws",
+ "style": "cinematic film still, shot on ARRI Alexa with a 40mm anamorphic lens, dramatic motivated lighting with a soft rim light, rich warm-and-teal colour grade, fine film grain, shallow depth of field, moody atmosphere, beautiful young Indian people with clear natural light wheatish skin, expressive emotional faces and sharp detailed eyes, vertical 9:16",
+ "characters": {
+  "narrator": {
+   "look": "A young Indian woman in her late 20s with long wavy dark-brown hair, wearing a simple blue kurta.",
+   "voice": "hindi_narrator_female"
+  },
+  "rohan": {
+   "look": "A 10-year-old Indian boy with messy black hair, dusty face, wearing a torn red t-shirt.",
+   "voice": "hindi_cartoon_male"
+  },
+  "sheru": {
+   "look": "A small golden-brown stray puppy with big dark eyes and a white patch on his chest.",
+   "voice": "hindi_cartoon_male"
+  }
+ },
+ "short": true,
+ "mood": "animal",
+ "hook_text": "THE PUPPY WAS TRAPPED!",
+ "scenes": [
+  {
+   "image": "Close up of a terrified golden puppy [[sheru]] trapped under heavy fallen wooden planks in a muddy alley.",
+   "speaker": "narrator",
+   "line": "Kisine socha nahi tha yeh bachcha zinda bachega.",
+   "fx": "rain",
+   "sub": "Nobody thought this puppy would survive.",
+   "say": "किसने सोचा नहीं था यह बच्चा ज़िंदा बचेगा।"
+  },
+  {
+   "image": "Wide shot of a ruined wooden shed collapsed in a poor neighborhood during heavy rain.",
+   "speaker": "narrator",
+   "line": "Bhaari baarish mein purana shed achanak gir gaya.",
+   "fx": "rain",
+   "sub": "During heavy rain the old shed suddenly collapsed.",
+   "say": "भारी बारिश में पुराना शेड अचानक गिर गया।"
+  },
+  {
+   "image": "Close up of puppy [[sheru]] whining through a tiny gap in the broken wood, looking scared.",
+   "speaker": "narrator",
+   "line": "Andar hamara pyara sa puppy daba hua tha.",
+   "fx": "rain",
+   "sub": "Inside, our cute little puppy was trapped.",
+   "say": "अंदर हमारा प्यारा सा पप्पी दबा हुआ था।"
+  },
+  {
+   "image": "A group of barefoot street children running urgently through muddy puddles, holding empty tiffin boxes.",
+   "speaker": "narrator",
+   "line": "Tabhi wahan kuch chote bachche daudte hue aaye.",
+   "fx": "rain",
+   "sub": "Just then some little children came running there.",
+   "say": "तभी वहाँ कुछ छोटे बच्चे दौड़ते हुए आए।"
+  },
+  {
+   "image": "Little boy [[rohan]] staring in shock at the fallen shed, dropping his small steel lunchbox.",
+   "speaker": "rohan",
+   "line": "Arre bhagwan, Sheru andar hi fasa hai!",
+   "fx": "rain",
+   "sub": "Oh god, Sheru is trapped inside!",
+   "say": "अरे भगवान, शेरू अंदर ही फंसा है!"
+  },
+  {
+   "image": "Close up of [[rohan]] determined face wiping rain from his eyes, rolling up his sleeves.",
+   "speaker": "rohan",
+   "line": "Hum sab milke use abhi bahar nikalenge.",
+   "fx": "rain",
+   "sub": "We will all get him out right now together.",
+   "say": "हम सब मिलकर उसे अभी बाहर निकालेंगे।"
+  },
+  {
+   "image": "Two street kids pushing desperately against a heavy wet wooden beam with all their might.",
+   "speaker": "narrator",
+   "line": "Yeh wohi bachche the jo ise roz khana khilate the.",
+   "fx": "rain",
+   "sub": "These were the kids who fed him every day.",
+   "say": "यह वही बच्चे थे जो इसे रोज़ खाना खिलाते थे।"
+  },
+  {
+   "image": "Close up of small muddy hands digging fiercely in the wet soil beneath the wooden plank.",
+   "speaker": "narrator",
+   "line": "Unke paas bade auzaar nahi the, bas pyaar tha.",
+   "fx": "dust",
+   "sub": "They had no big tools, only love.",
+   "say": "उनके पास बड़े औज़ार नहीं थे, बस प्यार था।"
+  },
+  {
+   "image": "Little girl crying softly while pulling away small broken bricks with bleeding fingers.",
+   "speaker": "narrator",
+   "line": "Haath chhil gaye par kisne parwah nahi ki.",
+   "fx": "rain",
+   "sub": "Hands got scraped but nobody cared.",
+   "say": "हाथ छिल गए पर किसी ने परवाह नहीं की।"
+  },
+  {
+   "image": "Close up of [[rohan]] shouting encouragingly to his friends, mud smeared all over his cheeks.",
+   "speaker": "rohan",
+   "line": "Zor lagao dosto, bas thoda sa aur!",
+   "fx": "rain",
+   "sub": "Put strength into it friends, just a little more!",
+   "say": "ज़ोर लगाओ दोस्तों, बस थोड़ा सा और!"
+  },
+  {
+   "image": "The heavy wooden beam slowly lifting up as small hands push it together.",
+   "speaker": "narrator",
+   "line": "Unki taaqat aur lagan ne kamal kar dikhaya.",
+   "fx": "none",
+   "sub": "Their strength and dedication worked a miracle.",
+   "say": "उनकी ताक़त और लगन ने कमाल कर दिखाया।"
+  },
+  {
+   "image": "A small gap opening up and [[sheru]] poking his wet nose through the dark space.",
+   "speaker": "narrator",
+   "line": "Ek chota sa rasta ban gaya tha.",
+   "fx": "none",
+   "sub": "A small path had been created.",
+   "say": "एक छोटा सा रास्ता बन गया था।"
+  },
+  {
+   "image": "[[rohan]] gently pulling [[sheru]] out by his collar into the open air.",
+   "speaker": "narrator",
+   "line": "Rohan ne turant use khinch kar bahar nikal liya.",
+   "fx": "none",
+   "sub": "Rohan immediately pulled him out into the open.",
+   "say": "रोहन ने तुरंत उसे खींच कर बाहर निकाल लिया।"
+  },
+  {
+   "image": "[[sheru]] shivering and licking [[rohan]] face happily while wagging his tail.",
+   "speaker": "narrator",
+   "line": "Bahir aate hi puppy ne sabko pyaar se chat liya.",
+   "fx": "none",
+   "sub": "As soon as he came out, the puppy lovingly licked everyone.",
+   "say": "बाहर आते ही पप्पी ने सबको प्यार से चाट लिया।"
+  },
+  {
+   "image": "Children laughing and hugging the wet puppy tightly in the muddy alley as rain stops.",
+   "speaker": "narrator",
+   "line": "In bachcho ne apni roti khilakar iski jaan bachai thi.",
+   "fx": "none",
+   "sub": "These children saved his life by sharing their bread.",
+   "say": "इन बच्चों ने अपनी रोटी खिलाकर इसकी जान बचाई थी।"
+  },
+  {
+   "image": "Close up of [[rohan]] smiling broadly with happy tears in his eyes holding [[sheru]].",
+   "speaker": "rohan",
+   "line": "Maine kaha tha na, mera dost safe hai.",
+   "fx": "none",
+   "sub": "Didn't I say, my friend is safe.",
+   "say": "मैंने कहा था ना, मेरा दोस्त सेफ है।"
+  },
+  {
+   "image": "Wide shot of the children walking away together under one broken umbrella with the puppy trotting happily.",
+   "speaker": "narrator",
+   "line": "Inka yeh rishta kisi bhi dosti se bada tha.",
+   "fx": "none",
+   "sub": "Their bond was greater than any friendship.",
+   "say": "इनका यह रिश्ता किसी भी दोस्ती से बड़ा था।"
+  },
+  {
+   "image": "Close up of [[sheru]] looking directly at the camera with loyal, loving puppy eyes in soft golden light.",
+   "speaker": "narrator",
+   "line": "Aapki jagah hoti toh aap apni roti share karti? Haan ya Na?",
+   "fx": "none",
+   "sub": "If you were in their place would you share your food? Yes or No?",
+   "say": "आपकी जगह होती तो आप अपनी रोटी शेयर करतीं? हाँ या ना?"
+  }
+ ],
+ "caption": "Street Children Saved Their Favorite Puppy From Certain Death",
+ "slug": "2026-12-06_part1",
+ "story_no": 110,
+ "yt_title": "Street Children Saved Their Favorite Puppy From Certain Death",
+ "description": "A helpless puppy was buried alive under a broken wooden shed after a terrible storm.\nThe kids who barely had enough for themselves risked everything to dig him out.\nWould you share your last meal with a stray animal?",
+ "comment_question": "Aapki jagah hoti toh aap apni roti share karti? Haan ya Na?",
+ "hashtags": [
+  "#moralstory",
+  "#animalstory",
+  "#pyaarkikahani",
+  "#story",
+  "#emotionalstory",
+  "#storytime",
+  "#dogrescue",
+  "#streetdogs",
+  "#sachhidosti",
+  "#नैतिककहानी",
+  "#hindikahani",
+  "#hindistory",
+  "#kahani",
+  "#reelsindia",
+  "#viralreels"
+ ]
+}
