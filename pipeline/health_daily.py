@@ -2,7 +2,7 @@
 """
 Money Mind Health runner (used by GitHub Actions): makes and posts the day's funny health videos.
 
-Send times (India time): 8:00, 10:30, 13:00, 15:30, 18:00, 20:30. MMH_PER_DAY (default 5) of them are used.
+Send times (India time): 17:30, 19:00, 20:30, then 16:00, 18:15, 21:30. MMH_PER_DAY (default 5) of them are used.
 Like pipeline/daily.py, it is safe to run many times a day: each run makes every video that is due and not
 sent yet, waits until its send time, sends it to Telegram and posts it to the Money Mind Health Page.
 A marker series/health/<date>_h<N>.sent records what was delivered.
@@ -20,7 +20,7 @@ from make_episode import ROOT, env, load_dotenv, send_telegram  # noqa: E402
 from post_social import mmh_token_problem, post_mmh  # noqa: E402
 
 IST = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
-ALL_TIMES = [(9, 0), (14, 0), (19, 30), (12, 0), (17, 0), (21, 30)]
+ALL_TIMES = [(17, 30), (19, 0), (20, 30), (16, 0), (18, 15), (21, 30)]  # evenings first: that is when people scroll
 PER_DAY = max(1, min(6, int(os.environ.get("MMH_PER_DAY", "3") or 3)))
 SEND_AT = {n + 1: ALL_TIMES[n] for n in range(PER_DAY)}
 START_EARLY = datetime.timedelta(minutes=75)

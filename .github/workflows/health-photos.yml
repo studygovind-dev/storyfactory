@@ -1,0 +1,37 @@
+# Money Mind Health: 3 picture (tip card) posts a day, between the evening videos.
+name: Health picture posts
+
+on:
+  schedule:
+    - cron: "45 12 * * *"   # 18:15 IST
+    - cron: "15 14 * * *"   # 19:45 IST
+    - cron: "45 15 * * *"   # 21:15 IST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: health-photos
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      TZ: Asia/Kolkata
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      MM_FB_PAGE_ID: ${{ secrets.MM_FB_PAGE_ID }}
+      MM_FB_PAGE_TOKEN: ${{ secrets.MM_FB_PAGE_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-liberation
+          pip install -q requests pillow
+          git config user.name "health-bot"
+          git config user.email "health-bot@users.noreply.github.com"
+      - run: python pipeline/mmh_photo.py
