@@ -1,0 +1,188 @@
+{
+ "series": "Sone Ki Zanjeer",
+ "episode": 1,
+ "title": "Sone Ki Zanjeer",
+ "style": "cinematic film still, shot on ARRI Alexa with a 40mm anamorphic lens, dramatic motivated lighting with a soft rim light, rich warm-and-teal colour grade, fine film grain, shallow depth of field, moody atmosphere, beautiful young Indian people with clear natural light wheatish skin, expressive emotional faces and sharp detailed eyes, vertical 9:16",
+ "characters": {
+  "narrator": {
+   "look": "A gentle 28-year-old Indian woman, hair tied in a neat bun, wearing a soft light-yellow cotton kurta, sitting near a warm window with a soft smile.",
+   "voice": "hindi_narrator_female"
+  },
+  "shanti": {
+   "look": "A sweet 70-year-old Indian grandmother with soft grey hair, kind wrinkled face, wearing a simple white cotton saree with a red border.",
+   "voice": "hindi_female_young"
+  }
+ },
+ "short": true,
+ "mood": "animal",
+ "hook_text": "CROWS RETURNED MY LOST GOLD CHAIN",
+ "scenes": [
+  {
+   "image": "Close up of an elderly woman [[shanti]] standing by a rustic wooden window in a sunlit Indian home, scattering handfuls of mixed grains on the wide brick windowsill with a gentle smile.",
+   "speaker": "narrator",
+   "line": "Meri dadi har subah kothre ki chhat par daana daalti thi.",
+   "fx": "dust",
+   "sub": "My grandma threw grain on the rooftop every single morning.",
+   "say": "मेरी दादी हर सुबह कोठरे की छत पर दाना डालती थी।"
+  },
+  {
+   "image": "Medium shot of [[shanti]] sitting on a wooden stool in her courtyard, surrounded by dozens of black crows cawing and pecking at grains from a clay bowl on the ground.",
+   "speaker": "narrator",
+   "line": "Ghar ke saare kaag uske aangan mein roz jama hote the.",
+   "fx": "none",
+   "sub": "All the crows of the neighborhood gathered in her courtyard daily.",
+   "say": "घर के सारे काग उसके आंगन में रोज जमा होते थे।"
+  },
+  {
+   "image": "Close up of a large glossy black crow staring intently with bright intelligent eyes, tilting its head toward [[shanti]] who is smiling softly.",
+   "speaker": "narrator",
+   "line": "Ek kaag se dadi ka kuch alag hi lagav ho gaya tha.",
+   "fx": "none",
+   "sub": "Grandma developed a very special bond with one particular crow.",
+   "say": "एक काग से दादी का कुछ अलग ही लगाव हो गया था।"
+  },
+  {
+   "image": "[[shanti]] hand-feeding small pieces of roti directly to a brave black crow perched carefully on her worn wooden balcony railing.",
+   "speaker": "narrator",
+   "line": "Woh pakshi roz waqt par aakar haath se roti khata tha.",
+   "fx": "none",
+   "sub": "That bird came on time every day to eat bread from her hand.",
+   "say": "वह पक्षी रोज वक्त पर आकर हाथ से रोटी खाता था।"
+  },
+  {
+   "image": "[[shanti]] looking worried and sad inside her modest living room, holding her bare neck with both hands, tears welling up in her eyes.",
+   "speaker": "shanti",
+   "line": "Beta, meri maa ki di hui sone ki zanjeer kahin kho gayi!",
+   "fx": "none",
+   "sub": "Child, the gold chain given by my mother is lost somewhere!",
+   "say": "बेता, मेरी मां की दी हुई सोने की जंजीर कहीं खो गई!"
+  },
+  {
+   "image": "Wide shot of [[shanti]] searching frantically with a broom in the dusty corners of her small veranda, looking exhausted and hopeless.",
+   "speaker": "narrator",
+   "line": "Dadi ne saara ghar chhaan maara par zanjeer kahin nahi mili.",
+   "fx": "none",
+   "sub": "Grandma searched the whole house but the chain was nowhere to be found.",
+   "say": "दादी ने सारा घर छान मारा पर जंजीर कहीं नहीं मिली।"
+  },
+  {
+   "image": "Close up of [[shanti]] sitting on her charpoy with her head in her hands, looking deeply distressed over the missing heirloom.",
+   "speaker": "narrator",
+   "line": "Woh zanjeer sirf ek gehena nahi, dadi ki aakhri nishani thi.",
+   "fx": "none",
+   "sub": "That chain wasn't just jewelry, it was grandma's last memory.",
+   "say": "वह जंजीर सिर्फ एक गहना नहीं, दादी की आखिरी निशानी थी।"
+  },
+  {
+   "image": "[[shanti]] standing alone near her open kitchen window during sunset, looking out with a heavy and heartbroken sigh.",
+   "speaker": "narrator",
+   "line": "Kai din guzar gaye aur dadi ki aankhon mein aansu hi rahe.",
+   "fx": "none",
+   "sub": "Many days passed and tears remained in grandma's eyes.",
+   "say": "कई दिन गुजर गए और दादी की आंखों में आंसू ही रहे।"
+  },
+  {
+   "image": "Medium shot of the courtyard where a single black crow sits alone on the empty clay bowl, cawing loudly towards the window.",
+   "speaker": "narrator",
+   "line": "Ek din wahi khaas kaag aangan mein aakar zor zor se chillane laga.",
+   "fx": "none",
+   "sub": "One day that same special crow came to the courtyard and caw loudly.",
+   "say": "एक दिन वही खास काग आंगन में आकर जोर जोर से चिल्लाने लगा।"
+  },
+  {
+   "image": "Close up of [[shanti]] turning around in surprise at her window as she hears the loud cawing of the crow outside.",
+   "speaker": "shanti",
+   "line": "Are tu aaj itni der se kyun aaya aur kya chahta hai?",
+   "fx": "none",
+   "sub": "Oh, why are you so late today and what do you want?",
+   "say": "अरे तू आज इतनी देर से क्यों आया और क्या चाहता है?"
+  },
+  {
+   "image": "Close up of the black crow dropping a shining golden chain onto the wooden windowsill with a sharp metallic clink.",
+   "speaker": "narrator",
+   "line": "Tabhi usne apni chooch se kuch chamakdaar zameen par gira diya.",
+   "fx": "none",
+   "sub": "Suddenly it dropped something shining from its beak onto the sill.",
+   "say": "तभी उसने अपनी चोंच से कुछ चमकदार जमीन पर गिरा दिया।"
+  },
+  {
+   "image": "Extreme close up of the glittering gold chain resting on the dusty wooden window ledge, reflecting bright afternoon sunlight.",
+   "speaker": "narrator",
+   "line": "Wohi purani sone ki zanjeer seedha wahan aa kar giri.",
+   "fx": "none",
+   "sub": "That same old gold chain fell right there.",
+   "say": "वही पुरानी सोने की जंजीर सीधा वहां आकर गिरी।"
+  },
+  {
+   "image": "[[shanti]] staring down at the gold chain with wide, shock-filled eyes, her hands trembling over her mouth in sheer disbelief.",
+   "speaker": "narrator",
+   "line": "Dadi ki saansein tham gayi aur unki aankhon se khushi ke aansu beh pade.",
+   "fx": "none",
+   "sub": "Grandma's breath stopped and tears of joy flowed from her eyes.",
+   "say": "दादी की सांसें थम गई और उनकी आंखों से खुशी के आंसू बह पड़े।"
+  },
+  {
+   "image": "[[shanti]] picking up the shiny gold chain carefully with shaking hands, pressing it tightly against her chest with deep emotion.",
+   "speaker": "shanti",
+   "line": "Bhagwan, yeh meri wahi zanjeer hai jo kho gayi thi!",
+   "fx": "none",
+   "sub": "God, this is my same chain that was lost!",
+   "say": "भगवान, यह मेरी वही जंजीर है जो खो गई थी!"
+  },
+  {
+   "image": "Medium shot of the black crow sitting peacefully on the railing, looking directly at [[shanti]] with gentle, calm eyes.",
+   "speaker": "narrator",
+   "line": "Us bejubaan pakshi ne saalon ki mohabbat ka badla chukaya tha.",
+   "fx": "none",
+   "sub": "That speechless bird had repaid years of love.",
+   "say": "उस बेजुबान पक्षी ने सालों की मोहब्बत का बदला चुकाया था।"
+  },
+  {
+   "image": "[[shanti]] offering a handful of fresh grains to the crow on the railing, smiling through her happy tears in the warm evening light.",
+   "speaker": "narrator",
+   "line": "Pyar agar sacha ho toh janwar bhi ehsaan nahi bhoolte.",
+   "fx": "none",
+   "sub": "If love is true, even animals never forget kindness.",
+   "say": "प्यार अगर सच्चा हो तो जानवर भी एहसान नहीं भूलते।"
+  },
+  {
+   "image": "Close up of [[shanti]] wearing the recovered gold chain around her neck, looking up at the sky with folded hands in pure gratitude.",
+   "speaker": "narrator",
+   "line": "Us din ke baad dadi ka bharosa kudrat par aur gehra ho gaya.",
+   "fx": "none",
+   "sub": "After that day grandma's faith in nature became even deeper.",
+   "say": "उस दिन के बाद दादी का भरोसा कुदरत पर और गहरा हो गया।"
+  },
+  {
+   "image": "Wide warm shot of [[shanti]] feeding a flock of crows on her balcony as the sun sets in a golden glow behind them.",
+   "speaker": "narrator",
+   "line": "Aapki jagah hoti toh aap is parinde ko kya inaam deti?",
+   "fx": "none",
+   "sub": "If you were in her place, what reward would you give this bird?",
+   "say": "आपकी जगह होती तो आप इस परिंदे को क्या इनाम देती?"
+  }
+ ],
+ "caption": "Old Woman Fed Crows Every Day... Years Later They Returned Her Lost Gold Chain 🥺",
+ "slug": "2026-12-07_part1",
+ "story_no": 111,
+ "yt_title": "Old Woman Fed Crows Every Day... Years Later They Returned Her Lost Gold Chain 🥺",
+ "description": "An elderly lonely woman shares her daily food with stray crows for years.\nWhen her most precious gold chain disappears, she thinks it is gone forever.\nA heartwarming true story of animal loyalty and gratitude.",
+ "comment_question": "Aapki jagah hoti toh aap kya karti? Jaanwaron ko pyaar dena sahi hai?",
+ "hashtags": [
+  "#moralstory",
+  "#animalstory",
+  "#pyaarkikahani",
+  "#story",
+  "#emotionalstory",
+  "#storytime",
+  "#crow",
+  "#animalloyalty",
+  "#sachhidosti",
+  "#नैतिककहानी",
+  "#hindikahani",
+  "#hindistory",
+  "#kahani",
+  "#reelsindia",
+  "#viralreels"
+ ]
+}
