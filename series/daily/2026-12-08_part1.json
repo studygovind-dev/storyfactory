@@ -1,0 +1,196 @@
+{
+ "series": "Do Bailon Ki Katha",
+ "episode": 1,
+ "title": "Do Bailon Ki Katha",
+ "style": "cinematic film still, shot on ARRI Alexa with a 40mm anamorphic lens, dramatic motivated lighting with a soft rim light, rich warm-and-teal colour grade, fine film grain, shallow depth of field, moody atmosphere, beautiful young Indian people with clear natural light wheatish skin, expressive emotional faces and sharp detailed eyes, vertical 9:16",
+ "characters": {
+  "narrator": {
+   "look": "A young Indian woman in her late 20s with soft wavy hair, wearing a simple blue kurta, speaking with warmth and emotion.",
+   "voice": "hindi_narrator_female"
+  },
+  "heera": {
+   "look": "A strong, sturdy white bullock with kind brown eyes and a red cloth tied around his neck.",
+   "voice": "hindi_cartoon_male"
+  },
+  "moti": {
+   "look": "A slightly smaller, energetic grey bullock with sharp horns and a fearless expression.",
+   "voice": "hindi_cartoon_male"
+  },
+  "jhuri": {
+   "look": "A kind elderly Indian farmer with graying hair, wearing a white dhoti and a warm, loving smile.",
+   "voice": "hindi_narrator_male"
+  }
+ },
+ "short": true,
+ "mood": "animal",
+ "hook_text": "DO BAILON KI KATHA",
+ "scenes": [
+  {
+   "image": "Close up of two realistic bullocks [[heera]] and [[moti]] standing sadly in a dusty village courtyard, tears in their eyes.",
+   "speaker": "narrator",
+   "line": "Do sacche dost anjaane safar par nikal pade.",
+   "fx": "dust",
+   "sub": "Two true friends set out on an unknown journey.",
+   "say": "दो सच्चे दोस्त अनजाने सफर पर निकल पड़े।"
+  },
+  {
+   "image": "A cruel new owner dragging [[heera]] and [[moti]] with thick ropes down a rocky, barren path under the hot sun.",
+   "speaker": "narrator",
+   "line": "Naya malik bohot zalim tha, roz unhe peetta tha.",
+   "fx": "none",
+   "sub": "The new owner was very cruel, beating them daily.",
+   "say": "नया मालिक बहुत जालिम था, रोज उन्हें पीटता था।"
+  },
+  {
+   "image": "[[heera]] and [[moti]] standing in a dark, dirty stable at night, whispering to each other with worried faces.",
+   "speaker": "narrator",
+   "line": "Raat ko andhere mein unhone aapsi baat ki.",
+   "fx": "none",
+   "sub": "At night in the dark, they talked amongst themselves.",
+   "say": "रात को अंधेरे में उन्होंने आपसी बात की।"
+  },
+  {
+   "image": "[[heera]] using his strong horns to break the wooden ropes binding them inside the dark stable.",
+   "speaker": "heera",
+   "line": "Humein yahan se bhaagna hi hoga, bhai.",
+   "fx": "none",
+   "sub": "We must run away from here, brother.",
+   "say": "हमें यहां से भागना ही होगा, भाई।"
+  },
+  {
+   "image": "[[moti]] kicking open the heavy wooden stable door with a powerful thud in the moonlight.",
+   "speaker": "moti",
+   "line": "Chalo, apane ghar ki taraf daudte hain.",
+   "fx": "none",
+   "sub": "Come on, let's run towards our home.",
+   "say": "चलो, अपने घर की तरफ दौड़ते हैं।"
+  },
+  {
+   "image": "[[heera]] and [[moti]] galloping fast across an open green field, dust flying behind their hooves.",
+   "speaker": "narrator",
+   "line": "Voh khuli hawa mein tezi se bhaagne lage.",
+   "fx": "dust",
+   "sub": "They started running fast in the open air.",
+   "say": "वो खुली हवा में तेजी से भागने लगे।"
+  },
+  {
+   "image": "A massive, ferocious wild bull stepping onto the path, blocking [[heera]] and [[moti]] with glowing eyes.",
+   "speaker": "narrator",
+   "line": "Raste mein ek khunkhar saand ne raah rok li.",
+   "fx": "none",
+   "sub": "On the way, a ferocious bull blocked their path.",
+   "say": "रास्ते में एक खूंखार सांड ने राह रोक ली।"
+  },
+  {
+   "image": "[[heera]] and [[moti]] standing side by side bravely, lowering their horns to face the giant beast together.",
+   "speaker": "narrator",
+   "line": "Lekin dono doston ne himmat nahi hári.",
+   "fx": "none",
+   "sub": "But both friends did not lose courage.",
+   "say": "लेकिन दोनों दोस्तों ने हिम्मत नहीं हारी।"
+  },
+  {
+   "image": "Action shot of [[heera]] and [[moti]] simultaneously ramming their horns into the wild bull, sending it tumbling away.",
+   "speaker": "moti",
+   "line": "Milkar vaar karo, yeh bach nahi paayega.",
+   "fx": "none",
+   "sub": "Attack together, this one won't escape.",
+   "say": "मिलकर वार करो, यह बच नहीं पाएगा।"
+  },
+  {
+   "image": "The wild bull running away in fear while [[heera]] and [[moti]] stand victorious in the dusty clearing.",
+   "speaker": "narrator",
+   "line": "Saand jaan bachakar bhaag gaya.",
+   "fx": "none",
+   "sub": "The bull ran away saving its life.",
+   "say": "सांड जान बचाकर भाग गया।"
+  },
+  {
+   "image": "Village guards capturing [[heera]] and [[moti]] with nets and locking them inside a gloomy, concrete cattle pound.",
+   "speaker": "narrator",
+   "line": "Magar kismat ne unhe kaand mein kaid karwa diya.",
+   "fx": "none",
+   "sub": "But fate got them locked up in a cattle pound.",
+   "say": "मगर किस्मत ने उन्हें कांद में कैद करवा दिया।"
+  },
+  {
+   "image": "[[heera]] and [[moti]] looking through the iron bars of the dark cattle pound, exhausted and hungry.",
+   "speaker": "narrator",
+   "line": "Bhookh aur pyas se unki halat kharab thi.",
+   "fx": "none",
+   "sub": "Their condition was bad due to hunger and thirst.",
+   "say": "भूख और प्यास से उनकी हालत खराब थी।"
+  },
+  {
+   "image": "[[moti]] using his sharp horns to break open the weak brick wall of the cattle pound at midnight.",
+   "speaker": "narrator",
+   "line": "Tab Moti ne deewar todne ki thaan li.",
+   "fx": "none",
+   "sub": "Then Moti decided to break the wall.",
+   "say": "तब मोती ने दीवार तोड़ने की ठान ली।"
+  },
+  {
+   "image": "The wall crashing down, and a herd of cattle running out to freedom while [[heera]] and [[moti]] help them escape.",
+   "speaker": "narrator",
+   "line": "Pashuon ki bheed aazaad ho kar bhaag nikli.",
+   "fx": "none",
+   "sub": "The herd of animals ran out free.",
+   "say": "पशुओं की भीड़ आजाद होकर भाग निकली।"
+  },
+  {
+   "image": "[[heera]] and [[moti]] running tirelessly through familiar village lanes as the morning sun rises.",
+   "speaker": "narrator",
+   "line": "Subah hote hi dono apane gaon pahunch gaye.",
+   "fx": "none",
+   "sub": "As morning arrived, both reached their village.",
+   "say": "सुबह होते ही दोनों अपने गांव पहुंच गए।"
+  },
+  {
+   "image": "[[jhuri]] stepping out of his house, dropping his tea cup in sheer disbelief and rushing towards [[heera]] and [[moti]].",
+   "speaker": "jhuri",
+   "line": "Arre mere bachon, tum waapas aa gaye!",
+   "fx": "none",
+   "sub": "Oh my children, you have come back!",
+   "say": "अरे मेरे बच्चों, तुम वापस आ गए!"
+  },
+  {
+   "image": "[[jhuri]] hugging [[heera]] and [[moti]], crying tears of joy as they lick his face affectionately.",
+   "speaker": "narrator",
+   "line": "Malik ka pyaar dekhkar sabki aankh nam ho gayi.",
+   "fx": "none",
+   "sub": "Seeing the owner's love, everyone's eyes grew moist.",
+   "say": "मालिका प्यार देखकर सबकी आंख नम हो गई।"
+  },
+  {
+   "image": "Close up of [[heera]] and [[moti]] peacefully resting beside [[jhuri]] under a shady tree in the village.",
+   "speaker": "narrator",
+   "line": "Aapki jagah hoti toh aap kya karti? Maaf ya saza?",
+   "fx": "none",
+   "sub": "If you were in their place, what would you do? Forgiveness or punishment?",
+   "say": "आपकी जगह होती तो आप क्या करती? माफ या सजा?"
+  }
+ ],
+ "caption": "Two Loyal Bullocks Escaped a Cruel Owner to Find Their Way Home 🐂",
+ "slug": "2026-12-08_part1",
+ "story_no": 112,
+ "yt_title": "Two Loyal Bullocks Escaped a Cruel Owner to Find Their Way Home 🐂",
+ "description": "Two loyal bullocks, Heera and Moti, are sent away to a cruel new owner.\nThey face incredible danger, escape a cattle pound, and run back home to Jhuri.\nAapki jagah hoti toh aap kya karti? Maaf ya saza?",
+ "comment_question": "Aapki jagah hoti toh aap kya karti? Jaanwar ka pyaar ya paisa?",
+ "hashtags": [
+  "#moralstory",
+  "#animalstory",
+  "#pyaarkikahani",
+  "#premchand",
+  "#story",
+  "#emotionalstory",
+  "#storytime",
+  "#animalrescue",
+  "#animalloyalty",
+  "#sachhidosti",
+  "#नैतिककहानी",
+  "#hindikahani",
+  "#hindistory",
+  "#kahani",
+  "#reelsindia"
+ ]
+}
