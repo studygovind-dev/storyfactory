@@ -1,0 +1,184 @@
+{
+ "series": "The Lion's Tiny Savior",
+ "episode": 1,
+ "title": "The Lion's Tiny Savior",
+ "style": "cinematic film still, shot on ARRI Alexa with a 40mm anamorphic lens, dramatic motivated lighting with a soft rim light, rich warm-and-teal colour grade, fine film grain, shallow depth of field, moody atmosphere, beautiful young Indian people with clear natural light wheatish skin, expressive emotional faces and sharp detailed eyes, vertical 9:16",
+ "characters": {
+  "narrator": {
+   "look": "A warm, expressive Indian storyteller in a cozy brown shawl, sitting in soft indoor light.",
+   "voice": "hindi_narrator_male"
+  }
+ },
+ "short": true,
+ "mood": "animal",
+ "hook_text": "HE SPARED THE TINY MOUSE...",
+ "scenes": [
+  {
+   "image": "Close-up of a realistic golden-brown lion looking down with gentle curiosity at a tiny brown mouse trembling on the forest floor.",
+   "speaker": "narrator",
+   "line": "Sher ne chhote chuhe ko zinda chhod diya.",
+   "fx": "none",
+   "sub": "The lion left the tiny mouse alive.",
+   "say": "शेर ने छोटे चूहे को जिंदा छोड़ दिया।"
+  },
+  {
+   "image": "Wide shot of a lush, dense Indian jungle with tall green trees and sunlight filtering through the canopy.",
+   "speaker": "narrator",
+   "line": "Ghane jungle mein ek bada sher rehta tha.",
+   "fx": "dust",
+   "sub": "A big lion lived in the dense jungle.",
+   "say": "घने जंगल में एक बड़ा शेर रहता था।"
+  },
+  {
+   "image": "Medium shot of a tiny gray mouse scurrying fast across thick green grass and fallen brown leaves.",
+   "speaker": "narrator",
+   "line": "Wahi ek chhota chuha bhi apni bil mein tha.",
+   "fx": "none",
+   "sub": "There was also a tiny mouse in its burrow.",
+   "say": "वही एक छोटा चूहा भी अपनी बिल में था।"
+  },
+  {
+   "image": "Close-up of the tiny mouse accidentally running right across the sleeping lion's golden paw.",
+   "speaker": "narrator",
+   "line": "Galti se chuha sher ke panje par chad gaya.",
+   "fx": "none",
+   "sub": "By mistake, the mouse climbed onto the lion's paw.",
+   "say": "गलती से चूहा शेर के पंजे पर चढ़ गया।"
+  },
+  {
+   "image": "Close-up of the massive lion opening one huge golden eye, looking annoyed and fierce.",
+   "speaker": "narrator",
+   "line": "Sher ki neend khuli aur woh gusse mein aa gaya.",
+   "fx": "none",
+   "sub": "The lion woke up and got angry.",
+   "say": "शेर की नींद खुली और वह गुस्से में आ गया।"
+  },
+  {
+   "image": "Medium shot of the massive lion pinning the tiny mouse down with one single heavy claw.",
+   "speaker": "narrator",
+   "line": "Usne apne panje se chuhe ko daboch liya.",
+   "fx": "none",
+   "sub": "He pinned the mouse down with his paw.",
+   "say": "उसने अपने पंजे से चूहे को दबोच लिया।"
+  },
+  {
+   "image": "Close-up of the tiny mouse looking up with tearful, pleading eyes, tiny paws joined together.",
+   "speaker": "narrator",
+   "line": "Chuha dar gaya aur jaan ki bheek mangne laga.",
+   "fx": "none",
+   "sub": "The mouse got scared and begged for its life.",
+   "say": "चूहा डर गया और जान की भीख मांगने लगा।"
+  },
+  {
+   "image": "Medium shot of the lion lifting his heavy paw, showing mercy with a calm, steady expression.",
+   "speaker": "narrator",
+   "line": "Sher ko taras aaya aur usne use jaane diya.",
+   "fx": "none",
+   "sub": "The lion felt pity and let it go.",
+   "say": "शेर को तरस आया और उसने उसे जाने दिया।"
+  },
+  {
+   "image": "Close-up of the tiny mouse scampering away quickly into the safety of deep green bushes.",
+   "speaker": "narrator",
+   "line": "Chota chuha khushi se bhag kar wahan se nikal gaya.",
+   "fx": "none",
+   "sub": "The tiny mouse happily ran away from there.",
+   "say": "छोटा चूहा खुशी से भाग कर वहां से निकल गया।"
+  },
+  {
+   "image": "Wide shot of the jungle at dusk, shadows growing long and dark under the trees.",
+   "speaker": "narrator",
+   "line": "Kuch din baad jungle mein ek bada khatra aaya.",
+   "fx": "none",
+   "sub": "A few days later, a big danger came to the jungle.",
+   "say": "कुछ दिन बाद जंगल में एक बड़ा खतरा आया।"
+  },
+  {
+   "image": "Medium shot of thick ropes spread tightly across the forest path by hidden hunters.",
+   "speaker": "narrator",
+   "line": "Shikariyon ne jungle mein mazboot jaal bichha diya tha.",
+   "fx": "none",
+   "sub": "Hunters had spread a strong net in the jungle.",
+   "say": "शिकारियों ने जंगल में मजबूत जाल बिछा दिया था।"
+  },
+  {
+   "image": "Wide shot of the majestic lion walking through the dark bushes, stepping right into the trap.",
+   "speaker": "narrator",
+   "line": "Woh hi sher anjane mein us jaal mein phans gaya.",
+   "fx": "none",
+   "sub": "That same lion unknowingly got trapped in the net.",
+   "say": "वही शेर अनजाने में उस जाल में फंस गया।"
+  },
+  {
+   "image": "Medium shot of the lion thrashing angrily on the ground, wrapped tightly in heavy ropes.",
+   "speaker": "narrator",
+   "line": "Sher ne khud ko chhudane ki bohot koshish ki.",
+   "fx": "none",
+   "sub": "The lion tried very hard to free himself.",
+   "say": "शेर ने खुद को छुड़ाने की बहुत कोशिश की।"
+  },
+  {
+   "image": "Close-up of the lion roaring in pain and despair, head thrown back against the rough earth.",
+   "speaker": "narrator",
+   "line": "Uska gussa aur zor beasar saabit hua.",
+   "fx": "none",
+   "sub": "His anger and strength proved useless.",
+   "say": "उसका गुस्सा और जोर बेअसर साबित हुआ।"
+  },
+  {
+   "image": "Medium shot of the tiny mouse peeking from behind a tree, recognizing the trapped lion.",
+   "speaker": "narrator",
+   "line": "Tabhi wahan wahi chhota chuha daud kar aaya.",
+   "fx": "none",
+   "sub": "Just then, that same tiny mouse came running there.",
+   "say": "तभी वहां वही छोटा चूहा दौड़ कर आया।"
+  },
+  {
+   "image": "Close-up of the mouse rapidly chewing through the thick, coarse ropes with sharp teeth.",
+   "speaker": "narrator",
+   "line": "Usne apne tez daanto se jaal ko kaatna shuru kiya.",
+   "fx": "none",
+   "sub": "It started cutting the net with its sharp teeth.",
+   "say": "उसने अपने तेज दांतों से जाल को काटना शुरू किया।"
+  },
+  {
+   "image": "Medium shot of the heavy ropes snapping apart one by one under the mouse's fast work.",
+   "speaker": "narrator",
+   "line": "Thodi hi der mein moti rassi tut gayi.",
+   "fx": "none",
+   "sub": "In a little while, the thick rope broke.",
+   "say": "थोड़ी ही देर में मोटी रस्सी टूट गई।"
+  },
+  {
+   "image": "Wide shot of the freed lion standing tall and proud, looking down gratefully at the tiny mouse.",
+   "speaker": "narrator",
+   "line": "Chhote chuhe ne aaj bade sher ki jaan bacha li.",
+   "fx": "none",
+   "sub": "Today the tiny mouse saved the big lion's life.",
+   "say": "छोटे चूहे ने आज बड़े शेर की जान बचा ली।"
+  }
+ ],
+ "caption": "Mighty Lion Was Trapped... Then The Tiny Mouse Did This 🦁",
+ "slug": "2026-12-09_part1",
+ "story_no": 113,
+ "yt_title": "Mighty Lion Was Trapped... Then The Tiny Mouse Did This 🦁",
+ "description": "A fierce jungle lion spared a tiny, frightened mouse instead of eating it. Years later, a deadly trap caught the lion. See how the smallest creature became the ultimate savior.",
+ "comment_question": "Chhote ki madad bada ehsaan hoti hai? Haan ya Na?",
+ "hashtags": [
+  "#moralstory",
+  "#animalstory",
+  "#pyaarkikahani",
+  "#aesopfables",
+  "#story",
+  "#emotionalstory",
+  "#storytime",
+  "#lion",
+  "#mouse",
+  "#sachhidosti",
+  "#नैतिककहानी",
+  "#hindikahani",
+  "#hindistory",
+  "#kahani",
+  "#reelsindia"
+ ]
+}
