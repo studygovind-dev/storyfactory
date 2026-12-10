@@ -1,0 +1,188 @@
+{
+ "series": "Sherni Ka Ehsaan",
+ "episode": 1,
+ "title": "Sherni Ka Ehsaan",
+ "style": "cinematic film still, shot on ARRI Alexa with a 40mm anamorphic lens, dramatic motivated lighting with a soft rim light, rich warm-and-teal colour grade, fine film grain, shallow depth of field, moody atmosphere, beautiful young Indian people with clear natural light wheatish skin, expressive emotional faces and sharp detailed eyes, vertical 9:16",
+ "characters": {
+  "narrator": {
+   "look": "A gentle Indian woman in her late 20s, fair wheatish skin, soft wavy dark-brown hair, wearing a simple blue cotton kurta.",
+   "voice": "hindi_narrator_female"
+  },
+  "tigress": {
+   "look": "A massive, majestic Bengal tigress with striking orange and black stripes, soulful amber eyes, and a powerful, scarred frame.",
+   "voice": "hindi_cartoon_female"
+  }
+ },
+ "short": true,
+ "mood": "animal",
+ "hook_text": "TIGER BROUGHT HER INJURED BABY TO ME!",
+ "scenes": [
+  {
+   "image": "Close up of [[narrator]] gasping in pure shock as a massive [[tigress]] steps out of the dark jungle mist right outside her open wooden village door.",
+   "speaker": "narrator",
+   "line": "Sherni apna andha bacha mere ghar chhod gayi.",
+   "fx": "dust",
+   "sub": "The tigress left her blind cub at my house.",
+   "say": "शेरनी अपना अंधा बच्चा मेरे घर छोड़ गयी।"
+  },
+  {
+   "image": "[[narrator]], heavily pregnant, sitting on a cot inside her mud house, looking with tender pity at a tiny, trembling tiger cub lying on a clean cloth.",
+   "speaker": "narrator",
+   "line": "Main khud maa banne wali thi, isliye dil pighal gaya.",
+   "fx": "none",
+   "sub": "I was about to become a mother myself, so my heart melted.",
+   "say": "मैं खुद माँ बनने वाली थी, इसलिए दिल पिघल गया।"
+  },
+  {
+   "image": "[[narrator]] gently holding a small bottle of herbal medicine, carefully putting drops into the tiny, closed eyes of the baby tiger cub.",
+   "speaker": "narrator",
+   "line": "Maine roz subah iski aankhon mein dawai daali.",
+   "fx": "none",
+   "sub": "Every single morning, I put medicine in its eyes.",
+   "say": "मैंने रोज़ सुबह इसकी आँखों में दवाई डाली।"
+  },
+  {
+   "image": "The baby tiger cub opening its bright, clear amber eyes for the first time, looking up at [[narrator]] with absolute trust and affection.",
+   "speaker": "narrator",
+   "line": "Ek din uski andhi aankhon mein roshni aa gayi.",
+   "fx": "none",
+   "sub": "One day, light finally came into its blind eyes.",
+   "say": "एक दिन उसकी अंधी आँखों में रोशनी आ गई।"
+  },
+  {
+   "image": "A toddler Indian boy and the young tiger cub playfully rolling together in the sunny village courtyard while [[narrator]] watches with a warm smile.",
+   "speaker": "narrator",
+   "line": "Mera beta aur yeh bachha saath bade hue.",
+   "fx": "none",
+   "sub": "My son and this cub grew up together.",
+   "say": "मेरा बेटा और यह बच्चा साथ बड़े हुए।"
+  },
+  {
+   "image": "[[narrator]] gently pushing the now half-grown tiger towards the deep jungle edge, tears in her eyes as she says goodbye.",
+   "speaker": "narrator",
+   "line": "Bada hone par mujhe ise wapas jungle chhodna pada.",
+   "fx": "none",
+   "sub": "When it grew up, I had to release it back into the jungle.",
+   "say": "बड़ा होने पर मुझे इसे वापस जंगल छोड़ना पड़ा।"
+  },
+  {
+   "image": "[[narrator]] standing in her kitchen years later, freezing in fear as she hears a heavy, familiar low growl outside her window.",
+   "speaker": "narrator",
+   "line": "Saal beet gaye, aur achanak raat ko ek dahad sunai di.",
+   "fx": "none",
+   "sub": "Years passed, and suddenly a roar was heard at night.",
+   "say": "साल बीत गए, और अचानक रात को एक दहाड़ सुनाई दी।"
+  },
+  {
+   "image": "[[narrator]] slowly opening her heavy wooden door to find the massive [[tigress]] standing under the moonlight, looking straight into her eyes.",
+   "speaker": "narrator",
+   "line": "Maine darwaza khola toh wahi purani sherni khadi thi.",
+   "fx": "dust",
+   "sub": "When I opened the door, the same old tigress was standing there.",
+   "say": "मैंने दरवाजा खोला तो वही पुरानी शेरनी खड़ी थी।"
+  },
+  {
+   "image": "[[narrator]] gasping and dropping a bowl as she steps closer and sees a wounded young tiger lying bleeding beside the mother tigress.",
+   "speaker": "narrator",
+   "line": "Uske sath uska ek aur zakhmi bacha bhi tha.",
+   "fx": "none",
+   "sub": "With her was another injured cub of hers.",
+   "say": "उसके साथ उसका एक और زخमी बच्चा भी था।"
+  },
+  {
+   "image": "The majestic [[tigress]] gently pushing her wounded cub closer to [[narrator]]'s feet, making a soft pleading sound instead of an angry roar.",
+   "speaker": "narrator",
+   "line": "Sherni ne gussa nahi kiya, bas gidgida kar dekha.",
+   "fx": "none",
+   "sub": "The tigress did not get angry, she just looked pleadingly.",
+   "say": "शेरनी ने गुस्सा नहीं किया, बस गिड़गिड़ा कर देखा।"
+  },
+  {
+   "image": "[[narrator]] kneeling down bravely on the mud floor, gently touching the bleeding paw of the young tiger while the mother watches patiently.",
+   "speaker": "narrator",
+   "line": "Mera dil bhar aaya, yeh ussi purani dosti ki bheek thi.",
+   "fx": "none",
+   "sub": "My heart filled up, this was a plea of that old friendship.",
+   "say": "मेरा दिल भर आया, यह उसी पुरानी दोस्ती की भीख थी।"
+  },
+  {
+   "image": "[[narrator]] quickly using her village phone, calling the local animal doctor while keeping her eyes fixed on the giant wild cats.",
+   "speaker": "narrator",
+   "line": "Maine turant gaon ke doctor ko phone lagaya.",
+   "fx": "none",
+   "sub": "I immediately called the village doctor on the phone.",
+   "say": "मैंने तुरंत गाँव के डॉक्टर को फ़ोन लगाया।"
+  },
+  {
+   "image": "The village doctor shining a flashlight and wrapping clean white bandages around the wounded tiger's leg right in the courtyard.",
+   "speaker": "narrator",
+   "line": "Doctor ne himmat karke zakhmi bache ki maram-patti ki.",
+   "fx": "none",
+   "sub": "Gathering courage, the doctor bandaged the injured cub.",
+   "say": "डॉक्टर ने हिम्मत करके زخमी बच्चे की मरहम-पत्ती की।"
+  },
+  {
+   "image": "[[narrator]] placing a large bowl of fresh water in front of the exhausted mother tigress, who drinks quietly without any aggression.",
+   "speaker": "narrator",
+   "line": "Maine sherni ke aage paani aur khana rakha.",
+   "fx": "none",
+   "sub": "I placed water and food in front of the tigress.",
+   "say": "मैंने शेरनी के आगे पानी और खाना रखा।"
+  },
+  {
+   "image": "The wounded tiger cub standing up steadily on its healed leg, wagging its tail slightly beside its relieved mother.",
+   "speaker": "narrator",
+   "line": "Subah hote hi zakhmi bache ki taakat laut aayi.",
+   "fx": "none",
+   "sub": "By morning, the injured cub regained its strength.",
+   "say": "सुबह होते ही زخमी बच्चे की ताकत लौट आई।"
+  },
+  {
+   "image": "The massive [[tigress]] turning around, giving [[narrator]] one long, deeply grateful look with her amber eyes before heading towards the forest.",
+   "speaker": "narrator",
+   "line": "Jane se pehle sherni ne mujhe aakhri baar dekha.",
+   "fx": "dust",
+   "sub": "Before leaving, the tigress looked at me one last time.",
+   "say": "जाने से पहले शेरनी ने मुझे आखिरी बार देखा।"
+  },
+  {
+   "image": "[[narrator]] smiling warmly with tears rolling down her cheeks as the two tigers disappear safely into the thick green jungle trees.",
+   "speaker": "narrator",
+   "line": "Ek jaanwar ne insaan se zyada wafaadi nibhayi.",
+   "fx": "none",
+   "sub": "An animal showed more loyalty than a human.",
+   "say": "एक जानवर ने इंसान से ज्यादा वफादारी निभाई।"
+  },
+  {
+   "image": "Close up of [[narrator]] looking directly into the camera with a gentle, questioning smile in the quiet village courtyard.",
+   "speaker": "narrator",
+   "line": "Aapki jagah hoti toh dar ke bhaagti ya madad karti?",
+   "fx": "none",
+   "sub": "If you were in my place, would you run in fear or help?",
+   "say": "आपकी जगह होती तो दर के भागती या मदद करती?"
+  }
+ ],
+ "caption": "Wild Tigress Left Her Blind Cub With Me... Years Later She Returned With This 🐅",
+ "slug": "2026-12-10_part1",
+ "story_no": 114,
+ "yt_title": "Wild Tigress Left Her Blind Cub With Me... Years Later She Returned With This 🐅",
+ "description": "A pregnant village woman took in a blind tiger cub left behind by a wild tigress. Years later, the massive mother returned to her doorstep with a terrifying request.\nWatch how love and trust crossed the line between humans and wild beasts.\nWould you open your door for a wild tiger? Let us know below.",
+ "comment_question": "Aapki jagah hoti toh dar ke bhaagti ya madad karti?",
+ "hashtags": [
+  "#moralstory",
+  "#animalstory",
+  "#pyaarkikahani",
+  "#story",
+  "#emotionalstory",
+  "#storytime",
+  "#tiger",
+  "#animalrescue",
+  "#sachhidosti",
+  "#नैतिककहानी",
+  "#hindikahani",
+  "#hindistory",
+  "#kahani",
+  "#reelsindia",
+  "#viralreels"
+ ]
+}
