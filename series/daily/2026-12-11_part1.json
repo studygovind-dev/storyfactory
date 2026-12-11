@@ -1,0 +1,188 @@
+{
+ "series": "Sher Ka Pyar",
+ "episode": 1,
+ "title": "Sher Ka Pyar",
+ "style": "cinematic film still, shot on ARRI Alexa with a 40mm anamorphic lens, dramatic motivated lighting with a soft rim light, rich warm-and-teal colour grade, fine film grain, shallow depth of field, moody atmosphere, beautiful young Indian people with clear natural light wheatish skin, expressive emotional faces and sharp detailed eyes, vertical 9:16",
+ "characters": {
+  "narrator": {
+   "look": "A thirty-year-old Indian man with a kind face, short black hair, wearing a simple cotton shirt.",
+   "voice": "hindi_narrator_male"
+  },
+  "kisan": {
+   "look": "An elderly Indian farmer with deep wrinkles, grey hair, white beard, wearing a traditional white kurta and cotton dhoti.",
+   "voice": "hindi_narrator_male"
+  }
+ },
+ "short": true,
+ "mood": "animal",
+ "hook_text": "Sher ne kisan par kyo hamla kiya?",
+ "scenes": [
+  {
+   "image": "Close up shot of [[kisan]], an elderly Indian farmer with deep wrinkles and grey beard, staring in shock as a massive male lion steps out of the dark jungle into his village yard, warm morning light, cinematic.",
+   "speaker": "narrator",
+   "line": "Bada sher achanak gaon mein aa gaya.",
+   "fx": "dust",
+   "sub": "A big lion suddenly came into the village.",
+   "say": "बड़ा शेर अचानक गांव में आ गया।"
+  },
+  {
+   "image": "[[kisan]] standing alone on a dusty mud path near his small brick house, holding an empty wooden milk bowl, worried expression, warm afternoon sunbeams.",
+   "speaker": "narrator",
+   "line": "Sabhi gaonwale dar ke maare chup gaye.",
+   "fx": "none",
+   "sub": "All the villagers hid out of fear.",
+   "say": "सभी गांववाले डर के मारे छुप गए।"
+  },
+  {
+   "image": "Flashback: A young [[kisan]] smiling softly inside a mud hut, feeding a tiny, weak newborn lion cub warm milk from a small clay bowl.",
+   "speaker": "narrator",
+   "line": "Maine ise bachpan mein doodh pila kar pala tha.",
+   "fx": "dust",
+   "sub": "I raised it in childhood by feeding it milk.",
+   "say": "मैंने इसे बचपन में दूध पिला कर पाला था।"
+  },
+  {
+   "image": "Flashback: The lion cub playing playfully with [[kisan]] in the green fields, both laughing and running in soft golden hour light.",
+   "speaker": "narrator",
+   "line": "Yeh mera bachha hi toh tha.",
+   "fx": "none",
+   "sub": "This was just my child.",
+   "say": "यह मेरा बच्चा ही तो था।"
+  },
+  {
+   "image": "Flashback: Forest officers standing outside [[kisan]]'s hut, pointing sternly, taking the grown young lion away into a cage while [[kisan]] wipes a tear.",
+   "speaker": "narrator",
+   "line": "Lekin sarkari kanoon ne ise jungle bhej diya.",
+   "fx": "none",
+   "sub": "But government law sent it to the jungle.",
+   "say": "लेकिन सरकारी कानून ने इसे जंगल भेज दिया।"
+  },
+  {
+   "image": "Back to present: The massive adult lion with thick mane growls loudly, showing sharp teeth, standing aggressively just a few feet away from [[kisan]].",
+   "speaker": "narrator",
+   "line": "Aaj saalon baad yeh wapas aa gaya.",
+   "fx": "dust",
+   "sub": "Today after years it has returned.",
+   "say": "आज सालों बाद यह वापस आ गया।"
+  },
+  {
+   "image": "Close up of [[kisan]] stepping forward slowly, trembling slightly, extending his bare hands toward the massive lion without any weapons.",
+   "speaker": "kisan",
+   "line": "Kya tum mujhe bhool gaye mere raja?",
+   "fx": "none",
+   "sub": "Did you forget me my king?",
+   "say": "क्या तुम मुझे भूल गए मेरे राजा?"
+  },
+  {
+   "image": "The giant lion stops roaring, its large golden eyes widening, staring intently at [[kisan]]'s face in the bright daylight.",
+   "speaker": "narrator",
+   "line": "Sher ne achanak gussa rok liya.",
+   "fx": "none",
+   "sub": "The lion suddenly stopped its anger.",
+   "say": "शेर ने अचानक गुस्सा रोक लिया।"
+  },
+  {
+   "image": "Close up of the lion sniffing the air deeply near [[kisan]]'s hands, recognizing the familiar scent after many years.",
+   "speaker": "narrator",
+   "line": "Usne meri khushboo ko pehchan liya.",
+   "fx": "none",
+   "sub": "It recognized my scent.",
+   "say": "उसने मेरी खुशबू को पहचान लिया।"
+  },
+  {
+   "image": "The huge lion gently lowers its massive head, pressing its soft nose softly against [[kisan]]'s shoulder in deep affection.",
+   "speaker": "narrator",
+   "line": "Aur phir wo mere gale lag gaya.",
+   "fx": "none",
+   "sub": "And then it hugged me.",
+   "say": "और फिर वो मेरे गले लग गया।"
+  },
+  {
+   "image": "[[kisan]] closing his eyes with tears rolling down his cheeks, wrapping his arms around the lion's thick furry neck, emotional moment.",
+   "speaker": "kisan",
+   "line": "Mera beta aaj phir wapas aa gaya.",
+   "fx": "none",
+   "sub": "My son has returned again today.",
+   "say": "मेरा बेटा आज फिर वापस आ गया।"
+  },
+  {
+   "image": "Village people watching in absolute shock from their windows and doors, eyes wide open in disbelief at the peaceful scene.",
+   "speaker": "narrator",
+   "line": "Sabhi log ye sab dekh kar dang reh gaye.",
+   "fx": "none",
+   "sub": "All people were stunned seeing all this.",
+   "say": "सभी लोग ये सब देख कर दंग रह गए।"
+  },
+  {
+   "image": "The lion sitting protectively right outside [[kisan]]'s front door like a loyal guard dog, watching the village path.",
+   "speaker": "narrator",
+   "line": "Tab se wo gaon ka rakshak ban gaya.",
+   "fx": "none",
+   "sub": "Since then it became the village protector.",
+   "say": "तब से वो गांव का रक्षक बन गया।"
+  },
+  {
+   "image": "[[kisan]] feeding a piece of fresh meat to the lion from his hands, both sharing a peaceful bond in the courtyard.",
+   "speaker": "narrator",
+   "line": "Janwar pyaar ki bhasha sabse achhi samajhte hain.",
+   "fx": "none",
+   "sub": "Animals understand the language of love best.",
+   "say": "जानवर प्यार की भाषा सबसे अच्छी समझते हैं।"
+  },
+  {
+   "image": "Close up of [[kisan]] smiling warmly while gently stroking the lion's powerful head under the evening sunset glow.",
+   "speaker": "narrator",
+   "line": "Pyaar mein bahut badi taqat hoti hai.",
+   "fx": "none",
+   "sub": "There is great power in love.",
+   "say": "प्यार में बहुत बड़ी ताकत होती है।"
+  },
+  {
+   "image": "Wide shot of the village fields with [[kisan]] walking peacefully alongside the majestic lion under a bright golden sky.",
+   "speaker": "narrator",
+   "line": "Yeh sachhi dosti ki ek misaal hai.",
+   "fx": "none",
+   "sub": "This is an example of true friendship.",
+   "say": "यह सच्ची दोस्ती की एक मिसाल है।"
+  },
+  {
+   "image": "Close up of [[kisan]] looking directly into the camera with a gentle, emotional smile, sunset lighting his face.",
+   "speaker": "narrator",
+   "line": "Sacha pyaar kabhi door nahi hota.",
+   "fx": "none",
+   "sub": "True love never goes far away.",
+   "say": "सच्चा प्यार कभी दूर नहीं होता।"
+  },
+  {
+   "image": "Final cinematic shot of the lion sitting proudly beside [[kisan]] in front of the mud house, looking toward the horizon.",
+   "speaker": "kisan",
+   "line": "Aapki jagah hoti toh aap sher ko dekh kar kya karte?",
+   "fx": "none",
+   "sub": "If you were in my place, what would you do seeing the lion?",
+   "say": "आपकी जगह होती तो आप शेर को देख कर क्या करते?"
+  }
+ ],
+ "caption": "Farmer Raised a Lion Cub... Years Later It Came Back For Him 🦁",
+ "slug": "2026-12-11_part1",
+ "story_no": 115,
+ "yt_title": "Farmer Raised a Lion Cub... Years Later It Came Back For Him 🦁",
+ "description": "Ek kisan ne jungle mein ek chote sherdil bachhe ko apnaya aur apno ki tarah pala.\nJab wo bada sher bankar wapas aaya, sabhi gaonwale dar gaye.\nAapki jagah hoti toh aap sher ko dekh kar kya karte?",
+ "comment_question": "Aapki jagah hoti toh aap sher ko dekh kar kya karte? Bhage ya rukte?",
+ "hashtags": [
+  "#moralstory",
+  "#animalstory",
+  "#pyaarkikahani",
+  "#story",
+  "#emotionalstory",
+  "#storytime",
+  "#lionrescue",
+  "#wildlife",
+  "#sachhidosti",
+  "#नैतिककहानी",
+  "#hindikahani",
+  "#hindistory",
+  "#kahani",
+  "#reelsindia",
+  "#viralreels"
+ ]
+}
