@@ -1,0 +1,192 @@
+{
+ "series": "The Snow Wolf's Debt",
+ "episode": 1,
+ "title": "The Snow Wolf's Debt",
+ "style": "cinematic film still, shot on ARRI Alexa with a 40mm anamorphic lens, dramatic motivated lighting with a soft rim light, rich warm-and-teal colour grade, fine film grain, shallow depth of field, moody atmosphere, beautiful young Indian people with clear natural light wheatish skin, expressive emotional faces and sharp detailed eyes, vertical 9:16",
+ "characters": {
+  "narrator": {
+   "look": "A young woman in her late twenties with long dark wavy hair, wearing a warm knitted winter coat and scarf, standing in a snowy village.",
+   "voice": "hindi_narrator_female"
+  },
+  "tara": {
+   "look": "A sweet five-year-old Indian girl with big expressive dark eyes, rosy cheeks from the cold, wearing a bright red winter jacket and a wool cap.",
+   "voice": "hindi_cartoon_female"
+  },
+  "wolf": {
+   "look": "A massive, majestic grey wolf with thick silver fur, bright golden eyes, and a powerful, gentle stance.",
+   "voice": "hindi_cartoon_female"
+  }
+ },
+ "short": true,
+ "mood": "animal",
+ "hook_text": "THE WOLF SAVED HER!",
+ "scenes": [
+  {
+   "image": "[[tara]] crying alone in the middle of a dense, dark snowy forest during a heavy blizzard, holding her small red jacket tightly.",
+   "speaker": "narrator",
+   "line": "Baraf ke toofan mein choti bacha kho gayi.",
+   "fx": "snow",
+   "sub": "The little child got lost in the snowstorm.",
+   "say": "बर्फ के तूफान में छोटी बच्ची खो गई।"
+  },
+  {
+   "image": "[[narrator]] looking terrified with her hands on her face, standing outside a wooden house as heavy snow falls around her.",
+   "speaker": "narrator",
+   "line": "Andhera ho chuka tha aur sabki jaan halaq mein thi.",
+   "fx": "snow",
+   "sub": "It was already dark and everyone was terrified.",
+   "say": "अंधेरा हो चुका था और सबकी जान हलक में थी।"
+  },
+  {
+   "image": "[[tara]] shivering violently, sitting under a large pine tree covered in thick snow, closing her tired eyes.",
+   "speaker": "narrator",
+   "line": "Thand ki wajah se Tara ki saans rukne lagi thi.",
+   "fx": "snow",
+   "sub": "Because of the cold, Tara's breathing was stopping.",
+   "say": "ठंड की वजह से तारा की सांस रुकने लगी थी।"
+  },
+  {
+   "image": "A massive shadow of [[wolf]] appearing through the heavy falling snow right in front of the shivering child.",
+   "speaker": "narrator",
+   "line": "Tabhi wahan ek bada bhediya aaya.",
+   "fx": "snow",
+   "sub": "Just then a large wolf arrived there.",
+   "say": "तभी वहां एक बड़ा भेड़िया आया।"
+  },
+  {
+   "image": "[[tara]] opening her eyes weakly, looking up in fear as [[wolf]] steps closer to her in the snow.",
+   "speaker": "tara",
+   "line": "Maa, mujhe bahut darr lag raha hai.",
+   "fx": "snow",
+   "sub": "Mother, I am very scared.",
+   "say": "मां, मुझे बहुत डर लग रहा है।"
+  },
+  {
+   "image": "[[wolf]] gently lowering its massive head and sniffing [[tara]] instead of showing any aggression.",
+   "speaker": "narrator",
+   "line": "Sabhi ko laga ki ab bachhi nahi bachegi.",
+   "fx": "snow",
+   "sub": "Everyone thought the child would not survive now.",
+   "say": "सभी को लगा कि अब बच्ची नहीं बचेगी।"
+  },
+  {
+   "image": "Close up of [[wolf]] wrapping its thick, warm furry body around [[tara]] to block the freezing wind.",
+   "speaker": "narrator",
+   "line": "Par bhediye ne use mara nahi, apni garmahat di.",
+   "fx": "snow",
+   "sub": "But the wolf did not kill her, it gave her its warmth.",
+   "say": "पर भेड़िए ने उसे मारा नहीं, अपनी गरमाहट दी।"
+  },
+  {
+   "image": "Flashback memory: [[tara]] smiling brightly a year ago while feeding a small injured wolf pup a piece of bread near the edge of the forest.",
+   "speaker": "narrator",
+   "line": "Ek saal pehle Tara ne iske zakhmi bachhe ko bachaya tha.",
+   "fx": "none",
+   "sub": "A year ago, Tara had saved its injured pup.",
+   "say": "एक साल पहले तारा ने इसके जख्मी बच्चे को बचाया था।"
+  },
+  {
+   "image": "[[wolf]] gently nudging [[tara]] with its nose, urging the sleeping girl to wake up as morning approaches.",
+   "speaker": "narrator",
+   "line": "Wahi ehsaan aaj yeh bhediya chuka raha tha.",
+   "fx": "snow",
+   "sub": "That same favor this wolf was repaying today.",
+   "say": "वही एहसान आज यह भेड़िया चुका रहा था।"
+  },
+  {
+   "image": "[[narrator]] and village men running through the snowy forest with torches and flashlights, looking extremely worried.",
+   "speaker": "narrator",
+   "line": "Gaon ke log jungle mein talash kar rahe the.",
+   "fx": "snow",
+   "sub": "The villagers were searching in the jungle.",
+   "say": "गांव के लोग जंगल में तलाश कर रहे थे।"
+  },
+  {
+   "image": "[[wolf]] standing on a snowy ridge, howling loudly into the winter sky to catch the attention of the search party.",
+   "speaker": "narrator",
+   "line": "Achank bhediye ki lamba aawaz sunai di.",
+   "fx": "snow",
+   "sub": "Suddenly a wolf's long howl was heard.",
+   "say": "अचानक भेड़िए की लंबी आवाज सुनाई दी।"
+  },
+  {
+   "image": "[[narrator]] stopping in her tracks, turning her head toward the sound of the howl with a hopeful expression.",
+   "speaker": "narrator",
+   "line": "Sabhi log us aawaz ki taraf daude.",
+   "fx": "snow",
+   "sub": "All the people ran towards that sound.",
+   "say": "सभी लोग उस आवाज की तरफ दौड़े।"
+  },
+  {
+   "image": "[[wolf]] standing proudly beside [[tara]], who is sleeping peacefully wrapped in the wolf's warm fur.",
+   "speaker": "narrator",
+   "line": "Bhediye ne unhe rasta dikha diya tha.",
+   "fx": "snow",
+   "sub": "The wolf had shown them the way.",
+   "say": "भेड़िए ने उन्हें रास्ता दिखा दिया था।"
+  },
+  {
+   "image": "[[narrator]] dropping to her knees in the snow, crying tears of joy as she reaches out for [[tara]].",
+   "speaker": "narrator",
+   "line": "Meri bachi wapas mil chuki thi, zinda aur salamat.",
+   "fx": "snow",
+   "sub": "My child was back, alive and safe.",
+   "say": "मेरी बच्ची वापस मिल चुकी थी, जिंदा और सलामत।"
+  },
+  {
+   "image": "[[tara]] waking up safely in [[narrator]]'s arms, smiling and pointing towards the edge of the woods.",
+   "speaker": "tara",
+   "line": "Maa, dost ne mujhe thand se bachaya.",
+   "fx": "none",
+   "sub": "Mother, my friend saved me from the cold.",
+   "say": "मां, दोस्त ने मुझे ठंड से बचाया।"
+  },
+  {
+   "image": "[[wolf]] looking back one last time from behind the snow-covered pine trees before disappearing into the deep forest.",
+   "speaker": "narrator",
+   "line": "Bhediya chupchap andhere jungle mein gayab ho gaya.",
+   "fx": "snow",
+   "sub": "The wolf quietly disappeared into the dark forest.",
+   "say": "भेड़िया चुपचाप अंधेरे जंगल में गायब हो गया।"
+  },
+  {
+   "image": "[[narrator]] holding [[tara]] tightly, looking deeply grateful towards the empty snowy woods.",
+   "speaker": "narrator",
+   "line": "Pyaar insaan ho ya janwar, kabhi dhoka nahi deta.",
+   "fx": "none",
+   "sub": "Love, whether human or animal, never betrays.",
+   "say": "प्यार इंसान हो या जानवर, कभी धोखा नहीं देता।"
+  },
+  {
+   "image": "Close up of [[narrator]] looking directly at the camera with tearful eyes, asking the final question.",
+   "speaker": "narrator",
+   "line": "Aapki jagah hoti toh aap wolf par bharosa karti? Haan ya Na?",
+   "fx": "none",
+   "sub": "If you were in my place, would you trust the wolf? Yes or No?",
+   "say": "आपकी जगह होती तो आप वोल्फ पर भरोसा करती? हां या ना?"
+  }
+ ],
+ "caption": "Wild Wolf Found Lost Child in Snowstorm... What It Did Next Will Make You Cry 🐺❄️",
+ "slug": "2026-12-12_part1",
+ "story_no": 116,
+ "yt_title": "Wild Wolf Found Lost Child in Snowstorm... What It Did Next Will Make You Cry 🐺❄️",
+ "description": "A little girl gets lost in a freezing snowstorm and faces certain death in the dark forest.\nOut of nowhere, a massive grey wolf appears, but instead of attacking her, it does the unthinkable.\nWould you trust a wild wolf to save your child in the snow?",
+ "comment_question": "Aapki jagah hoti toh aap wolf par bharosa karti? Haan ya Na?",
+ "hashtags": [
+  "#moralstory",
+  "#animalstory",
+  "#pyaarkikahani",
+  "#story",
+  "#emotionalstory",
+  "#storytime",
+  "#wolfrescue",
+  "#snowstorm",
+  "#sachhidosti",
+  "#नैतिककहानी",
+  "#hindikahani",
+  "#hindistory",
+  "#kahani",
+  "#reelsindia",
+  "#viralreels"
+ ]
+}
