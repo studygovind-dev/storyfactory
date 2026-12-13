@@ -1,0 +1,192 @@
+{
+ "series": "The Elephant's Gratitude",
+ "episode": 1,
+ "title": "The Elephant's Gratitude",
+ "style": "cinematic film still, shot on ARRI Alexa with a 40mm anamorphic lens, dramatic motivated lighting with a soft rim light, rich warm-and-teal colour grade, fine film grain, shallow depth of field, moody atmosphere, beautiful young Indian people with clear natural light wheatish skin, expressive emotional faces and sharp detailed eyes, vertical 9:16",
+ "characters": {
+  "narrator": {
+   "look": "A warm, expressive Indian man in his early 30s with short black hair and a kind face.",
+   "voice": "hindi_narrator_male"
+  },
+  "karan": {
+   "look": "A kind-looking Indian villager, 35 years old, with sun-kissed skin, a gentle beard, wearing a simple white cotton kurta.",
+   "voice": "hindi_male_young"
+  },
+  "elephant": {
+   "look": "A massive, powerful wild Asian elephant with intelligent eyes and scarred front legs from an old trap.",
+   "voice": "hindi_cartoon_male"
+  }
+ },
+ "short": true,
+ "mood": "animal",
+ "hook_text": "HE FREED THE GIANT. YEARS LATER, IT RETURNED.",
+ "scenes": [
+  {
+   "image": "Close up of [[karan]] standing terrified as armed bandits enter a quiet Indian village at night, holding torches and wooden sticks, warm fire glow on his face.",
+   "speaker": "narrator",
+   "line": "Gaaon par khatra mandra raha tha.",
+   "fx": "dust",
+   "sub": "Danger was looming over the village.",
+   "say": "गाँव पर खतरा मंडरा रहा था।"
+  },
+  {
+   "image": "Medium shot of [[karan]] hiding behind a mud wall, clutching a wooden stick, sweat on his forehead, looking panicked.",
+   "speaker": "karan",
+   "line": "Hum sab ki jaan khatre mein thi.",
+   "fx": "none",
+   "sub": "All our lives were in danger.",
+   "say": "हम सब की जान खतरे में थी।"
+  },
+  {
+   "image": "Wide shot of aggressive bandits shouting and breaking wooden doors in the dark village street, fear in the air.",
+   "speaker": "narrator",
+   "line": "Lutere sab kuch tabah karne aaye the.",
+   "fx": "dust",
+   "sub": "Bandits had come to destroy everything.",
+   "say": "लुटेरे सब कुछ तबाही करने आए थे।"
+  },
+  {
+   "image": "Close up of [[karan]] closing his eyes in prayer, holding his hands together, tears welling up.",
+   "speaker": "karan",
+   "line": "Bhagwan, aaj humari raksha karna.",
+   "fx": "none",
+   "sub": "God, please protect us today.",
+   "say": "भगवान, आज हमारी रक्षा करना।"
+  },
+  {
+   "image": "Wide shot of the village entrance shaking violently as massive footprints appear on the dusty ground under moonlight.",
+   "speaker": "narrator",
+   "line": "Tabhi zameen zor se hilne lagi.",
+   "fx": "dust",
+   "sub": "Suddenly the ground began to shake violently.",
+   "say": "तभी ज़मीन जोर से हिलने लगी।"
+  },
+  {
+   "image": "Close up of a bandit dropping his torch in absolute shock, eyes wide, staring into the dark forest.",
+   "speaker": "narrator",
+   "line": "Sabhi dar kar peeche hat gaye.",
+   "fx": "none",
+   "sub": "Everyone stepped back in sheer terror.",
+   "say": "सभी डर कर पीछे हट गए।"
+  },
+  {
+   "image": "Wide shot of a massive wild [[elephant]] stepping out of the dark trees, raising its trunk and letting out a loud, powerful trumpet.",
+   "speaker": "narrator",
+   "line": "Wahan ek vishal haathi aa gaya.",
+   "fx": "dust",
+   "sub": "A massive elephant arrived there.",
+   "say": "वहाँ एक विशाल हाथी आ गया।"
+  },
+  {
+   "image": "Close up of [[karan]] looking closely at the massive elephant's scarred front legs under the moonlight with wide eyes.",
+   "speaker": "narrator",
+   "line": "Karan ne uske pairon ke nishaan dekhe.",
+   "fx": "none",
+   "sub": "Karan looked at the marks on its legs.",
+   "say": "करण ने उसके पैरों के निशान देखे।"
+  },
+  {
+   "image": "Flashback style shot: [[karan]] cutting thick iron chains off [[elephant]]'s wounded leg in a dense jungle years ago, bleeding and sweating.",
+   "speaker": "narrator",
+   "line": "Ye wahi haathi tha jise saalon pehle bachaya tha.",
+   "fx": "none",
+   "sub": "This was the same elephant he saved years ago.",
+   "say": "यह वही हाथी था जिसे सालों पहले बचाया था।"
+  },
+  {
+   "image": "Close up of [[karan]] smiling with tear-filled eyes, remembering the past bond in the middle of the dark night.",
+   "speaker": "karan",
+   "line": "Mujhe aaj bhi woh din yaad hai.",
+   "fx": "none",
+   "sub": "I still remember that day.",
+   "say": "मुझे आज भी वो दिन याद है।"
+  },
+  {
+   "image": "Wide shot of [[elephant]] charging fiercely straight at the terrified bandits, kicking up a massive cloud of dust.",
+   "speaker": "narrator",
+   "line": "Haathi ne luteron ki taraf daud laga di.",
+   "fx": "dust",
+   "sub": "The elephant charged toward the bandits.",
+   "say": "हाथी ने लुटेरों की तरफ दौड़ लगा दी।"
+  },
+  {
+   "image": "Medium shot of bandits dropping their weapons and running away in absolute panic as the huge elephant stomps the ground.",
+   "speaker": "narrator",
+   "line": "Lutere jaan bachakar jungle ki taraf bhaag gaye.",
+   "fx": "none",
+   "sub": "Bandits fled toward the jungle to save their lives.",
+   "say": "लुटेरे जान बचाकर जंगल की तरफ भाग गए।"
+  },
+  {
+   "image": "Wide shot of the silent village, villagers cheering and hugging each other in relief under the soft moonlight.",
+   "speaker": "narrator",
+   "line": "Pura gaaon ab surakshit tha.",
+   "fx": "none",
+   "sub": "The entire village was safe now.",
+   "say": "पूरा गाँव अब सुरक्षित था।"
+  },
+  {
+   "image": "Medium shot of [[karan]] stepping forward slowly, holding out his open palm toward the giant wild elephant.",
+   "speaker": "karan",
+   "line": "Tumne aaj mera gaaon bacha liya.",
+   "fx": "none",
+   "sub": "You saved my village today.",
+   "say": "तुमने आज मेरा गाँव बचा लिया।"
+  },
+  {
+   "image": "Close up of [[elephant]] gently lowering its massive trunk to touch [[karan]]'s shoulder lovingly, soft warm lighting.",
+   "speaker": "narrator",
+   "line": "Haathi ne pyar se apna sunnd uske kandhe par rakha.",
+   "fx": "none",
+   "sub": "The elephant lovingly placed its trunk on his shoulder.",
+   "say": "हाथी ने प्यार से अपनी सूंड उसके कंधे पर रखी।"
+  },
+  {
+   "image": "Close up of [[karan]] smiling warmly with tears rolling down his cheeks, gently stroking the elephant's trunk.",
+   "speaker": "karan",
+   "line": "Pashu bhi pyaar aur ehsaan kabhi nahi bhulte.",
+   "fx": "none",
+   "sub": "Even animals never forget love and gratitude.",
+   "say": "पशु भी प्यार और अहसान कभी नहीं भूलते।"
+  },
+  {
+   "image": "Wide shot of [[elephant]] turning around and walking slowly back into the misty green jungle as the sun starts to rise.",
+   "speaker": "narrator",
+   "line": "Woh wapas apne ghar jungle laut gaya.",
+   "fx": "none",
+   "sub": "It returned back to its home in the jungle.",
+   "say": "वह वापस अपने घर जंगल लौट गया।"
+  },
+  {
+   "image": "Close up of [[karan]] looking into the camera with emotional, grateful eyes, warm morning glow.",
+   "speaker": "narrator",
+   "line": "Aapki jagah hoti toh aap jaan jokhim mein dalti?",
+   "fx": "none",
+   "sub": "Would you have risked your life in your place?",
+   "say": "आपकी जगह होती तो आप जान जोखिम में डालती?"
+  }
+ ],
+ "caption": "He Freed a Trapped Elephant. Years Later, It Returned to Save His Village.",
+ "slug": "2026-12-13_part1",
+ "story_no": 117,
+ "yt_title": "He Freed a Trapped Elephant. Years Later, It Returned to Save His Village.",
+ "description": "A poor villager once risked his life to save an elephant from a cruel trap.\nYears later, armed bandits attacked his home, and no one could stop them.\nWould you risk everything to help a wild animal like he did?",
+ "comment_question": "Aapki jagah hoti toh aap jaan jokhim mein dalti? Haan ya Na?",
+ "hashtags": [
+  "#moralstory",
+  "#animalstory",
+  "#pyaarkikahani",
+  "#story",
+  "#emotionalstory",
+  "#storytime",
+  "#elephant",
+  "#animalloyalty",
+  "#sachhidosti",
+  "#नैतिककहानी",
+  "#hindikahani",
+  "#hindistory",
+  "#kahani",
+  "#reelsindia",
+  "#viralreels"
+ ]
+}
