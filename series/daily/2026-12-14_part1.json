@@ -1,0 +1,192 @@
+{
+ "series": "The Python's Gift",
+ "episode": 1,
+ "title": "The Python's Gift",
+ "style": "cinematic film still, shot on ARRI Alexa with a 40mm anamorphic lens, dramatic motivated lighting with a soft rim light, rich warm-and-teal colour grade, fine film grain, shallow depth of field, moody atmosphere, beautiful young Indian people with clear natural light wheatish skin, expressive emotional faces and sharp detailed eyes, vertical 9:16",
+ "characters": {
+  "narrator": {
+   "look": "A warm, expressive Indian man in his early 30s with a clean-cut beard and a comforting smile.",
+   "voice": "hindi_narrator_male"
+  },
+  "kabir": {
+   "look": "A 10-year-old Indian boy with bright, expressive eyes, messy dark hair, wearing a simple blue cotton shirt.",
+   "voice": "hindi_cartoon_male"
+  },
+  "python": {
+   "look": "A massive, healthy reticulated python with stunning golden-brown and black geometric patterns, gentle amber eyes.",
+   "voice": "hindi_narrator_male"
+  }
+ },
+ "short": true,
+ "mood": "animal",
+ "hook_text": "EVERYONE FEARED HIS GIANT PET!",
+ "scenes": [
+  {
+   "image": "Close up of 10-year-old [[kabir]] gently stroking the head of a massive [[python]] coiled peacefully on a wooden porch, warm evening sunlight.",
+   "speaker": "narrator",
+   "line": "Saanp se sab darte hain, par yeh alag tha.",
+   "fx": "dust",
+   "sub": "Everyone is afraid of snakes, but this one was different.",
+   "say": "सांप से सब डरते हैं, पर यह अलग था।"
+  },
+  {
+   "image": "Medium shot of [[kabir]] sitting alone on the steps of a rustic wooden house near a dense Indian jungle, looking sad.",
+   "speaker": "narrator",
+   "line": "Chhota [[kabir]] apne ghar ke paas akela rehta tha.",
+   "fx": "none",
+   "sub": "Little Kabir lived all alone near his home.",
+   "say": "छोटा कबीर अपने घर के पास अकेला रहता था।"
+  },
+  {
+   "image": "Close up of [[kabir]] smiling brightly as a large [[python]] slowly slides out from the tall grass, lowering its head to him.",
+   "speaker": "kabir",
+   "line": "Mera dost mujhe akela nahi chhodta.",
+   "fx": "none",
+   "sub": "My friend never leaves me alone.",
+   "say": "मेरा दोस्त मुझे अकेला नहीं छोड़ता।"
+  },
+  {
+   "image": "Wide shot of village elders pointing angrily at [[kabir]] and the massive [[python]] resting near the boundary wall.",
+   "speaker": "narrator",
+   "line": "Gaon ke log dekh kar ghabra gaye the.",
+   "fx": "none",
+   "sub": "The villagers were terrified when they saw it.",
+   "say": "गांव के लोग देख कर घबरा गए थे।"
+  },
+  {
+   "image": "Medium shot of a stern village elder talking to Kabir's worried mother, pointing a warning finger toward the jungle.",
+   "speaker": "narrator",
+   "line": "Sabhi ne bola, ise jald hi bhagana hoga.",
+   "fx": "none",
+   "sub": "Everyone said it must be driven away soon.",
+   "say": "सभी ने बोला, इसे जल्द ही भगाना होगा।"
+  },
+  {
+   "image": "Close up of [[kabir]] holding the [[python]]'s thick body with tearful eyes, whispering softly.",
+   "speaker": "kabir",
+   "line": "Tum kahin mat jao, koi tumhe nahi marega.",
+   "fx": "none",
+   "sub": "Don't go anywhere, no one will hurt you.",
+   "say": "तुम कहीं मत जाओ, कोई तुम्हें नहीं मारेगा।"
+  },
+  {
+   "image": "Wide dark shot of heavy monsoon rain pouring down on the small village house, lightning flashing in the sky.",
+   "speaker": "narrator",
+   "line": "Ek raat achanak tezi se barish shuru hui.",
+   "fx": "rain",
+   "sub": "One night, heavy rain started suddenly.",
+   "say": "एक रात अचानक तेजी से बारिश शुरू हुई।"
+  },
+  {
+   "image": "Medium shot of muddy water rushing rapidly towards the wooden door of Kabir's house, creating panic.",
+   "speaker": "narrator",
+   "line": "Pahadi nala toot gaya aur baadh aa gayi.",
+   "fx": "rain",
+   "sub": "The mountain stream broke and a flood came.",
+   "say": "पहाड़ी नाला टूट गया और बाढ़ आ गई।"
+  },
+  {
+   "image": "Medium shot of Kabir's mother holding him tight inside the flooded room, crying in absolute terror.",
+   "speaker": "narrator",
+   "line": "Paani ghar ke andar tezi se bharne laga.",
+   "fx": "rain",
+   "sub": "Water started filling inside the house rapidly.",
+   "say": "पानी घर के अंदर तेजी से भरने लगा।"
+  },
+  {
+   "image": "Close up of the massive [[python]] lifting its head sharply, sensing the deadly danger outside the door.",
+   "speaker": "narrator",
+   "line": "Tab us bade saanp ne kuch alag kiya.",
+   "fx": "rain",
+   "sub": "Then that large snake did something different.",
+   "say": "तब उस बड़े सांप ने कुछ अलग किया।"
+  },
+  {
+   "image": "Wide shot of the [[python]] crawling swiftly to the main doorway, its massive body uncoiling along the gap.",
+   "speaker": "narrator",
+   "line": "Usne apna bada shareer darwaze par rukh liya.",
+   "fx": "rain",
+   "sub": "It blocked the doorway with its massive body.",
+   "say": "उसने अपना बड़ा शरीर दरवाजे पर रोक लिया।"
+  },
+  {
+   "image": "Close up of roaring muddy water crashing against the thick coils of the [[python]], while it holds firm without moving.",
+   "speaker": "narrator",
+   "line": "Wahi paani ko andar aane se rok raha tha.",
+   "fx": "rain",
+   "sub": "It was stopping the water from coming inside.",
+   "say": "वही पानी को अंदर आने से रोक रहा था।"
+  },
+  {
+   "image": "Medium shot of [[kabir]] watching in awe and gratitude as the snake bravely shields their home.",
+   "speaker": "kabir",
+   "line": "Mera dost hamari jaan bacha raha hai.",
+   "fx": "rain",
+   "sub": "My friend is saving our lives.",
+   "say": "मेरा दोस्त हमारी जान बचा रहा है।"
+  },
+  {
+   "image": "Wide morning shot of the sun rising over the village, showing receding floodwaters and undamaged houses.",
+   "speaker": "narrator",
+   "line": "Subah hui toh poora parivar surakshit mila.",
+   "fx": "none",
+   "sub": "When morning came, the entire family was safe.",
+   "say": "सुबह हुई तो पूरा परिवार सुरक्षित मिला।"
+  },
+  {
+   "image": "Medium shot of astonished villagers standing outside Kabir's house, looking at the sleeping python with respect.",
+   "speaker": "narrator",
+   "line": "Gaon ke logon ki aankh khul chuki thi.",
+   "fx": "none",
+   "sub": "The villagers' eyes were finally open.",
+   "say": "गांव के लोगों की आंख खुल चुकी थी।"
+  },
+  {
+   "image": "Close up of the elderly villager bowing slightly in front of the [[python]], showing deep gratitude.",
+   "speaker": "narrator",
+   "line": "Jisne darr samjha tha, woh asli rakshak nikla.",
+   "fx": "none",
+   "sub": "What they thought was a threat turned out to be the true protector.",
+   "say": "जिसने डर समझा था, वो असली रक्षक निकला।"
+  },
+  {
+   "image": "Medium shot of [[kabir]] smiling proudly while resting his hand on the [[python]]'s head in the bright sunlight.",
+   "speaker": "narrator",
+   "line": "Pyaar aur bharosa har darr ko mita sakta hai.",
+   "fx": "none",
+   "sub": "Love and trust can conquer every fear.",
+   "say": "प्यार और भरोसा हर डर को मिटा सकता है।"
+  },
+  {
+   "image": "Close up of [[kabir]] looking directly into the camera with a warm smile, the giant python coiling safely beside him.",
+   "speaker": "narrator",
+   "line": "Aapki jagah hoti toh aap kya karti? Maaf ya saza?",
+   "fx": "none",
+   "sub": "If you were in my place, what would you do? Forgiveness or punishment?",
+   "say": "आपकी जगह होती तो आप क्या करतीं? माफ या सजा?"
+  }
+ ],
+ "caption": "Everyone Feared His Giant Python... Until The Flood Came 🐍",
+ "slug": "2026-12-14_part1",
+ "story_no": 118,
+ "yt_title": "Everyone Feared His Giant Python... Until The Flood Came 🐍",
+ "description": "A lonely boy's best friend was a massive python that everyone in the village feared. When a devastating flash flood hit in the middle of the night, the giant snake did the unthinkable to save them.\nWhat would you do if your child brought home a wild python?\nAapki jagah hoti toh aap kya karti? Saanp ko rakhti ya bhagati?",
+ "comment_question": "Aapki jagah hoti toh aap kya karti? Saanp ko rakhti ya bhagati?",
+ "hashtags": [
+  "#moralstory",
+  "#animalstory",
+  "#pyaarkikahani",
+  "#story",
+  "#emotionalstory",
+  "#storytime",
+  "#animalrescue",
+  "#wildlife",
+  "#sachhidosti",
+  "#नैतिककहानी",
+  "#hindikahani",
+  "#hindistory",
+  "#kahani",
+  "#reelsindia",
+  "#viralreels"
+ ]
+}
