@@ -1,0 +1,192 @@
+{
+ "series": "The Street Dog's Final Gift",
+ "episode": 1,
+ "title": "The Street Dog's Final Gift",
+ "style": "cinematic film still, shot on ARRI Alexa with a 40mm anamorphic lens, dramatic motivated lighting with a soft rim light, rich warm-and-teal colour grade, fine film grain, shallow depth of field, moody atmosphere, beautiful young Indian people with clear natural light wheatish skin, expressive emotional faces and sharp detailed eyes, vertical 9:16",
+ "characters": {
+  "narrator": {
+   "look": "Female narrator, age 28, soft wavy brown hair, warm brown eyes, wearing a neat pastel yellow cardigan.",
+   "voice": "hindi_narrator_female"
+  },
+  "dadi": {
+   "look": "Old Indian woman, age 75, wrinkled smiling face, silver hair tied in a loose bun, wearing a faded blue cotton saree.",
+   "voice": "hindi_female_young"
+  },
+  "bruno": {
+   "look": "A loyal stray dog, golden-brown fur, floppy ears, wearing a bright red cloth collar.",
+   "voice": "hindi_cartoon_male"
+  }
+ },
+ "short": true,
+ "mood": "animal",
+ "hook_text": "HE SAVED HER LIFE",
+ "scenes": [
+  {
+   "image": "[[narrator]] looking shocked in a cozy living room, pointing at a framed photo of an old woman and a dog on the wall.",
+   "speaker": "narrator",
+   "line": "Ye kutta roz subah bujurg aurat ke peeche kyun chalta tha?",
+   "fx": "none",
+   "sub": "Why did this dog walk behind the old woman every morning?",
+   "say": "ये कुत्ता रोज़ सुबह बुजुर्ग औरत के पीछे क्यों चलता था?"
+  },
+  {
+   "image": "[[dadi]] walking slowly down a quiet mud street in an Indian village, holding a wooden walking stick, smiling gently.",
+   "speaker": "narrator",
+   "line": "Gaon ki dadi roz subah mandir jaati thin.",
+   "fx": "none",
+   "sub": "The village grandmother went to the temple every morning.",
+   "say": "गांव की दादी रोज़ सुबह मंदिर जाती थीं।"
+  },
+  {
+   "image": "[[bruno]] sitting quietly behind [[dadi]] on the street, watching her every step with loving brown eyes and a red collar.",
+   "speaker": "narrator",
+   "line": "Ek awara kutta chupchaap unke peeche chal padta tha.",
+   "fx": "none",
+   "sub": "A stray dog would quietly start walking behind her.",
+   "say": "एक आवारा कुत्ता चुपचाप उनके पीछे चल पड़ता था।"
+  },
+  {
+   "image": "[[dadi]] turning around on the steps of her porch, smiling warmly and holding out a small roti for [[bruno]].",
+   "speaker": "dadi",
+   "line": "Le beta, aaj bhi aa gaya tu mere sath.",
+   "fx": "none",
+   "sub": "Take it son, you came with me again today.",
+   "say": "ले बेटा, आज भी आ गया तू मेरे साथ।"
+  },
+  {
+   "image": "[[bruno]] happily eating the roti from the ground outside [[dadi]]'s wooden doorway, wagging his tail.",
+   "speaker": "narrator",
+   "line": "Dadi usko roz apne haath se khana khilati thin.",
+   "fx": "none",
+   "sub": "Grandmother fed him with her own hands every day.",
+   "say": "दादी उसको रोज़ अपने हाथ से खाना खिलाती थीं।"
+  },
+  {
+   "image": "[[narrator]] looking worried, talking directly to the camera with dim warm lighting in the room.",
+   "speaker": "narrator",
+   "line": "Sabhi log haste the ki ye kutta aakhir chahta kya hai?",
+   "fx": "none",
+   "sub": "Everyone laughed and wondered what this dog actually wanted.",
+   "say": "सभी लोग हंसते थे कि ये कुत्ता आखिर चाहता क्या है?"
+  },
+  {
+   "image": "Heavy snow falling on a dark winter evening, a locked small brick house with light glowing faintly inside the window.",
+   "speaker": "narrator",
+   "line": "Lekin ek sard raat ko achanak sab badal gaya.",
+   "fx": "snow",
+   "sub": "But on one cold night, everything suddenly changed.",
+   "say": "लेकिन एक سرد رات کو اچانک سب بدل گیا۔"
+  },
+  {
+   "image": "[[dadi]] lying unconscious on the cold kitchen floor, holding her chest, looking very pale and weak.",
+   "speaker": "narrator",
+   "line": "Dadi ki tabiyat achanak kharab ho gayi aur wo behosh ho thin.",
+   "fx": "none",
+   "sub": "Grandmother's health suddenly worsened and she fell unconscious.",
+   "say": "दादी की तबीयत अचानक खराब हो गई और वो बेहोश हो गईं।"
+  },
+  {
+   "image": "[[bruno]] standing outside the locked front wooden door in the snow, barking frantically and scratching the wood.",
+   "speaker": "narrator",
+   "line": "Ghar ka darwaza andar se band tha.",
+   "fx": "none",
+   "sub": "The house door was locked from the inside.",
+   "say": "घर का दरवाजा अंदर से बंद था।"
+  },
+  {
+   "image": "[[bruno]] howling loudly toward the night sky in deep distress, snow settling on his golden-brown fur.",
+   "speaker": "bruno",
+   "line": "Bhaunk bhaunk kar usne poore mohalle ko jaga diya.",
+   "fx": "snow",
+   "sub": "By barking loudly, he woke up the entire neighborhood.",
+   "say": "भोंक भोंक कर उसने पूरे मोहल्ले को जगा दिया।"
+  },
+  {
+   "image": "[[narrator]] rushing out into the snowy street wrapped in a heavy shawl, looking confused and scared.",
+   "speaker": "narrator",
+   "line": "Main daud kar dadi ke ghar pahunchi.",
+   "fx": "snow",
+   "sub": "I ran and reached grandmother's house.",
+   "say": "मैं दौड़ कर दादी के घर पहुंची।"
+  },
+  {
+   "image": "[[bruno]] slamming his paws repeatedly against a small glass window of the house, ignoring his bleeding paws.",
+   "speaker": "narrator",
+   "line": "Kutte ne apni jaan ki parwah kiye bina khidki par waar kiya.",
+   "fx": "snow",
+   "sub": "Without caring for his life, the dog attacked the window.",
+   "say": "कुत्ते ने अपनी जान की परवाह किए बिना खिड़की पर वार किया।"
+  },
+  {
+   "image": "The broken glass of the small window scattered on the floor, with [[bruno]] squeezing his head through the opening.",
+   "speaker": "narrator",
+   "line": "Usne sheesha tod kar rasta bana diya.",
+   "fx": "none",
+   "sub": "He broke the glass and made a way.",
+   "say": "उसने शीशा तोड़ कर रास्ता बना दिया।"
+  },
+  {
+   "image": "[[narrator]] peering through the broken window, reaching inside the latch to open the front door quickly.",
+   "speaker": "narrator",
+   "line": "Humne andar jaakar dadi ko turant sambhala.",
+   "fx": "none",
+   "sub": "We went inside and immediately took care of grandmother.",
+   "say": "हमने अंदर जाकर दादी को तुरंत संभाला।"
+  },
+  {
+   "image": "A doctor in a warm jacket checking [[dadi]]'s pulse on a bed, while [[bruno]] sits quietly by the bedside looking worried.",
+   "speaker": "narrator",
+   "line": "Doctor ne bola, agar do minute aur der hoti toh...",
+   "fx": "none",
+   "sub": "The doctor said, if it was two minutes later then...",
+   "say": "डॉक्टर ने बोला, अगर दो मिनट और देर होती तो..."
+  },
+  {
+   "image": "[[dadi]] sitting up in bed, gently patting [[bruno]]'s head with tears in her loving eyes.",
+   "speaker": "dadi",
+   "line": "Aaj mere is sachhe dost ne meri jaan bacha li.",
+   "fx": "none",
+   "sub": "Today this true friend of mine saved my life.",
+   "say": "आज मेरे इस सच्चे दोस्त ने मेरी जान बचा ली।"
+  },
+  {
+   "image": "[[bruno]] resting his chin contentedly on [[dadi]]'s lap inside the warm, sunlit room.",
+   "speaker": "narrator",
+   "line": "Wahi awara kutta ab unka pakka parivaar ban gaya.",
+   "fx": "dust",
+   "sub": "That same stray dog has now become their permanent family.",
+   "say": "वही आवारा कुत्ता अब उनका पक्का परिवार बन गया।"
+  },
+  {
+   "image": "[[narrator]] smiling warmly at the camera with [[dadi]] and [[bruno]] sitting happily together in the background.",
+   "speaker": "narrator",
+   "line": "Aapki jagah hoti toh aap beghar janwaron ko kya samajhte?",
+   "fx": "none",
+   "sub": "If you were in our place, what would you think of stray animals?",
+   "say": "आपकी जगह होती तो आप बेघर जानवरों को क्या समझते?"
+  }
+ ],
+ "caption": "Street Dog Followed Old Woman Every Day... Then This Happened 🐕",
+ "slug": "2026-12-15_part1",
+ "story_no": 119,
+ "yt_title": "Street Dog Followed Old Woman Every Day... Then This Happened 🐕",
+ "description": "A loyal street dog followed an old woman daily until the day she needed him most.\nHe risked everything to save her when she was trapped alone in the cold.\nWould you have trusted this stray dog? Let us know in the comments.",
+ "comment_question": "Aapki jagah hoti toh aap kya karti? Pehle darte ya pyaar dete?",
+ "hashtags": [
+  "#moralstory",
+  "#animalstory",
+  "#pyaarkikahani",
+  "#story",
+  "#emotionalstory",
+  "#storytime",
+  "#dogrescue",
+  "#loyaldog",
+  "#sachhidosti",
+  "#नैतिककहानी",
+  "#hindikahani",
+  "#hindistory",
+  "#kahani",
+  "#reelsindia",
+  "#viralreels"
+ ]
+}
