@@ -1,0 +1,188 @@
+{
+ "series": "Bandar Ka Tohfa",
+ "episode": 1,
+ "title": "Bandar Ka Tohfa",
+ "style": "cinematic film still, shot on ARRI Alexa with a 40mm anamorphic lens, dramatic motivated lighting with a soft rim light, rich warm-and-teal colour grade, fine film grain, shallow depth of field, moody atmosphere, beautiful young Indian people with clear natural light wheatish skin, expressive emotional faces and sharp detailed eyes, vertical 9:16",
+ "characters": {
+  "narrator": {
+   "look": "A young Indian mother in her 20s, with long soft wavy dark-brown hair, wearing a simple blue cotton kurta and a small red bindi, sitting in a sunny village home.",
+   "voice": "hindi_narrator_female"
+  },
+  "monkey": {
+   "look": "A clever wild rhesus macaque monkey with expressive brown eyes, a small nick on its left ear, and soft grey-brown fur.",
+   "voice": "hindi_cartoon_male"
+  }
+ },
+ "short": true,
+ "mood": "animal",
+ "hook_text": "MONKEY STOLE MY BABY'S MILK!",
+ "scenes": [
+  {
+   "image": "Close-up of a mischievous [[monkey]] grabbing a baby's milk bottle from a wooden table on a sunny village veranda, [[narrator]] looking shocked in the background.",
+   "speaker": "narrator",
+   "line": "Bandar ne achanak mere bachhe ki doodh ki botal chheen li.",
+   "fx": "dust",
+   "sub": "A monkey suddenly snatched my baby's milk bottle.",
+   "say": "बंदर ने अचानक मेरे बच्चे की दूध की बोतल छीन ली।"
+  },
+  {
+   "image": "[[narrator]] standing on the veranda with wide eyes, holding a crying baby in her arms, looking up at the rooftop.",
+   "speaker": "narrator",
+   "line": "Mera chhota bota bhookh se zor zor se rone laga.",
+   "fx": "none",
+   "sub": "My little baby started crying loudly from hunger.",
+   "say": "मेरा छोटा बेटा भूख से जोर-जोर से रोने लगा।"
+  },
+  {
+   "image": "[[monkey]] sitting safely on the tiled rooftop, holding the milk bottle and looking down curiously with big brown eyes.",
+   "speaker": "narrator",
+   "line": "Voh chupचाप chhat par baith gaya aur botal ko dekhne laga.",
+   "fx": "none",
+   "sub": "It quietly sat on the roof and stared at the bottle.",
+   "say": "वह चुपचाप छत पर बैठ गया और बोतल को देखने लगा।"
+  },
+  {
+   "image": "[[narrator]] looking up pleadingly, hands joined together, whispering softly to the wild animal.",
+   "speaker": "narrator",
+   "line": "Maine haath jod kar bandar se botal wapas mangi.",
+   "fx": "none",
+   "sub": "I joined my hands and begged the monkey for the bottle back.",
+   "say": "मैंने हाथ जोड़कर बंदर से बोतल वापस मांगी।"
+  },
+  {
+   "image": "Close-up of [[monkey]] tilting its head, hearing the baby cry, showing a surprisingly gentle expression.",
+   "speaker": "narrator",
+   "line": "Bache ki roo-ne ki aawaz sunkar bandar thoda ruka.",
+   "fx": "none",
+   "sub": "Hearing the baby's crying voice, the monkey paused for a moment.",
+   "say": "बच्चे के रोने की आवाज सुनकर बंदर थोड़ा रुका।"
+  },
+  {
+   "image": "[[monkey]] climbing down the wooden pillar of the veranda very slowly, holding something small in its paw.",
+   "speaker": "narrator",
+   "line": "Kuch der baad, woh dheere-dheere neeche utar kar aaya.",
+   "fx": "none",
+   "sub": "After a short while, it climbed down very slowly.",
+   "say": "कुछ देर बाद, वह धीरे-धीरे नीचे उतर कर आया।"
+  },
+  {
+   "image": "[[narrator]] gasping in utter disbelief as [[monkey]] approaches her doorstep, keeping a safe distance.",
+   "speaker": "narrator",
+   "line": "Uske haath mein doodh ki botal nahi, kuch aur hi tha.",
+   "fx": "none",
+   "sub": "In its hand wasn't the milk bottle, but something completely different.",
+   "say": "उसके हाथ में दूध की बोतल नहीं, कुछ और ही था।"
+  },
+  {
+   "image": "Close-up of [[monkey]] dropping a shining old gold coin onto the clean floor before the [[narrator]].",
+   "speaker": "narrator",
+   "line": "Bandar ne zameen par ek purana chamakta hua sika rakh diya.",
+   "fx": "dust",
+   "sub": "The monkey placed an old, shining coin on the floor.",
+   "say": "बंदर ने जमीन पर एक पुराना चमकता हुआ सिक्का रख दिया।"
+  },
+  {
+   "image": "[[monkey]] gently pushing the empty milk bottle forward toward [[narrator]] with its paw in exchange.",
+   "speaker": "narrator",
+   "line": "Aur badle mein doodh ki botal mujhe wapas de di.",
+   "fx": "none",
+   "sub": "And in return, it gave the milk bottle back to me.",
+   "say": "और बदले में दूध की बोतल मुझे वापस दे दी।"
+  },
+  {
+   "image": "[[narrator]] kneeling down, holding the bottle, looking at the coin and the monkey with tear-filled eyes.",
+   "speaker": "narrator",
+   "line": "Yeh sika dekh kar meri aankhon mein aansu aa gaye.",
+   "fx": "none",
+   "sub": "Seeing this coin brought tears to my eyes.",
+   "say": "यह सिक्का देखकर मेरी आंखों में आंसू आ गए।"
+  },
+  {
+   "image": "Flashback picture: An older village man sitting on a cot, feeding bananas to a young wounded [[monkey]] with a nicked ear.",
+   "speaker": "narrator",
+   "line": "Mujhe yaad aaya, yeh wahi bandar tha jise mere pati ne bachaya tha.",
+   "fx": "none",
+   "sub": "I remembered, this was the same monkey my late husband had saved.",
+   "say": "मुझे याद आया, यह वही बंदर था जिसे मेरे पति ने बचाया था।"
+  },
+  {
+   "image": "[[narrator]] pointing gently at the framed photo of her late husband on the wall, smiling softly through tears.",
+   "speaker": "narrator",
+   "line": "Mere pati ne saalon pehle iske zakhm par malham lagaya tha.",
+   "fx": "none",
+   "sub": "Years ago, my husband had applied medicine to its wound.",
+   "say": "मेरे पति ने सालों पहले इसके जख्म पर मरहम लगाया था।"
+  },
+  {
+   "image": "[[monkey]] touching the [[narrator]]'s feet gently with its paw for a second in a gesture of deep respect.",
+   "speaker": "narrator",
+   "line": "Jaise woh aaj bhi us ehsaan ko nahi bhoola tha.",
+   "fx": "none",
+   "sub": "As if it still hadn't forgotten that kindness today.",
+   "say": "जैसे वह आज भी उस एहसान को नहीं भूला था।"
+  },
+  {
+   "image": "[[narrator]] feeding the milk bottle to her calm, happy baby who is now drinking peacefully.",
+   "speaker": "narrator",
+   "line": "Mera beta ab chain se doodh pee raha tha.",
+   "fx": "none",
+   "sub": "My son was now drinking milk peacefully.",
+   "say": "मेरा बेटा अब चैन से दूध पी रहा था।"
+  },
+  {
+   "image": "[[monkey]] looking back one last time from the courtyard wall before leaping away into the green trees.",
+   "speaker": "narrator",
+   "line": "Bandar ek baar muskura kar wapas pedon mein chala gaya.",
+   "fx": "none",
+   "sub": "The monkey smiled once and went back into the trees.",
+   "say": "बंदर एक बार मुस्कुरा कर वापस पेड़ों में चला गया।"
+  },
+  {
+   "image": "Close-up of the antique gold coin resting in the palm of [[narrator]]'s hand under soft sunlight.",
+   "speaker": "narrator",
+   "line": "Yeh sika sirf paisa nahi, sacche pyaar ki nishani hai.",
+   "fx": "none",
+   "sub": "This coin is not just money, it's a sign of true love.",
+   "say": "यह सिक्का सिर्फ पैसा नहीं, सच्चे प्यार की निशानी है।"
+  },
+  {
+   "image": "[[narrator]] smiling warmly while holding the gold coin close to her chest on the sunny veranda.",
+   "speaker": "narrator",
+   "line": "Janwar bhi insano ka pyaar kabhi nahi bhoolte.",
+   "fx": "none",
+   "sub": "Animals never forget the love shown by humans.",
+   "say": "जानवर भी इंसानों का प्यार कभी नहीं भूलते।"
+  },
+  {
+   "image": "[[narrator]] looking directly into the camera with a heartfelt expression, asking the final question.",
+   "speaker": "narrator",
+   "line": "Aapki jagah hoti toh aap is tofe ka kya karti?",
+   "fx": "none",
+   "sub": "If you were in my place, what would you do with this gift?",
+   "say": "आपकी जगह होती तो आप इस तोहफे का क्या करती?"
+  }
+ ],
+ "caption": "Monkey Stole My Baby's Milk... Then Came Back With THIS 🐒✨",
+ "slug": "2026-12-16_part1",
+ "story_no": 120,
+ "yt_title": "Monkey Stole My Baby's Milk... Then Came Back With THIS 🐒✨",
+ "description": "A clever monkey snatched my baby's milk bottle right from the veranda.\nMinutes later, it returned not to cause trouble, but to offer a shocking trade.\nWould you trust a wild monkey near your baby? Let us know below!",
+ "comment_question": "Aapki jagah hoti toh aap bandar par gussa karti ya pyaar? Jawab dein!",
+ "hashtags": [
+  "#moralstory",
+  "#animalstory",
+  "#pyaarkikahani",
+  "#story",
+  "#emotionalstory",
+  "#storytime",
+  "#monkeyrescue",
+  "#animalbond",
+  "#sachhidosti",
+  "#नैतिककहानी",
+  "#hindikahani",
+  "#hindistory",
+  "#kahani",
+  "#reelsindia",
+  "#viralreels"
+ ]
+}
