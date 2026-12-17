@@ -2,10 +2,11 @@
 name: Health picture posts
 
 on:
-  schedule:
-    - cron: "45 12 * * *"   # 18:15 IST
-    - cron: "15 14 * * *"   # 19:45 IST
-    - cron: "45 15 * * *"   # 21:15 IST
+  # PAUSED (18 Dec 2026): untouched cards got no views; 1 video a day on Money Mind Health for now.
+  # schedule:
+  # - cron: "45 12 * * *"   # 18:15 IST
+  # - cron: "15 14 * * *"   # 19:45 IST
+  # - cron: "45 15 * * *"   # 21:15 IST
   workflow_dispatch:
 
 permissions:
