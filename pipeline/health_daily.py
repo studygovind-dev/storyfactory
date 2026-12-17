@@ -21,7 +21,7 @@ from post_social import mmh_token_problem, post_mmh  # noqa: E402
 
 IST = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
 ALL_TIMES = [(17, 30), (19, 0), (20, 30), (16, 0), (18, 15), (21, 30)]  # evenings first: that is when people scroll
-PER_DAY = max(1, min(6, int(os.environ.get("MMH_PER_DAY", "1") or 1)))
+PER_DAY = max(1, min(6, int(os.environ.get("MMH_PER_DAY", "3") or 3)))
 SEND_AT = {n + 1: ALL_TIMES[n] for n in range(PER_DAY)}
 START_EARLY = datetime.timedelta(minutes=75)
 HEALTH = ROOT / "series" / "health"

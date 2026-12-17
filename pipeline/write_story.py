@@ -421,7 +421,7 @@ def slots(day):
                           "few very common loanwords (phone, school, TV). Example: 'Bhai, yeh kya ho gaya?'")},
     }
     first, second = (("love", "animal") if d % 2 else ("animal", "love"))
-    return [kinds["animal"]]  # one animal-rescue story a day, at 7:30 PM
+    return [kinds[first], kinds[second]]  # two story videos a day (love + animal rescue), evenings
 
 
 
@@ -430,7 +430,7 @@ def main():
     day = sys.argv[1] if len(sys.argv) > 1 else (
         datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=5, minutes=30))).date().isoformat())
     DAILY.mkdir(parents=True, exist_ok=True)
-    todo = [n for n in (1,) if not (DAILY / f"{day}_part{n}.json").exists()]
+    todo = [n for n in (1, 2) if not (DAILY / f"{day}_part{n}.json").exists()]
     if not todo:
         print(f"Stories for {day} already written.")
         return
