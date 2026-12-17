@@ -1,0 +1,188 @@
+{
+ "series": "The Golden Wings of Promise",
+ "episode": 1,
+ "title": "The Golden Wings of Promise",
+ "style": "cinematic film still, shot on ARRI Alexa with a 40mm anamorphic lens, dramatic motivated lighting with a soft rim light, rich warm-and-teal colour grade, fine film grain, shallow depth of field, moody atmosphere, beautiful young Indian people with clear natural light wheatish skin, expressive emotional faces and sharp detailed eyes, vertical 9:16",
+ "characters": {
+  "narrator": {
+   "look": "Priya, a graceful young Indian woman with long wavy dark-brown hair, wearing a soft pastel blue kurta, standing in a rustic mountain home with warm lighting.",
+   "voice": "hindi_narrator_female"
+  },
+  "eagle": {
+   "look": "A majestic golden eagle with sharp amber eyes and a wounded right wing wrapped in white cloth.",
+   "voice": "hindi_cartoon_male"
+  }
+ },
+ "short": true,
+ "mood": "animal",
+ "hook_text": "THIS EAGLE RETURNED WITH MY DEAD FATHER'S LOCKET!",
+ "scenes": [
+  {
+   "image": "Close-up of [[narrator]] gasping in utter shock inside a wooden mountain cottage as a magnificent golden [[eagle]] drops a shining silver locket onto her wooden table through an open window.",
+   "speaker": "narrator",
+   "line": "Yeh cheez dekhkar meri saansein tham gayi.",
+   "fx": "none",
+   "sub": "Seeing this thing, my breath stopped.",
+   "say": "यह चीज़ देखकर मेरी सांसें थम गईं।"
+  },
+  {
+   "image": "Wide shot of [[narrator]] standing in a snowy mountain forest during a heavy winter storm, holding a shivering wounded [[eagle]] wrapped gently in a warm woolen shawl.",
+   "speaker": "narrator",
+   "line": "Ek saal pehle, mujhe yeh ghayal eagle jungle mein mila tha.",
+   "fx": "snow",
+   "sub": "One year ago, I found this injured eagle in the jungle.",
+   "say": "एक साल पहले, मुझे यह घायल ईगल जंगल में मिला था।"
+  },
+  {
+   "image": "Close-up of [[narrator]] carefully applying medicinal herbal paste to the [[eagle]]'s broken wing inside a cozy kitchen by a glowing fireplace.",
+   "speaker": "narrator",
+   "line": "Iske pankh par chot bahut gehri thi.",
+   "fx": "none",
+   "sub": "The injury on its wing was very deep.",
+   "say": "इसके पंख पर चोट बहुत गहरी थी।"
+  },
+  {
+   "image": "Medium shot of [[narrator]] feeding small pieces of fresh meat to the recovering [[eagle]] from a small earthen bowl.",
+   "speaker": "narrator",
+   "line": "Maine roz subah isko apne haath se khana khilaya.",
+   "fx": "none",
+   "sub": "Every morning I fed it with my own hands.",
+   "say": "मैंने रोज़ सुबह इसको अपने हाथ से खाना खिलाया।"
+  },
+  {
+   "image": "Close-up of [[eagle]] opening its sharp amber eyes brightly, looking affectionately at [[narrator]] with complete trust.",
+   "speaker": "narrator",
+   "line": "Dheere dheere iski aankhon mein mere liye darr khatam ho gaya.",
+   "fx": "none",
+   "sub": "Slowly the fear in its eyes for me disappeared.",
+   "say": "धीरे-धीरे इसकी आंखों में मेरे लिए डर खत्म हो गया।"
+  },
+  {
+   "image": "Wide shot of [[narrator]] standing on a sunlit wooden balcony, gently tossing the healthy [[eagle]] into the clear blue sky as it spreads massive golden wings.",
+   "speaker": "narrator",
+   "line": "Jab yeh theek hua, toh maine ise azaad kar diya.",
+   "fx": "none",
+   "sub": "When it recovered, I set it free.",
+   "say": "जब यह ठीक हुआ, तो मैंने इसे आज़ाद कर दिया।"
+  },
+  {
+   "image": "Close-up of [[narrator]] looking up at the sky with tears in her eyes, watching the [[eagle]] fly away into the distant mountain peaks.",
+   "speaker": "narrator",
+   "line": "Mujhe laga tha main ise ab kabhi nahi dekh paungi.",
+   "fx": "none",
+   "sub": "I thought I would never see it again.",
+   "say": "मुझे लगा था मैं इसे अब कभी नहीं देख पाऊंगी।"
+  },
+  {
+   "image": "Medium shot of [[narrator]] sitting alone at a wooden table inside her home, looking sadly at an old framed photo of her late father.",
+   "speaker": "narrator",
+   "line": "Aaj mera janamdin tha, aur mere paas akelepan ke siva kuch nahi tha.",
+   "fx": "none",
+   "sub": "Today was my birthday, and I had nothing except loneliness.",
+   "say": "आज मेरा जन्मदिन था, और मेरे पास अकेलेपन के सिवा कुछ नहीं था।"
+  },
+  {
+   "image": "Close-up of [[narrator]] turning her head sharply toward the open window as a sudden sound of flapping wings echoes in the room.",
+   "speaker": "narrator",
+   "line": "Tabhi achanak khidki par wahi purani aawaz sunai di.",
+   "fx": "none",
+   "sub": "Then suddenly that same old sound was heard at the window.",
+   "say": "तभी अचानक खिड़की पर वही पुरानी आवाज़ सुनाई दी।"
+  },
+  {
+   "image": "Wide shot of the [[eagle]] proudly sitting on the windowsill, its feathers shining brilliantly in the afternoon sunlight.",
+   "speaker": "narrator",
+   "line": "Wahi eagle, theek ek saal baad wapas laut aaya tha.",
+   "fx": "none",
+   "sub": "That same eagle had returned back exactly one year later.",
+   "say": "वही ईगल, ठीक एक साल बाद वापस लौट आया था।"
+  },
+  {
+   "image": "Close-up of the [[eagle]] gently lowering its head and dropping a small silver locket from its beak onto the wooden table.",
+   "speaker": "narrator",
+   "line": "Isne apni chooch se ek chandi ka locket meja par rakh diya.",
+   "fx": "none",
+   "sub": "It placed a silver locket on the table with its beak.",
+   "say": "इसने अपनी चोंच से एक चांदी का लॉकेट मेज पर रख दिया।"
+  },
+  {
+   "image": "Extreme close-up of [[narrator]]'s trembling hands picking up the old silver locket, recognizing the unique carvings on it.",
+   "speaker": "narrator",
+   "line": "Yeh locket mere papa ka tha jo pichle saal pahad par kho gaye the.",
+   "fx": "none",
+   "sub": "This locket belonged to my father who got lost on the mountain last year.",
+   "say": "यह लॉकेट मेरे पापा का था जो पिछले साल पहाड़ पर खो गए थे।"
+  },
+  {
+   "image": "Flashback image of [[narrator]]'s father smiling in the snow-covered mountains, wearing the exact same silver locket around his neck next to a young golden eagle.",
+   "speaker": "narrator",
+   "line": "Mere papa hamesha is eagle ke parivar ki raksha karte the.",
+   "fx": "none",
+   "sub": "My father always protected this eagle's family.",
+   "say": "मेरे पापा हमेशा इस ईगल के परिवार की रक्षा करते थे।"
+  },
+  {
+   "image": "Close-up of [[narrator]] pressing the locket to her chest with big tears rolling down her smiling face.",
+   "speaker": "narrator",
+   "line": "Mujhe samajh aa gaya ki yeh wahi eagle hai jise papa ne bachaya tha.",
+   "fx": "none",
+   "sub": "I understood that this is the same eagle my father had saved.",
+   "say": "मुझे समझ आ गया कि यह वही ईगल है जिसे पापा ने बचाया था।"
+  },
+  {
+   "image": "Medium shot of [[narrator]] reaching out her hand gently toward the [[eagle]], which touches its beak affectionately to her fingers.",
+   "speaker": "narrator",
+   "line": "Aaj bhi yeh har saal mere janamdin par mujhse milne aata hai.",
+   "fx": "none",
+   "sub": "Even today it comes to meet me every year on my birthday.",
+   "say": "आज भी यह हर साल मेरे जन्मदिन पर मुझसे मिलने आता है।"
+  },
+  {
+   "image": "Wide shot of the [[eagle]] taking flight from the windowsill into the golden sunset sky, leaving a trail of glowing light.",
+   "speaker": "narrator",
+   "line": "Pyaar aur ehsaan ki yeh dor kabhi nahi toot sakti.",
+   "fx": "none",
+   "sub": "This bond of love and gratitude can never break.",
+   "say": "प्यार और अहसान की यह डोर कभी नहीं टूट सकती।"
+  },
+  {
+   "image": "Close-up of [[narrator]] waving happily at the departing [[eagle]] with a peaceful and joyful smile on her face.",
+   "speaker": "narrator",
+   "line": "Jaanwar bhi insaan se zyada wafaadar hote hain.",
+   "fx": "none",
+   "sub": "Even animals are more loyal than humans.",
+   "say": "जानवर भी इंसान से ज्यादा वफादार होते हैं।"
+  },
+  {
+   "image": "Cinematic wide shot of the mountain cottage at dusk with the golden eagle soaring high above the pine trees under a glowing evening sky.",
+   "speaker": "narrator",
+   "line": "Aapki jagah hoti toh aap is parinde ko kya kehti?",
+   "fx": "none",
+   "sub": "If you were in my place what would you say to this bird?",
+   "say": "आपकी जगह होती तो आप इस परिंदे को क्या कहती?"
+  }
+ ],
+ "caption": "Injured Eagle She Saved Returned Every Year... Until It Dropped This 🦅",
+ "slug": "2026-12-17_part1",
+ "story_no": 121,
+ "yt_title": "Injured Eagle She Saved Returned Every Year... Until It Dropped This 🦅",
+ "description": "A kind village woman nurses a wounded golden eagle back to health through the freezing winter.\nOne year later, the wild bird returns to her window with a shocking secret from her past.\nWould you keep a wild bird as family or let it fly free?",
+ "comment_question": "Aapki jagah hoti toh aap eagle ko apne paas rakhti ya jungle mein chhod deti? Jawab do!",
+ "hashtags": [
+  "#moralstory",
+  "#animalstory",
+  "#pyaarkikahani",
+  "#story",
+  "#emotionalstory",
+  "#storytime",
+  "#eagle",
+  "#animallover",
+  "#sachhidosti",
+  "#नैतिककहानी",
+  "#hindikahani",
+  "#hindistory",
+  "#kahani",
+  "#reelsindia",
+  "#viralreels"
+ ]
+}
