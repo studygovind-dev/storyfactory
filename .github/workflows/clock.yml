@@ -46,6 +46,8 @@ jobs:
               time.sleep(wait)
               subprocess.run(["gh", "workflow", "run", "daily.yml"], check=True)
               print("Started Daily story.")
+              subprocess.run(["gh", "workflow", "run", "health.yml"])  # Money Mind Health: GitHub skips its own evening schedule
+              print("Started Health videos.")
           EOF
       - name: Start the next clock
         if: always()
