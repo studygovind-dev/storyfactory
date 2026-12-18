@@ -1,0 +1,145 @@
+{
+ "series": "Intzaar Ka Jadoo",
+ "episode": 2,
+ "title": "Intzaar Ka Jadoo",
+ "style": "cinematic 3D render of a glowing human brain with neon blue and violet neural pathways, dark background, soft volumetric light, ultra detailed, vertical 9:16",
+ "img_suffix": "No people, no faces, no text, no watermark, no logos.",
+ "pic_group": 6,
+ "library": [
+  "brain"
+ ],
+ "handle": "MONEY MIND & HEALTH",
+ "characters": {
+  "sir": {
+   "look": "calm male psychology teacher (voice only)",
+   "voice": "hindi_narrator_male"
+  }
+ },
+ "short": true,
+ "mood": "emotional",
+ "hook_text": "Intermittent Reinforcement Effect",
+ "scenes": [
+  {
+   "image": "a glowing brain with neon blue neural pathways, slow light pulses",
+   "speaker": "sir",
+   "line": "Kya aapko baar baar notification dekhne ki aadat hai?",
+   "say": "क्या आपको बार बार नोटिफिकेशन देखने की आदत है?",
+   "tag": "PSYCHOLOGY FACT",
+   "fx": "none"
+  },
+  {
+   "image": "a glowing brain with neon blue neural pathways, slow light pulses",
+   "speaker": "sir",
+   "line": "Isko intermittent reinforcement yaani anischit puraskar kahte hain.",
+   "say": "इसको इंटरमिटेंट रिइंफोर्समेंट यानी अनिश्चित पुरस्कार कहते हैं।",
+   "tag": "PSYCHOLOGY FACT",
+   "fx": "none"
+  },
+  {
+   "image": "a glowing brain with neon blue neural pathways, slow light pulses",
+   "speaker": "sir",
+   "line": "Jaise jab kisi dost ka message kabhi kabhi hi aata hai.",
+   "say": "जैसे जब किसी दोस्त का मैसेज कभी कभी ही आता है।",
+   "tag": "PSYCHOLOGY FACT",
+   "fx": "none"
+  },
+  {
+   "image": "a glowing brain with neon blue neural pathways, slow light pulses",
+   "speaker": "sir",
+   "line": "Aap phone ko baar baar check karne lagte hain.",
+   "say": "आप फोन को बार बार चेक करने लगते हैं।",
+   "tag": "PSYCHOLOGY FACT",
+   "fx": "none"
+  },
+  {
+   "image": "a glowing brain with neon blue neural pathways, slow light pulses",
+   "speaker": "sir",
+   "line": "Yahi anischinta dimag ko zyada utsuk bana deti hai.",
+   "say": "यही अनिश्चितता दिमाग को ज्यादा उत्सुक बना देती है।",
+   "tag": "PSYCHOLOGY FACT",
+   "fx": "none"
+  },
+  {
+   "image": "a glowing brain with neon blue neural pathways, slow light pulses",
+   "speaker": "sir",
+   "line": "Shodharta pate hain ki niyamit inaam ki tulna mein ye zyada asar karta hai.",
+   "say": "शोधकर्ता पाते हैं कि नियमित इनाम की तुलना में ये ज्यादा असर करता है।",
+   "tag": "PSYCHOLOGY FACT",
+   "fx": "none"
+  },
+  {
+   "image": "a brain with warm orange and violet light, close-up of neurons",
+   "speaker": "sir",
+   "line": "Isse vyakti kisi bhi gatividhi se jaldi bandh jata hai.",
+   "say": "इससे व्यक्ति किसी भी गतिविधि से जल्दी बंध जाता है।",
+   "tag": "PSYCHOLOGY FACT",
+   "fx": "none"
+  },
+  {
+   "image": "a brain with warm orange and violet light, close-up of neurons",
+   "speaker": "sir",
+   "line": "Aapka dhyan aur samay bina soche isme lagne lagta hai.",
+   "say": "आपका ध्यान और समय बिना सोचे इसमें लगने लगता है।",
+   "tag": "PSYCHOLOGY FACT",
+   "fx": "none"
+  },
+  {
+   "image": "a brain with warm orange and violet light, close-up of neurons",
+   "speaker": "sir",
+   "line": "Is prabhav ko samajhna apne vyavhar ko niyantrit karne mein sahayak hai.",
+   "say": "इस प्रभाव को समझना अपने व्यवहार को नियंत्रित करने में सहायक है।",
+   "tag": "PSYCHOLOGY FACT",
+   "fx": "none"
+  },
+  {
+   "image": "a brain with warm orange and violet light, close-up of neurons",
+   "speaker": "sir",
+   "line": "Apne dainik samay ko tay karke isse bacha ja sakta hai.",
+   "say": "अपने दैनिक समय को तय करके इससे बचा जा सकता है।",
+   "tag": "PSYCHOLOGY FACT",
+   "fx": "none"
+  },
+  {
+   "image": "a brain with warm orange and violet light, close-up of neurons",
+   "speaker": "sir",
+   "line": "Digital upkaranon ke istemal ki seema nirdharit karein.",
+   "say": "डिजिटल उपकरणों के इस्तेमाल की सीमा निर्धारित करें।",
+   "tag": "PSYCHOLOGY FACT",
+   "fx": "none"
+  },
+  {
+   "image": "a brain with warm orange and violet light, close-up of neurons",
+   "speaker": "sir",
+   "line": "Kaunsi aadat aapko bina karan baar baar phone dekhne par majboor karti hai?",
+   "say": "कौन सी आदत आपको बिना कारण बार बार फोन देखने पर मजबूर करती है?",
+   "tag": "PSYCHOLOGY FACT",
+   "fx": "none"
+  }
+ ],
+ "caption": "Kyu kuch baatein hume hamesha yaad rehti hain?",
+ "slug": "2026-12-18_h2",
+ "story_no": 37,
+ "yt_title": "Kyu kuch baatein hume hamesha yaad rehti hain?",
+ "description": "Janiye intermittent reinforcement ka yeh rochak manovigyanik sach.\nSamjhiye kaise anischit inaam hume zyada jodte hain.",
+ "comment_question": "Aapke saath kab aisa hua hai jab kisi cheez ka anischit intezaar karna pada ho?",
+ "hashtags": [
+  "#IntermittentReinforcement",
+  "#PsychologyFacts",
+  "#MoneyMindHealth",
+  "#HumanBehavior",
+  "#MindScience",
+  "#psychology",
+  "#mindset",
+  "#brainfacts",
+  "#selfimprovement",
+  "#mindblown",
+  "#reelsindia",
+  "#viralreels",
+  "#facebookreels",
+  "#हिंदी"
+ ],
+ "caption_text": "Kyu kuch baatein hume hamesha yaad rehti hain?\n\nJaniye intermittent reinforcement ka yeh rochak manovigyanik sach.\nSamjhiye kaise anischit inaam hume zyada jodte hain.\n\nAapke saath kab aisa hua hai jab kisi cheez ka anischit intezaar karna pada ho?\n\nEducational only. Not a substitute for professional mental-health care.\n\nFollow Money Mind & Health for a new tip every day!\n\n#IntermittentReinforcement #PsychologyFacts #MoneyMindHealth #HumanBehavior #MindScience #psychology #mindset #brainfacts #selfimprovement #mindblown #reelsindia #viralreels #facebookreels #हिंदी",
+ "pillar": "Mind",
+ "format": "lecture",
+ "telegram_caption": "🧠 Money Mind Health · Mind · video 2\nIntzaar Ka Jadoo"
+}

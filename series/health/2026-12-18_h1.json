@@ -1,0 +1,148 @@
+{
+ "series": "Garmi Ka Lafda",
+ "episode": 1,
+ "title": "Garmi Ka Lafda",
+ "style": "3D animated movie still in the style of a Pixar film, one cute glossy non-human cartoon mascot character with big expressive eyes, arms and legs and a small headband, centered, simple clean colourful background, sharp focus, hyper-detailed, soft cinematic lighting, vertical 9:16",
+ "img_suffix": "The character is NOT a person: no human face, no girl, no boy, no extra people. No text, no watermark, no logos.",
+ "pic_group": 3,
+ "library": [],
+ "handle": "MONEY MIND & HEALTH",
+ "characters": {
+  "MATKA": {
+   "look": "A cute red clay pot with tiny arms, big happy eyes, and a bright yellow headband",
+   "voice": "hindi_cartoon_male"
+  },
+  "NIMBU": {
+   "look": "A bright yellow round lemon with stubby legs, wide innocent eyes, and a cool green leaf headband",
+   "voice": "hindi_cartoon_female"
+  }
+ },
+ "short": true,
+ "mood": "funny",
+ "hook_text": "Dhoop se bacho bhidu!",
+ "scenes": [
+  {
+   "image": "A cute red clay pot mascot with tiny arms, big happy eyes, and a bright yellow headband, standing outdoors under a blazing sun [[MATKA]]",
+   "speaker": "MATKA",
+   "line": "Arey dhoop mein bahar jaana band karo!",
+   "say": "अरे धूप में बाहर जाना बंद करो!",
+   "tag": "MATKA BHAI",
+   "fx": "none"
+  },
+  {
+   "image": "A cute red clay pot mascot with tiny arms, big happy eyes, and a bright yellow headband, standing outdoors under a blazing sun [[MATKA]]",
+   "speaker": "MATKA",
+   "line": "Arre main matka hoon, thanda paani peene ka.",
+   "say": "अरे मैं मटका हूँ, ठंडा पानी पीने का।",
+   "tag": "MATKA BHAI",
+   "fx": "none"
+  },
+  {
+   "image": "A cute red clay pot mascot with tiny arms, big happy eyes, and a bright yellow headband, standing outdoors under a blazing sun [[MATKA]]",
+   "speaker": "MATKA",
+   "line": "Din bhar paani piyo, tension bilkul nahi lene ka.",
+   "say": "दिन भर पानी पियो, टेंशन बिल्कुल नहीं लेने का।",
+   "tag": "MATKA BHAI",
+   "fx": "none"
+  },
+  {
+   "image": "A cute red clay pot mascot with tiny arms, big happy eyes, and a bright yellow headband, shaking its head sideways [[MATKA]]",
+   "speaker": "MATKA",
+   "line": "Dopehar ki tej dhoop mein bahar mat ghoomna.",
+   "say": "दोपहर की तेज धूप में बाहर मत घूमना।",
+   "tag": "MATKA BHAI",
+   "fx": "none"
+  },
+  {
+   "image": "A cute red clay pot mascot with tiny arms, big happy eyes, and a bright yellow headband, shaking its head sideways [[MATKA]]",
+   "speaker": "MATKA",
+   "line": "Halke cotton ke kapde peheno, ekdum maza aayega.",
+   "say": "हल्के कॉटन के कपड़े पहनो, एकदम मज़ा आएगा।",
+   "tag": "MATKA BHAI",
+   "fx": "none"
+  },
+  {
+   "image": "A cute red clay pot mascot with tiny arms, big happy eyes, and a bright yellow headband, shaking its head sideways [[MATKA]]",
+   "speaker": "MATKA",
+   "line": "Sehat theek rahegi toh life ekdum set hai.",
+   "say": "सेहत ठीक रहेगी तो लाइफ एकदम सेट है।",
+   "tag": "MATKA BHAI",
+   "fx": "none"
+  },
+  {
+   "image": "A bright yellow round lemon mascot with stubby legs, wide innocent eyes, and a cool green leaf headband [[NIMBU]]",
+   "speaker": "NIMBU",
+   "line": "Arre main nimbu rani hoon, sun lo zara!",
+   "say": "अरे मैं नींबू रानी हूँ, सुन लो ज़रा!",
+   "tag": "NIMBU RANI",
+   "fx": "none"
+  },
+  {
+   "image": "A bright yellow round lemon mascot with stubby legs, wide innocent eyes, and a cool green leaf headband [[NIMBU]]",
+   "speaker": "NIMBU",
+   "line": "Zyada paseena aaye toh nimbu paani pi lene ka.",
+   "say": "ज़्यादा पसीना आए तो नींबू पानी पी लेने का।",
+   "tag": "NIMBU RANI",
+   "fx": "none"
+  },
+  {
+   "image": "A bright yellow round lemon mascot with stubby legs, wide innocent eyes, and a cool green leaf headband [[NIMBU]]",
+   "speaker": "NIMBU",
+   "line": "ORS ka ghol bhi energy turant wapas laata hai.",
+   "say": "ओआरएस का घोल भी एनर्जी तुरंत वापस लाता है।",
+   "tag": "NIMBU RANI",
+   "fx": "none"
+  },
+  {
+   "image": "A bright yellow round lemon mascot with stubby legs, wide innocent eyes, and a cool green leaf headband, looking serious with hands on hips [[NIMBU]]",
+   "speaker": "NIMBU",
+   "line": "Agar lafda zyada bade, toh doctor ke paas jaao.",
+   "say": "अगर लफड़ा ज़्यादा बढ़े, तो डॉक्टर के पास जाओ।",
+   "tag": "NIMBU RANI",
+   "fx": "none"
+  },
+  {
+   "image": "A bright yellow round lemon mascot with stubby legs, wide innocent eyes, and a cool green leaf headband, looking serious with hands on hips [[NIMBU]]",
+   "speaker": "NIMBU",
+   "line": "Yeh sabhi nuskhe bas general wellness ke liye hain.",
+   "say": "ये सभी नुस्खे बस जनरल वेलनेस के लिए हैं।",
+   "tag": "NIMBU RANI",
+   "fx": "none"
+  },
+  {
+   "image": "A bright yellow round lemon mascot with stubby legs, wide innocent eyes, and a cool green leaf headband, looking serious with hands on hips [[NIMBU]]",
+   "speaker": "NIMBU",
+   "line": "Batao bhidu, garmi se bachne ke liye kya karte ho?",
+   "say": "बताओ भिडू, गर्मी से बचने के लिए क्या करते हो?",
+   "tag": "NIMBU RANI",
+   "fx": "none"
+  }
+ ],
+ "caption": "Garmi Mein Sehat Ka Asli Jugaad",
+ "slug": "2026-12-18_h1",
+ "story_no": 36,
+ "yt_title": "Garmi Mein Sehat Ka Asli Jugaad",
+ "description": "Learn how to survive the scorching summer heat with funny street-style tips. Stay cool and healthy!",
+ "comment_question": "Aap garmi mein sabse zyada kya peete ho?",
+ "hashtags": [
+  "#GarmiSehat",
+  "#SummerHealth",
+  "#MoneyMindHealth",
+  "#DesiJugaad",
+  "#HealthTips",
+  "#healthfacts",
+  "#sehat",
+  "#swasthya",
+  "#hindihealth",
+  "#healthyfood",
+  "#yoga",
+  "#reelsindia",
+  "#viralreels",
+  "#facebookreels",
+  "#हिंदी"
+ ],
+ "caption_text": "Garmi Mein Sehat Ka Asli Jugaad\n\nLearn how to survive the scorching summer heat with funny street-style tips. Stay cool and healthy!\n\nAap garmi mein sabse zyada kya peete ho?\n\nEducational only. Not medical advice. See a doctor if you have a health problem.\n\nFollow Money Mind & Health for a new tip every day!\n\n#GarmiSehat #SummerHealth #MoneyMindHealth #DesiJugaad #HealthTips #healthfacts #sehat #swasthya #hindihealth #healthyfood #yoga #reelsindia #viralreels #facebookreels #हिंदी",
+ "pillar": "Health",
+ "format": "character",
+ "telegram_caption": "🥗 Money Mind Health · Health · video 1\nGarmi Ka Lafda"
+}
