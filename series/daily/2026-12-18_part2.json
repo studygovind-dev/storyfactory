@@ -1,0 +1,196 @@
+{
+ "series": "The Blind Judge of Justice",
+ "episode": 2,
+ "title": "The Blind Judge of Justice",
+ "style": "cinematic film still, shot on ARRI Alexa with a 40mm anamorphic lens, dramatic motivated lighting with a soft rim light, rich warm-and-teal colour grade, fine film grain, shallow depth of field, moody atmosphere, beautiful young Indian people with clear natural light wheatish skin, expressive emotional faces and sharp detailed eyes, vertical 9:16",
+ "characters": {
+  "narrator": {
+   "look": "narrator_female, young Indian woman, long wavy dark-brown hair, soft natural makeup, wearing a simple cream and gold kurta, warm compassionate expression",
+   "voice": "hindi_narrator_female"
+  },
+  "janki": {
+   "look": "female_young, old Indian aunt, silver hair tied in a neat bun, gentle tired eyes, wearing a simple white cotton saree",
+   "voice": "hindi_female_young"
+  },
+  "jumman": {
+   "look": "male_young, Indian man in his late 20s, short black hair, clean-shaven, intense serious eyes, wearing a traditional white kurta",
+   "voice": "hindi_male_young"
+  },
+  "algu": {
+   "look": "male_young, Indian man in his late 20s, warm honest face, short neat beard, wearing an earth-toned cotton shirt",
+   "voice": "hindi_male_young"
+  }
+ },
+ "short": true,
+ "mood": "emotional",
+ "hook_text": "FRIENDSHIP OR JUSTICE?",
+ "scenes": [
+  {
+   "image": "Close up of [[narrator]] standing in a sunlit rural Indian courtyard, speaking directly to the camera with an emotional expression, warm lighting",
+   "speaker": "narrator",
+   "line": "Dosti aur insaaf mein se kya bada hota hai?",
+   "fx": "dust",
+   "sub": "Which is greater, friendship or justice?",
+   "say": "दोस्ती और इंसाफ में से क्या बड़ा होता है?"
+  },
+  {
+   "image": "[[jumman]] and [[algu]] smiling together as young men walking across a dusty village path under a banyan tree, strong bond visible",
+   "speaker": "narrator",
+   "line": "Jumman aur Algu gaon ke sabse pakke dost the.",
+   "fx": "none",
+   "sub": "Jumman and Algu were the village's closest friends.",
+   "say": "जुम्मन और अल्गु गांव के सबसे पक्के दोस्त थे।"
+  },
+  {
+   "image": "[[janki]] sitting alone on a wooden cot in a dim room, looking sad and neglected, holding a worn dupatta",
+   "speaker": "narrator",
+   "line": "Jumman ki bua ne apna ghar use likh diya tha.",
+   "fx": "none",
+   "sub": "Jumman's old aunt had deeded her house to him.",
+   "say": "जुम्मन की बुआ ने अपना घर उसे लिख दिया था।"
+  },
+  {
+   "image": "[[jumman]] turning his back angrily while [[janki]] wipes a tear from her eye in the kitchen",
+   "speaker": "narrator",
+   "line": "Lekin kuch dino baad hi Jumman use bhool gaya.",
+   "fx": "none",
+   "sub": "But just days later, Jumman forgot her care.",
+   "say": "लेकिन कुछ दिनों बाद ही जुम्मन उसे भूल गया।"
+  },
+  {
+   "image": "[[janki]] talking angrily to village elders under a large tree, demanding a panchayat meeting",
+   "speaker": "janki",
+   "line": "Mujhe mera haq chahiye, yeh mere sath dhokha hai.",
+   "fx": "none",
+   "sub": "I want my rights, this is betrayal.",
+   "say": "मुझे मेरा हक चाहिए, यह मेरे साथ धोखा है।"
+  },
+  {
+   "image": "Village elders sitting in a circle during a panchayat meeting, looking serious and thoughtful",
+   "speaker": "narrator",
+   "line": "Gaon ki panchayat baithai gayi faisla karne ke liye.",
+   "fx": "none",
+   "sub": "The village panchayat was called to make a decision.",
+   "say": "गांव की पंचायत बैठाई गई फैसला करने के लिए।"
+  },
+  {
+   "image": "[[janki]] pointing her finger towards [[jumman]] in front of the village crowd, looking distressed",
+   "speaker": "janki",
+   "line": "Kya Jumman meri dekhbhal nahi karega?",
+   "fx": "none",
+   "sub": "Will Jumman not take care of me?",
+   "say": "क्या जुम्मन मेरी देखभाल नहीं करेगा?"
+  },
+  {
+   "image": "[[jumman]] smirking confidently in the crowd, believing his best friend Algu will save him",
+   "speaker": "narrator",
+   "line": "Jumman ko yakeen tha ki uska dost Algu judge banega.",
+   "fx": "none",
+   "sub": "Jumman was sure his friend Algu would be the judge.",
+   "say": "जुम्मन को यकीन था कि उसका दोस्त अल्गु जज बनेगा।"
+  },
+  {
+   "image": "[[algu]] sitting solemnly on the elevated judge seat under the tree, looking conflicted",
+   "speaker": "narrator",
+   "line": "Par jab Algu ko chun gaya, toh usne dharam chuna.",
+   "fx": "none",
+   "sub": "But when Algu was chosen, he chose righteousness.",
+   "say": "पर जब अल्गु को चुना गया, तो उसने धर्म चुना।"
+  },
+  {
+   "image": "[[algu]] speaking firmly with hand gestures towards the crowd during the panchayat judgment",
+   "speaker": "algu",
+   "line": "Panchayat ka faisla hai ki Jumman bua ko kharcha de.",
+   "fx": "none",
+   "sub": "The panchayat rules that Jumman must support the aunt.",
+   "say": "पंचायत का फैसला है कि जुम्मन बुआ को खर्चा दे।"
+  },
+  {
+   "image": "[[jumman]] staring in absolute shock and rage at [[algu]] from the crowd",
+   "speaker": "narrator",
+   "line": "Yeh sunkar Jumman ke pairon tale zameen khisak gayi.",
+   "fx": "none",
+   "sub": "Hearing this, the ground slipped beneath Jumman's feet.",
+   "say": "यह सुनकर जुम्मन के पैरों तले जमीन खिसक गई।"
+  },
+  {
+   "image": "[[jumman]] walking away angrily past [[algu]], refusing to look at him as friendship breaks",
+   "speaker": "narrator",
+   "line": "Us din se dono ki dosti dushmani mein badal gayi.",
+   "fx": "none",
+   "sub": "From that day, their friendship turned into enmity.",
+   "say": "उस दिन से दोनों की दोस्ती दुश्मनी में बदल गई।"
+  },
+  {
+   "image": "[[algu]] standing in an empty village street looking sad and burdened by a new court case",
+   "speaker": "narrator",
+   "line": "Saloo baad, ek din Algu khud ek musibat mein fass gaya.",
+   "fx": "none",
+   "sub": "Years later, one day Algu himself fell into trouble.",
+   "say": "सालों बाद, एक दिन अल्गु खुद एक मुसीबत में फंस गया।"
+  },
+  {
+   "image": "[[jumman]] sitting on the judge seat with a powerful, serious expression looking down",
+   "speaker": "narrator",
+   "line": "Aur is baar faisla karne wala judge Jumman tha.",
+   "fx": "none",
+   "sub": "And this time, the judge making the decision was Jumman.",
+   "say": "और इस बार फैसला करने वाला जज जुम्मन था।"
+  },
+  {
+   "image": "[[jumman]] looking intently at [[algu]] standing below as the crowd watches anxiously",
+   "speaker": "narrator",
+   "line": "Sabhi ko laga ki Jumman badla zaroor lega.",
+   "fx": "none",
+   "sub": "Everyone thought Jumman would surely take revenge.",
+   "say": "सभी को लगा कि जुम्मन बदला जरूर लेगा।"
+  },
+  {
+   "image": "[[jumman]] speaking calmly and fairly with open palms, delivering a just verdict",
+   "speaker": "jumman",
+   "line": "Insaaf kehta hai ki Algu beqasoor hai.",
+   "fx": "none",
+   "sub": "Justice dictates that Algu is innocent.",
+   "say": "इंसाफ कहता है कि अल्गु बेकसूर है।"
+  },
+  {
+   "image": "[[jumman]] and [[algu]] embracing each other with tears in their eyes in the village square",
+   "speaker": "narrator",
+   "line": "Dono dosto ke aansu beh nikle, dosti phir jud gayi.",
+   "fx": "none",
+   "sub": "Both friends shed tears, their friendship was restored.",
+   "say": "दोनों दोस्तों के आंसू बह निकले, दोस्ती फिर जुड़ गई।"
+  },
+  {
+   "image": "Close up of [[narrator]] smiling gently in warm golden hour sunlight, looking into the camera",
+   "speaker": "narrator",
+   "line": "Aapki jagah hoti toh aap dosti chunti ya insaaf?",
+   "fx": "dust",
+   "sub": "In your place, would you choose friendship or justice?",
+   "say": "आपकी जगह होती तो आप दोस्ती चुनती या इंसाफ?"
+  }
+ ],
+ "caption": "Best Friends Turned Enemies Over One Honest Judgment",
+ "slug": "2026-12-18_part2",
+ "story_no": 123,
+ "yt_title": "Best Friends Turned Enemies Over One Honest Judgment",
+ "description": "Two inseparable friends in an Indian village face the ultimate test of justice and loyalty when a panchayat divides them.\nWhen the judge's seat falls to the wronged friend years later, will he choose revenge or truth?\nAapki jagah hoti toh aap kya chunati - dosti ya insaaf?",
+ "comment_question": "Aapki jagah hoti toh dosti chunati ya insaaf? Kahiye!",
+ "hashtags": [
+  "#lovestory",
+  "#premkahani",
+  "#emotionalstory",
+  "#premchand",
+  "#story",
+  "#storytime",
+  "#indianstory",
+  "#panchayat",
+  "#sachapyaar",
+  "#प्रेमकहानी",
+  "#hindikahani",
+  "#hindistory",
+  "#kahani",
+  "#reelsindia",
+  "#viralreels"
+ ]
+}

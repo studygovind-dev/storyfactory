@@ -1,0 +1,192 @@
+{
+ "series": "Toofan Ka Karz",
+ "episode": 1,
+ "title": "Toofan Ka Karz",
+ "style": "cinematic film still, shot on ARRI Alexa with a 40mm anamorphic lens, dramatic motivated lighting with a soft rim light, rich warm-and-teal colour grade, fine film grain, shallow depth of field, moody atmosphere, beautiful young Indian people with clear natural light wheatish skin, expressive emotional faces and sharp detailed eyes, vertical 9:16",
+ "characters": {
+  "narrator": {
+   "look": "A young Indian woman in her late 20s, graceful and pretty, with long soft wavy dark-brown hair, wearing a simple pastel blue cotton kurta.",
+   "voice": "hindi_narrator_female"
+  },
+  "toofan": {
+   "look": "A strong, majestic Marwari horse with a glossy dark-brown coat, expressive dark eyes, and a white star mark on his forehead.",
+   "voice": "hindi_narrator_male"
+  },
+  "papa": {
+   "look": "An older Indian farmer in his 50s, with kind eyes, weathered skin, and a simple white cotton shirt.",
+   "voice": "hindi_narrator_male"
+  }
+ },
+ "short": true,
+ "mood": "animal",
+ "hook_text": "THE HORSE WAS SOLD. THEN THE FLOOD CAME.",
+ "scenes": [
+  {
+   "image": "Close-up of [[narrator]], a young woman with long wavy dark-brown hair wearing a pastel blue kurta, standing in a flooded village street with tears in her eyes, looking at a wooden stable.",
+   "speaker": "narrator",
+   "line": "Ghar ko bachane ke liye papa ko hamara ghoda bechna pada.",
+   "fx": "rain",
+   "sub": "To save our home, Papa had to sell our horse.",
+   "say": "घर को बचाने के लिए पापा को हमारा घोड़ा बेचना पड़ा।"
+  },
+  {
+   "image": "Wide shot of [[toofan]], a majestic dark-brown horse, standing inside a wooden stable while an old farmer [[papa]] gently strokes his mane with a sad expression.",
+   "speaker": "narrator",
+   "line": "Toofan sirf ek janwar nahi, hamare parivaar ka hissa tha.",
+   "fx": "none",
+   "sub": "Toofan wasn't just an animal, he was part of our family.",
+   "say": "तूफ़ान सिर्फ एक जानवर नहीं, हमारे परिवार का हिस्सा था।"
+  },
+  {
+   "image": "Close-up of [[toofan]] turning his head, looking directly out of the stable door with large, expressive eyes filled with deep affection and sorrow.",
+   "speaker": "narrator",
+   "line": "Uski aankhon mein aasu the, jaise woh sab kuch samajh raha ho.",
+   "fx": "none",
+   "sub": "There were tears in his eyes, as if he understood everything.",
+   "say": "उसकी आँखों में आंसू थे, जैसे वह सब कुछ समझ रहा हो।"
+  },
+  {
+   "image": "Medium shot of a buyer standing outside the farm gate in heavy rain, handing a paper to [[papa]] while pointing towards [[toofan]].",
+   "speaker": "narrator",
+   "line": "Naye malik ka aadmi use lene ke liye aa gaya.",
+   "fx": "rain",
+   "sub": "The new owner's man came to take him away.",
+   "say": "नए मालिक का आदमी उसे लेने के लिए आ गया।"
+  },
+  {
+   "image": "Close-up of [[papa]] closing his eyes tightly in pain, refusing to look as the halter rope is handed over.",
+   "speaker": "narrator",
+   "line": "Papa ka dil toot chuka tha, par majboori thi.",
+   "fx": "rain",
+   "sub": "Papa's heart was broken, but it was out of helplessness.",
+   "say": "पापा का दिल टूट चुका था, पर मजबूरी थी।"
+  },
+  {
+   "image": "Wide shot of dark monsoon clouds looming heavily over the green fields, with heavy sheets of rain pouring down rapidly.",
+   "speaker": "narrator",
+   "line": "Tabhi achanak aasmaan mein kale baadal ghir aaye aur tez baarish shuru ho gayi.",
+   "fx": "rain",
+   "sub": "Then suddenly black clouds gathered in the sky and heavy rain started.",
+   "say": "तभी अचानक आसमान में काले बादल घिर आए और तेज़ बारिश शुरू हो गई।"
+  },
+  {
+   "image": "Medium shot of gushing muddy river water overflowing the banks and rushing fast towards the village houses.",
+   "speaker": "narrator",
+   "line": "Kuch hi der mein nadi ka paani gaon mein ghusne laga.",
+   "fx": "rain",
+   "sub": "Within moments, river water started entering the village.",
+   "say": "कुछ ही देर में नदी का पानी गाँव में घुसने लगा।"
+  },
+  {
+   "image": "Close-up of [[narrator]] screaming in panic, pointing towards the old wooden barn where water level is rising fast.",
+   "speaker": "narrator",
+   "line": "Meri choti beti usi purane barn ke andar fass chuki thi.",
+   "fx": "rain",
+   "sub": "My little daughter was trapped inside that old barn.",
+   "say": "मेरी छोटी बेटी उसी पुराने बर्न के अंदर फँस चुकी थी।"
+  },
+  {
+   "image": "Medium shot of a frightened little girl standing on a wooden stool inside the flooded barn, crying with her hands up.",
+   "speaker": "narrator",
+   "line": "Charon taraf paani badh raha tha, aur rasta band ho chuka tha.",
+   "fx": "rain",
+   "sub": "Water was rising all around, and the path was blocked.",
+   "say": "चारों तरफ पानी बढ़ रहा था, और रास्ता बंद हो चुका था।"
+  },
+  {
+   "image": "Wide shot of [[papa]] and villagers trying to wade through waist-deep muddy water, unable to reach the barn.",
+   "speaker": "narrator",
+   "line": "Hum sab beasra the, koi bhi wahan tak pahunch nahi pa raha tha.",
+   "fx": "rain",
+   "sub": "We were all helpless, no one was able to reach there.",
+   "say": "हम सब बेसहारा थे, कोई भी वहाँ तक पहुँच नहीं पा रहा था।"
+  },
+  {
+   "image": "Medium shot of [[toofan]] suddenly pulling back hard, breaking the strong rope from the buyer's hand in a burst of power.",
+   "speaker": "narrator",
+   "line": "Tabhi Toofan ne ek jhatke mein rassa tod diya.",
+   "fx": "rain",
+   "sub": "Then suddenly Toofan snapped the rope with a single jerk.",
+   "say": "तभी तूफ़ान ने एक झटके में रसा तोड़ दिया।"
+  },
+  {
+   "image": "Action shot of [[toofan]] galloping fiercely through the deep swirling floodwaters, splashing water everywhere.",
+   "speaker": "narrator",
+   "line": "Kisi ki sune bina, woh seedha ufanate paani mein kood pada.",
+   "fx": "rain",
+   "sub": "Without listening to anyone, he leaped straight into the raging water.",
+   "say": "किसी की सुने बिना, वह सीधा उफनते पानी में कूद पड़ा।"
+  },
+  {
+   "image": "Close-up of [[toofan]] fighting the strong current with determined eyes, his muscular shoulders pushing through the waves.",
+   "speaker": "narrator",
+   "line": "Usne apni jaan ki parwah kiye bina toofani leharon ka samna kiya.",
+   "fx": "rain",
+   "sub": "Without caring for his own life, he faced the stormy waves.",
+   "say": "उसने अपनी जान की परवाह किए बिना तूफानी लहरों का सामना किया।"
+  },
+  {
+   "image": "Medium shot of [[toofan]] reaching the barn door, lowering his head so the little girl can safely climb onto his back.",
+   "speaker": "narrator",
+   "line": "Usne barn tak pahunch kar bachi ko apni peeth par baithaya.",
+   "fx": "none",
+   "sub": "Reaching the barn, he let the child sit safely on his back.",
+   "say": "उसने बर्न तक पहुँच कर बच्ची को अपनी पीठ पर बैठाया।"
+  },
+  {
+   "image": "Wide shot of [[toofan]] carefully carrying the little girl back through the shallowing water towards the safe riverbank.",
+   "speaker": "narrator",
+   "line": "Aur phir sabko salamat kinare par le aaya.",
+   "fx": "none",
+   "sub": "And then brought everyone safely to the riverbank.",
+   "say": "और फिर सबको सलामत किनारे पर ले आया।"
+  },
+  {
+   "image": "Medium shot of [[papa]] weeping openly, hugging [[toofan]] tightly around his neck while the little girl smiles safely beside them.",
+   "speaker": "narrator",
+   "line": "Papa ne use gale laga liya aur sauda wahin radd kar diya.",
+   "fx": "none",
+   "sub": "Papa hugged him tightly and cancelled the sale right there.",
+   "say": "पापा ने उसे गले लगा लिया और सौदा वहीं रद्द कर दिया।"
+  },
+  {
+   "image": "Close-up of [[narrator]] smiling through tears, resting her hand gently on [[toofan]]'s warm forehead as golden sunlight breaks through the clouds.",
+   "speaker": "narrator",
+   "line": "Aaj bhi Toofan hamare ghar ka sabse bada rakshak hai.",
+   "fx": "dust",
+   "sub": "To this day, Toofan remains our home's greatest protector.",
+   "say": "आज भी तूफ़ान हमारे घर का सबसे बड़ा रक्षक है।"
+  },
+  {
+   "image": "Close-up of [[toofan]] looking gently into the camera with soft, caring eyes under warm sunlight.",
+   "speaker": "narrator",
+   "line": "Aapki jagah hoti toh aap us ghode ko bech dete ya paas rakhte?",
+   "fx": "none",
+   "sub": "If you were in our place, would you have sold that horse or kept him?",
+   "say": "आपकी जगह hoti toh aap us ghode ko bech dete ya paas rakhte?"
+  }
+ ],
+ "caption": "Dad Sold Their Loyal Horse... Then the Flood Hit 🐎",
+ "slug": "2026-12-18_part1",
+ "story_no": 122,
+ "yt_title": "Dad Sold Their Loyal Horse... Then the Flood Hit 🐎",
+ "description": "A farmer had to sell his beloved horse to clear debts, but fate had other plans when a massive flood trapped his granddaughter in the barn.\nWatch how the brave animal risked everything to save the little girl and change their lives forever.\nAapki jagah hoti toh aap us ghode ko kya karte? Rokh lete ya bech dete?",
+ "comment_question": "Aapki jagah hoti toh aap ghode ko bech dete ya paas rakhte?",
+ "hashtags": [
+  "#moralstory",
+  "#animalstory",
+  "#pyaarkikahani",
+  "#story",
+  "#emotionalstory",
+  "#storytime",
+  "#animallover",
+  "#horselove",
+  "#sachhidosti",
+  "#नैतिककहानी",
+  "#hindikahani",
+  "#hindistory",
+  "#kahani",
+  "#reelsindia",
+  "#viralreels"
+ ]
+}
