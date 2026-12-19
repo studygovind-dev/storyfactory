@@ -1,0 +1,188 @@
+{
+ "series": "Billi Ka Anmol Tohfa",
+ "episode": 2,
+ "title": "Billi Ka Anmol Tohfa",
+ "style": "cinematic film still, shot on ARRI Alexa with a 40mm anamorphic lens, dramatic motivated lighting with a soft rim light, rich warm-and-teal colour grade, fine film grain, shallow depth of field, moody atmosphere, beautiful young Indian people with clear natural light wheatish skin, expressive emotional faces and sharp detailed eyes, vertical 9:16",
+ "characters": {
+  "narrator": {
+   "look": "Young woman, 25 years old, fair clear skin, long wavy dark-brown hair, wearing a simple pastel blue kurta with small silver earrings.",
+   "voice": "hindi_narrator_female"
+  },
+  "luna": {
+   "look": "A gentle grey stray cat with green eyes and soft fur.",
+   "voice": "hindi_cartoon_female"
+  }
+ },
+ "short": true,
+ "mood": "animal",
+ "hook_text": "THE CAT BROUGHT HER KITTENS!",
+ "scenes": [
+  {
+   "image": "Close up of [[narrator]] looking shocked at her wooden front door, eyes wide, warm morning sunlight, soft blur background.",
+   "speaker": "narrator",
+   "line": "Yeh sach hai, us billi ne mujhe hairaan kar diya.",
+   "fx": "none",
+   "sub": "This is true, that cat completely shocked me.",
+   "say": "यह सच है, उस बिल्ली ने मुझे हैरान कर दिया।"
+  },
+  {
+   "image": "[[narrator]] sitting on her porch steps, smiling gently while pouring warm doodh (milk) into a small red bowl for [[luna]].",
+   "speaker": "narrator",
+   "line": "Har roz main us bhookhi billi ko khana deti thi.",
+   "fx": "none",
+   "sub": "Every day I used to feed that hungry cat.",
+   "say": "हर रोज़ मैं उस भूखी बिल्ली को खाना देती थी।"
+  },
+  {
+   "image": "[[luna]] eating happily from the red bowl on the porch, looking up with trusting green eyes at [[narrator]].",
+   "speaker": "narrator",
+   "line": "Woh dheere dheere mujh par bharosa karne lagi thi.",
+   "fx": "none",
+   "sub": "She slowly started trusting me.",
+   "say": "वह धीरे-धीरे मुझ पर भरोसा करने लगी थी।"
+  },
+  {
+   "image": "[[narrator]] opening her front door on a rainy morning, looking down with extreme surprise.",
+   "speaker": "narrator",
+   "line": "Ek subah, darwaze par kuch ajeeb sa hua.",
+   "fx": "rain",
+   "sub": "One morning, something strange happened at the door.",
+   "say": "एक सुबह, दरवाजे पर कुछ अजीब सा हुआ।"
+  },
+  {
+   "image": "Close up of [[luna]] carefully holding a tiny newborn kitten by its neck, standing on the wet doormat.",
+   "speaker": "narrator",
+   "line": "Billi apne munh mein ek chhota bacha lekar aayi.",
+   "fx": "rain",
+   "sub": "The cat came carrying a small baby in her mouth.",
+   "say": "बिल्ली अपने मुंह में एक छोटा बच्चा लेकर आई।"
+  },
+  {
+   "image": "[[narrator]] gently kneeling down, reaching out her hands with tears of joy in her eyes, looking at the tiny kitten.",
+   "speaker": "narrator",
+   "line": "Maine uss bache ko uthaya aur pyaar kiya.",
+   "fx": "none",
+   "sub": "I picked up that baby and loved it.",
+   "say": "मैंने उस बच्चे को उठाया और प्यार किया।"
+  },
+  {
+   "image": "[[luna]] walking away into the rain, turning back once to look at [[narrator]] as if telling her to wait.",
+   "speaker": "narrator",
+   "line": "Lekin woh wahan ruki nahi, wapas chali gayi.",
+   "fx": "rain",
+   "sub": "But she did not stop there, she went back.",
+   "say": "लेकिन वह वहां रुकी नहीं, वापस चली गई।"
+  },
+  {
+   "image": "[[narrator]] standing at the open door, watching in complete disbelief as [[luna]] brings a second kitten.",
+   "speaker": "narrator",
+   "line": "Thodi der baad, woh doosra bacha bhi le aayi.",
+   "fx": "none",
+   "sub": "A little later, she brought the second baby too.",
+   "say": "थोड़ी देर बाद, वह दूसरा बच्चा भी ले आई।"
+  },
+  {
+   "image": "[[narrator]] holding two tiny kittens in a soft woolen basket, looking worried and confused.",
+   "speaker": "narrator",
+   "line": "Main samajh nahi paayi ki aakhir chal kya raha hai.",
+   "fx": "none",
+   "sub": "I could not understand what was actually happening.",
+   "say": "मैं समझ नहीं पाई कि आखिर चल क्या रहा है।"
+  },
+  {
+   "image": "[[luna]] appearing for the third time, looking tired, wet, and breathing heavily on the porch steps.",
+   "speaker": "narrator",
+   "line": "Phirse woh aayi, is baar teesra bacha lekar.",
+   "fx": "rain",
+   "sub": "She came again, this time bringing the third baby.",
+   "say": "फिर से वह आई, इस बार तीसरा बच्चा लेकर।"
+  },
+  {
+   "image": "[[narrator]] gently touching [[luna]]'s wet head, speaking softly with deep affection.",
+   "speaker": "narrator",
+   "line": "Maine kaha, are pagli, kitne bache layegi tu?",
+   "fx": "none",
+   "sub": "I said, oh crazy one, how many babies will you bring?",
+   "say": "मैंने कहा, अरे पगली, कितने बच्चे लाएगी तू?"
+  },
+  {
+   "image": "[[luna]] grabbing [[narrator]]'s saree border gently in her teeth, pulling her towards the garden path.",
+   "speaker": "narrator",
+   "line": "Billi ne mera pallu pakda aur mujhe peeche khincha.",
+   "fx": "none",
+   "sub": "The cat caught my saree border and pulled me behind.",
+   "say": "बिल्ली ने मेरा पल्ला पकड़ा और मुझे पीछे खींचा।"
+  },
+  {
+   "image": "[[narrator]] following [[luna]] with an umbrella through the heavy rain into the backyard.",
+   "speaker": "narrator",
+   "line": "Main chupchap uske peeche peeche chalti gayi.",
+   "fx": "rain",
+   "sub": "I quietly kept walking behind her.",
+   "say": "मैं चुपचाप उसके पीछे-पीछे चलती गई।"
+  },
+  {
+   "image": "Wide shot of an old broken brick wall in the garden that has collapsed due to heavy rain and water logging.",
+   "speaker": "narrator",
+   "line": "Jahan woh rehti thi, wahan paani bhar gaya tha.",
+   "fx": "rain",
+   "sub": "Where she lived, water had filled up completely.",
+   "say": "जहां वह रहती थी, वहां पानी भर गया था।"
+  },
+  {
+   "image": "Close up of [[narrator]]'s face showing sudden realization and tears welling up in her eyes.",
+   "speaker": "narrator",
+   "line": "Tab mujhe samajh aaya ki uska ghar doob chuka tha.",
+   "fx": "none",
+   "sub": "Then I understood that her home was flooded.",
+   "say": "तब मुझे समझ आया कि उसका घर डूब चुका था।"
+  },
+  {
+   "image": "[[narrator]] sitting on the floor inside her warm living room, with [[luna]] and all three kittens sleeping safely in a cozy basket.",
+   "speaker": "narrator",
+   "line": "Maine un sabhi ko apne ghar mein surakshit jagah di.",
+   "fx": "none",
+   "sub": "I gave all of them a safe place in my home.",
+   "say": "मैंने उन सभी को अपने घर में सुरक्षित जगह दी।"
+  },
+  {
+   "image": "[[narrator]] smiling warmly while stroking [[luna]], who looks peaceful and happy with her kittens.",
+   "speaker": "narrator",
+   "line": "Us din mujhe pata chala ki jaanwaron ka dil bhi kitna saaf hota hai.",
+   "fx": "none",
+   "sub": "That day I learned how pure the heart of animals is.",
+   "say": "उस दिन मुझे पता चला कि जानवरों का दिल भी कितना साफ होता है।"
+  },
+  {
+   "image": "[[narrator]] looking directly into the camera with a gentle, emotional smile, cozy room background.",
+   "speaker": "narrator",
+   "line": "Aapki jagah hoti toh aap kya karti? Maaf ya pyaar?",
+   "fx": "none",
+   "sub": "If you were in my place, what would you do? Forgive or love?",
+   "say": "आपकी जगह होती तो आप क्या करतीं? माफ़ या प्यार?"
+  }
+ ],
+ "caption": "Stray Cat Brought Her Kittens One By One to My Door... Then I Saw Why 🥺",
+ "slug": "2026-12-19_part2",
+ "story_no": 125,
+ "yt_title": "Stray Cat Brought Her Kittens One By One to My Door... Then I Saw Why 🥺",
+ "description": "A kind woman feeds a hungry stray cat every day, but her life changes forever when the cat starts bringing its tiny kittens to her doorstep. What made the mother cat so desperate? Watch till the end for the emotional truth.",
+ "comment_question": "Aapki jagah hoti toh aap sabhi billiyon ko rakhti? Haan ya Na?",
+ "hashtags": [
+  "#moralstory",
+  "#animalstory",
+  "#pyaarkikahani",
+  "#story",
+  "#emotionalstory",
+  "#storytime",
+  "#catrescue",
+  "#straycat",
+  "#sachhidosti",
+  "#नैतिककहानी",
+  "#hindikahani",
+  "#hindistory",
+  "#kahani",
+  "#reelsindia",
+  "#viralreels"
+ ]
+}

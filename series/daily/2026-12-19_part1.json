@@ -1,0 +1,188 @@
+{
+ "series": "Bade Bhai Sahab Ki Seekh",
+ "episode": 1,
+ "title": "Bade Bhai Sahab Ki Seekh",
+ "style": "cinematic film still, shot on ARRI Alexa with a 40mm anamorphic lens, dramatic motivated lighting with a soft rim light, rich warm-and-teal colour grade, fine film grain, shallow depth of field, moody atmosphere, beautiful young Indian people with clear natural light wheatish skin, expressive emotional faces and sharp detailed eyes, vertical 9:16",
+ "characters": {
+  "narrator": {
+   "look": "A young Indian woman in her early 20s with long wavy dark-brown hair, wearing a simple pastel yellow kurta, sitting in a quiet courtyard.",
+   "voice": "hindi_narrator_female"
+  },
+  "bhai_sahab": {
+   "look": "A young Indian man in his early 20s with a focused face, wearing simple cotton clothes, holding heavy school books under a bright study lamp.",
+   "voice": "hindi_male_young"
+  }
+ },
+ "short": true,
+ "mood": "emotional",
+ "hook_text": "He studied day and night, yet always failed.",
+ "scenes": [
+  {
+   "image": "Close up of [[bhai_sahab]] sitting under a warm desk lamp at night, looking exhausted and staring hopelessly at an open school textbook with thick glasses.",
+   "speaker": "narrator",
+   "line": "Woh raat bhar padhta tha, par fail ho jata tha.",
+   "fx": "dust",
+   "sub": "He used to study all night, yet he always failed.",
+   "say": "वो रात भर पढ़ता था, पर फेल हो जाता था।"
+  },
+  {
+   "image": "Wide shot of [[narrator]] watching her elder brother [[bhai_sahab]] from a wooden doorway, her face full of silent worry and sadness.",
+   "speaker": "narrator",
+   "line": "Main bas khelتی thi, phir bhi paas ho jaati thi.",
+   "fx": "none",
+   "sub": "I only played around, yet I still passed my exams.",
+   "say": "मैं बस खेलती थी, फिर भी पास हो जाती थी।"
+  },
+  {
+   "image": "[[bhai_sahab]] sitting angrily at a wooden table in the small room, slamming his heavy math notebook shut with tears in his tired eyes.",
+   "speaker": "bhai_sahab",
+   "line": "Tumhe khelte dekh mera dil toot jata hai.",
+   "fx": "none",
+   "sub": "Seeing you play breaks my heart completely.",
+   "say": "तुम्हें खेलते देख मेरा दिल टूट जाता है।"
+  },
+  {
+   "image": "Close up of [[narrator]] standing near him, looking down with a guilty and remorseful face inside the humble Indian home.",
+   "speaker": "narrator",
+   "line": "Uski baatein sunkar meri saari khushi gayab ho gayi.",
+   "fx": "none",
+   "sub": "Hearing his words made all my happiness vanish.",
+   "say": "उसकी बातें सुनकर मेरी सारी खुशी गायब हो गई।"
+  },
+  {
+   "image": "[[bhai_sahab]] looking out the open window into the bright sunny courtyard where local children are laughing and playing cricket.",
+   "speaker": "bhai_sahab",
+   "line": "Khelne se dimaag nahi banta, zindagi ka tajurba chahiye.",
+   "fx": "none",
+   "sub": "Playing doesn't build a mind, life experience is needed.",
+   "say": "खेलने से दिमाग नहीं बनता, ज़िंदगी का तजुर्बा चाहिए।"
+  },
+  {
+   "image": "[[bhai_sahab]] sitting beside [[narrator]] on a simple wooden cot, holding an old torn notebook and speaking with deep gentleness.",
+   "speaker": "bhai_sahab",
+   "line": "Main tumse paanch saal bada hoon, chahe fail hoon.",
+   "fx": "none",
+   "sub": "I am five years older than you, even if I fail.",
+   "say": "मैं तुमसे पाँच साल बड़ा हूँ, चाहे फेल हूँ।"
+  },
+  {
+   "image": "Close up of [[bhai_sahab]] pointing his finger gently upward with a wise expression, teaching her an important lesson about elders.",
+   "speaker": "bhai_sahab",
+   "line": "Mera tajurba tumhari kitaabon se kahin zyada gehra hai.",
+   "fx": "none",
+   "sub": "My experience is much deeper than your school books.",
+   "say": "मेरा तजुर्बा तुम्हारी किताबों से कहीं ज़्यादा गहरा है।"
+  },
+  {
+   "image": "[[narrator]] listening carefully with wide, emotional eyes, realizing the hidden pain and sacrifice behind her brother's strict words.",
+   "speaker": "narrator",
+   "line": "Tab mujhe samajh aaya uska gussa pyaar tha.",
+   "fx": "none",
+   "sub": "Then I understood his anger was pure love.",
+   "say": "तब मुझे समझ आया उसका गुस्सा प्यार था।"
+  },
+  {
+   "image": "[[bhai_sahab]] looking down at his worn-out books with a soft, affectionate smile, wiping away a stray tear from his cheek.",
+   "speaker": "bhai_sahab",
+   "line": "Main galat raste par chala, par tumhe sahi rakhunga.",
+   "fx": "none",
+   "sub": "I walked the wrong path, but I will keep you right.",
+   "say": "मैं गलत रास्ते पर चला, पर तुम्हें सही रखूंगा।"
+  },
+  {
+   "image": "[[narrator]] nodding slowly in complete agreement, tears of deep respect and love shining in her bright eyes.",
+   "speaker": "narrator",
+   "line": "Uske dil ka dard aaj pehli baar dikha.",
+   "fx": "none",
+   "sub": "Today I saw the pain in his heart for the first time.",
+   "say": "उसके दिल का दर्द आज पहली बार दिखा।"
+  },
+  {
+   "image": "Warm afternoon sunlight streaming through the old wooden window of the living room, lighting up the dust motes in the air.",
+   "speaker": "narrator",
+   "line": "Kitabein sab kuch nahi hoti, yeh usne sikha diya.",
+   "fx": "dust",
+   "sub": "Books are not everything, he taught me this lesson.",
+   "say": "किताबें सब कुछ नहीं होतीं, यह उसने सिखा दिया।"
+  },
+  {
+   "image": "[[narrator]] bending down slowly with folded hands to touch her elder brother's feet in a traditional sign of utmost respect.",
+   "speaker": "narrator",
+   "line": "Maine jhuk kar uske pairon ko chu liya.",
+   "fx": "none",
+   "sub": "I bent down and touched his feet with respect.",
+   "say": "मैंने झुक कर उसके पैरों को छू लिया।"
+  },
+  {
+   "image": "Close up of [[bhai_sahab]] looking down with surprise and deep affection, gently placing his hand on her head to bless her.",
+   "speaker": "bhai_sahab",
+   "line": "Khush raho meri behna, hamesha aage badho.",
+   "fx": "none",
+   "sub": "Be happy my sister, always move forward in life.",
+   "say": "खुश रहो मेरी बहना, हमेशा आगे बढ़ो।"
+  },
+  {
+   "image": "[[narrator]] smiling gently through her happy tears, holding her brother's calloused hand tightly in her own hands.",
+   "speaker": "narrator",
+   "line": "Woh fail hokar bhi mera sabse bada guru ban gaya.",
+   "fx": "none",
+   "sub": "Even by failing, he became my greatest teacher.",
+   "say": "वह फेल होकर भी मेरा सबसे बड़ा गुरु बन गया।"
+  },
+  {
+   "image": "Wide emotional shot of both brother and sister sitting together on the cot in the warm golden light of the declining sun.",
+   "speaker": "narrator",
+   "line": "Rishton mein marks ki koi keemat nahi hoti.",
+   "fx": "none",
+   "sub": "Marks hold no real value in true relationships.",
+   "say": "रिश्तों में मार्क्स की कोई कीमत नहीं होती।"
+  },
+  {
+   "image": "[[bhai_sahab]] pulling his younger sister into a warm, comforting hug, both of them sharing a moment of pure emotional relief.",
+   "speaker": "narrator",
+   "line": "Pyaar aur fikar hi asli padhai hoti hai.",
+   "fx": "none",
+   "sub": "Love and care are the only true education.",
+   "say": "प्यार और फिक्र ही असली पढ़ाई होती है।"
+  },
+  {
+   "image": "Close up of [[narrator]] looking directly into the camera with a gentle, touching smile, asking the final question.",
+   "speaker": "narrator",
+   "line": "Kya aapke bade bhai ne bhi kabhi aisi seekh di?",
+   "fx": "none",
+   "sub": "Did your elder brother ever teach you such a lesson?",
+   "say": "क्या आपके बड़े भाई ने भी कभी ऐसी सीख दी?"
+  },
+  {
+   "image": "Soft focus shot of the old study desk with books and the warm lamp glowing softly in the quiet, peaceful room.",
+   "speaker": "narrator",
+   "line": "Aapki jagah hoti toh aap bade bhai ko kya kehti?",
+   "fx": "none",
+   "sub": "If you were in my place, what would you tell your elder brother?",
+   "say": "आपकी जगह होती तो आप बड़े भाई को क्या कहती?"
+  }
+ ],
+ "caption": "He Studied Hard Every Day But Kept Failing... Until He Shared This Truth 📚",
+ "slug": "2026-12-19_part1",
+ "story_no": 124,
+ "yt_title": "He Studied Hard Every Day But Kept Failing... Until He Shared This Truth 📚",
+ "description": "An elder brother works tirelessly to pass school while his younger brother plays and still tops the class.\nWhen the frustration breaks out, a powerful lesson on life experience changes their bond forever.\nWas the elder brother right, or are school marks everything?",
+ "comment_question": "Kya marks hi zindagi mein sab kuch hain? Haan ya Na?",
+ "hashtags": [
+  "#lovestory",
+  "#premkahani",
+  "#emotionalstory",
+  "#premchand",
+  "#story",
+  "#storytime",
+  "#brotherlylove",
+  "#indianstory",
+  "#sachapyaar",
+  "#प्रेमकहानी",
+  "#hindikahani",
+  "#hindistory",
+  "#kahani",
+  "#reelsindia",
+  "#viralreels"
+ ]
+}
